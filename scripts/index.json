@@ -1,0 +1,5668 @@
+[
+  {
+    "name": "alarm.py",
+    "category": "Anime",
+    "path": "scripts/Anime/alarm.py",
+    "sha256": "63ffe07cfdf42f314133904cbdd6a49dffdef0f1323478c951baf2a5ca88d4a7",
+    "created_at": "2026-12-19 02:49:13",
+    "created_at_ts": 1797648553,
+    "metadata": {
+      "name": "alarm",
+      "author": "Nighty Community",
+      "description": "Anime command(s): <p>alarm",
+      "usage": "<p>alarm"
+    },
+    "featured": false,
+    "rating": {
+      "average": 0.0,
+      "count": 0
+    },
+    "downloads": 0
+  },
+  {
+    "name": "amazing.py",
+    "category": "Anime",
+    "path": "scripts/Anime/amazing.py",
+    "sha256": "5aadbf4a3f52f23557a12d0a61598f2e38c6c0732b56fcc9bcbd106209839b7b",
+    "created_at": "2026-12-19 02:49:13",
+    "created_at_ts": 1797648553,
+    "metadata": {
+      "name": "amazing",
+      "author": "Nighty Community",
+      "description": "Anime command(s): <p>amazing",
+      "usage": "<p>amazing"
+    },
+    "featured": false,
+    "rating": {
+      "average": 0.0,
+      "count": 0
+    },
+    "downloads": 0
+  },
+  {
+    "name": "ask.py",
+    "category": "Anime",
+    "path": "scripts/Anime/ask.py",
+    "sha256": "ef283ea6bedd6e44d6ada6597769ca38ad7cc356fad42d0cd6957c72d3fa1558",
+    "created_at": "2026-12-19 02:49:13",
+    "created_at_ts": 1797648553,
+    "metadata": {
+      "name": "ask",
+      "author": "Nighty Community",
+      "description": "Anime command(s): <p>ask",
+      "usage": "<p>ask"
+    },
+    "featured": false,
+    "rating": {
+      "average": 0.0,
+      "count": 0
+    },
+    "downloads": 0
+  },
+  {
+    "name": "baka.py",
+    "category": "Anime",
+    "path": "scripts/Anime/baka.py",
+    "sha256": "3cb2c9345a315703129be80d95f3d4f37e6d2017900c5e6886eff2d83a8df1c0",
+    "created_at": "2026-12-19 02:49:13",
+    "created_at_ts": 1797648553,
+    "metadata": {
+      "name": "baka",
+      "author": "Nighty Community",
+      "description": "Anime command(s): <p>baka",
+      "usage": "<p>baka"
+    },
+    "featured": false,
+    "rating": {
+      "average": 0.0,
+      "count": 0
+    },
+    "downloads": 0
+  },
+  {
+    "name": "bite.py",
+    "category": "Anime",
+    "path": "scripts/Anime/bite.py",
+    "sha256": "02352e83228f8e2b0e8ccdbe4872ba7db31b9d9b61930a514a6bafc0402180db",
+    "created_at": "2026-12-19 02:49:13",
+    "created_at_ts": 1797648553,
+    "metadata": {
+      "name": "bite",
+      "author": "Nighty Community",
+      "description": "Anime command(s): <p>bite",
+      "usage": "<p>bite"
+    },
+    "featured": false,
+    "rating": {
+      "average": 0.0,
+      "count": 0
+    },
+    "downloads": 0
+  },
+  {
+    "name": "blush.py",
+    "category": "Anime",
+    "path": "scripts/Anime/blush.py",
+    "sha256": "ae7182c6f4e72aa7a9fd514980d1a5979a626cba912d9fef04c61e7b01830612",
+    "created_at": "2026-12-19 02:49:13",
+    "created_at_ts": 1797648553,
+    "metadata": {
+      "name": "blush",
+      "author": "Nighty Community",
+      "description": "Anime command(s): <p>blush",
+      "usage": "<p>blush"
+    },
+    "featured": false,
+    "rating": {
+      "average": 0.0,
+      "count": 0
+    },
+    "downloads": 0
+  },
+  {
+    "name": "blyat.py",
+    "category": "Anime",
+    "path": "scripts/Anime/blyat.py",
+    "sha256": "4feb85d57f628d50e2a97c220d236d1bac68df92b935f18c67938978b6fa6e2d",
+    "created_at": "2026-12-19 02:49:13",
+    "created_at_ts": 1797648553,
+    "metadata": {
+      "name": "blyat",
+      "author": "Nighty Community",
+      "description": "Anime command(s): <p>blyat",
+      "usage": "<p>blyat"
+    },
+    "featured": false,
+    "rating": {
+      "average": 0.0,
+      "count": 0
+    },
+    "downloads": 0
+  },
+  {
+    "name": "boop.py",
+    "category": "Anime",
+    "path": "scripts/Anime/boop.py",
+    "sha256": "694cd3c679e76ff8af3ea71348a8432cde0994e01d07337c67a17c57e8ee15ab",
+    "created_at": "2026-12-19 02:49:13",
+    "created_at_ts": 1797648553,
+    "metadata": {
+      "name": "boop",
+      "author": "Nighty Community",
+      "description": "Anime command(s): <p>boop",
+      "usage": "<p>boop"
+    },
+    "featured": false,
+    "rating": {
+      "average": 0.0,
+      "count": 0
+    },
+    "downloads": 0
+  },
+  {
+    "name": "clap.py",
+    "category": "Anime",
+    "path": "scripts/Anime/clap.py",
+    "sha256": "a9ac84b50727206dda316af4ac5289f1d2da8d682b282c87787620ba284d05a3",
+    "created_at": "2026-12-19 02:49:13",
+    "created_at_ts": 1797648553,
+    "metadata": {
+      "name": "clap",
+      "author": "Nighty Community",
+      "description": "Anime command(s): <p>clap",
+      "usage": "<p>clap"
+    },
+    "featured": false,
+    "rating": {
+      "average": 0.0,
+      "count": 0
+    },
+    "downloads": 0
+  },
+  {
+    "name": "confused.py",
+    "category": "Anime",
+    "path": "scripts/Anime/confused.py",
+    "sha256": "c98fd62cc6f6f082875ebcb7e5fcacdda8d50f5b5567d4de7b02431e4636433b",
+    "created_at": "2026-12-19 02:49:13",
+    "created_at_ts": 1797648553,
+    "metadata": {
+      "name": "confused",
+      "author": "Nighty Community",
+      "description": "Anime command(s): <p>confused",
+      "usage": "<p>confused"
+    },
+    "featured": false,
+    "rating": {
+      "average": 0.0,
+      "count": 0
+    },
+    "downloads": 0
+  },
+  {
+    "name": "cry.py",
+    "category": "Anime",
+    "path": "scripts/Anime/cry.py",
+    "sha256": "1fa283bcf9884e811e2869d549e3d37bfd42b173fb91e57103dcbe7466b0c85c",
+    "created_at": "2026-12-19 02:49:13",
+    "created_at_ts": 1797648553,
+    "metadata": {
+      "name": "cry",
+      "author": "Nighty Community",
+      "description": "Anime command(s): <p>cry",
+      "usage": "<p>cry"
+    },
+    "featured": false,
+    "rating": {
+      "average": 0.0,
+      "count": 0
+    },
+    "downloads": 0
+  },
+  {
+    "name": "cuddle.py",
+    "category": "Anime",
+    "path": "scripts/Anime/cuddle.py",
+    "sha256": "674f36cc1ef347838c94d2740ccf65e1fffe09401569fc849b050236c0791b2c",
+    "created_at": "2026-12-19 02:49:13",
+    "created_at_ts": 1797648553,
+    "metadata": {
+      "name": "cuddle",
+      "author": "Nighty Community",
+      "description": "Anime command(s): <p>cuddle",
+      "usage": "<p>cuddle"
+    },
+    "featured": false,
+    "rating": {
+      "average": 0.0,
+      "count": 0
+    },
+    "downloads": 0
+  },
+  {
+    "name": "cute.py",
+    "category": "Anime",
+    "path": "scripts/Anime/cute.py",
+    "sha256": "f2dc5f8571732bec77b1c43195754bb448b0994a715a3b2889ad2985070317ca",
+    "created_at": "2026-12-19 02:49:13",
+    "created_at_ts": 1797648553,
+    "metadata": {
+      "name": "cute",
+      "author": "Nighty Community",
+      "description": "Anime command(s): <p>cute",
+      "usage": "<p>cute"
+    },
+    "featured": false,
+    "rating": {
+      "average": 0.0,
+      "count": 0
+    },
+    "downloads": 0
+  },
+  {
+    "name": "dance.py",
+    "category": "Anime",
+    "path": "scripts/Anime/dance.py",
+    "sha256": "67a18b8b5980fbda37f180a7008b96033b653715632dc90e6f1c319be70aa8ff",
+    "created_at": "2026-12-19 02:49:13",
+    "created_at_ts": 1797648553,
+    "metadata": {
+      "name": "dance",
+      "author": "Nighty Community",
+      "description": "Anime command(s): <p>dance",
+      "usage": "<p>dance"
+    },
+    "featured": false,
+    "rating": {
+      "average": 0.0,
+      "count": 0
+    },
+    "downloads": 0
+  },
+  {
+    "name": "destroy.py",
+    "category": "Anime",
+    "path": "scripts/Anime/destroy.py",
+    "sha256": "6cb769032ebba801452990bfd60307eacc27f2b4c5480ff6cd353f9c8f1202eb",
+    "created_at": "2026-12-19 02:49:13",
+    "created_at_ts": 1797648553,
+    "metadata": {
+      "name": "destroy",
+      "author": "Nighty Community",
+      "description": "Anime command(s): <p>destroy",
+      "usage": "<p>destroy"
+    },
+    "featured": false,
+    "rating": {
+      "average": 0.0,
+      "count": 0
+    },
+    "downloads": 0
+  },
+  {
+    "name": "die.py",
+    "category": "Anime",
+    "path": "scripts/Anime/die.py",
+    "sha256": "100ca8056f7a52948a0225c427e51b0a7461417f0df6c4d759ecf0cd3310a371",
+    "created_at": "2026-12-19 02:49:13",
+    "created_at_ts": 1797648553,
+    "metadata": {
+      "name": "die",
+      "author": "Nighty Community",
+      "description": "Anime command(s): <p>die",
+      "usage": "<p>die"
+    },
+    "featured": false,
+    "rating": {
+      "average": 0.0,
+      "count": 0
+    },
+    "downloads": 0
+  },
+  {
+    "name": "disappear.py",
+    "category": "Anime",
+    "path": "scripts/Anime/disappear.py",
+    "sha256": "d4735efb9714b0ea41304bb38d184cb55cc7d619ae7359eb1e884b3bc461a2a3",
+    "created_at": "2026-12-19 02:49:13",
+    "created_at_ts": 1797648553,
+    "metadata": {
+      "name": "disappear",
+      "author": "Nighty Community",
+      "description": "Anime command(s): <p>disappear",
+      "usage": "<p>disappear"
+    },
+    "featured": false,
+    "rating": {
+      "average": 0.0,
+      "count": 0
+    },
+    "downloads": 0
+  },
+  {
+    "name": "dodge.py",
+    "category": "Anime",
+    "path": "scripts/Anime/dodge.py",
+    "sha256": "9c5b6495ad7d4f2e79944fde8a9cb8745310e8cb43cb401c3eb1ca16eba002cd",
+    "created_at": "2026-12-19 02:49:13",
+    "created_at_ts": 1797648553,
+    "metadata": {
+      "name": "dodge",
+      "author": "Nighty Community",
+      "description": "Anime command(s): <p>dodge",
+      "usage": "<p>dodge"
+    },
+    "featured": false,
+    "rating": {
+      "average": 0.0,
+      "count": 0
+    },
+    "downloads": 0
+  },
+  {
+    "name": "error.py",
+    "category": "Anime",
+    "path": "scripts/Anime/error.py",
+    "sha256": "b2349bfebe8ccac0ebddb6dcbd49d0419e947eaf8e174401681e3a78a6b5c10a",
+    "created_at": "2026-12-19 02:49:13",
+    "created_at_ts": 1797648553,
+    "metadata": {
+      "name": "error",
+      "author": "Nighty Community",
+      "description": "Anime command(s): <p>error",
+      "usage": "<p>error"
+    },
+    "featured": false,
+    "rating": {
+      "average": 0.0,
+      "count": 0
+    },
+    "downloads": 0
+  },
+  {
+    "name": "facedesk.py",
+    "category": "Anime",
+    "path": "scripts/Anime/facedesk.py",
+    "sha256": "2e11efe8d90ee610f3e67a17eb78d29d2aeb5b663987f6f6aef9742f42baf1e0",
+    "created_at": "2026-12-19 02:49:13",
+    "created_at_ts": 1797648553,
+    "metadata": {
+      "name": "facedesk",
+      "author": "Nighty Community",
+      "description": "Anime command(s): <p>facedesk",
+      "usage": "<p>facedesk"
+    },
+    "featured": false,
+    "rating": {
+      "average": 0.0,
+      "count": 0
+    },
+    "downloads": 0
+  },
+  {
+    "name": "facepalm.py",
+    "category": "Anime",
+    "path": "scripts/Anime/facepalm.py",
+    "sha256": "e7ffe0306d13fd60bb57e1d92bf69e64ad96791b5fb7de49703e269e8297629f",
+    "created_at": "2026-12-19 02:49:13",
+    "created_at_ts": 1797648553,
+    "metadata": {
+      "name": "facepalm",
+      "author": "Nighty Community",
+      "description": "Anime command(s): <p>facepalm",
+      "usage": "<p>facepalm"
+    },
+    "featured": false,
+    "rating": {
+      "average": 0.0,
+      "count": 0
+    },
+    "downloads": 0
+  },
+  {
+    "name": "fbi.py",
+    "category": "Anime",
+    "path": "scripts/Anime/fbi.py",
+    "sha256": "4a1d7541fe69a9f939631b6590b7d12ec791eafd3981630351a23ce31ec2e936",
+    "created_at": "2026-12-19 02:49:13",
+    "created_at_ts": 1797648553,
+    "metadata": {
+      "name": "fbi",
+      "author": "Nighty Community",
+      "description": "Anime command(s): <p>fbi",
+      "usage": "<p>fbi"
+    },
+    "featured": false,
+    "rating": {
+      "average": 0.0,
+      "count": 0
+    },
+    "downloads": 0
+  },
+  {
+    "name": "fight.py",
+    "category": "Anime",
+    "path": "scripts/Anime/fight.py",
+    "sha256": "a822ace7ef5c2e74542821fb85d910ca91046026a58328d92230e4196856929a",
+    "created_at": "2026-12-19 02:49:13",
+    "created_at_ts": 1797648553,
+    "metadata": {
+      "name": "fight",
+      "author": "Nighty Community",
+      "description": "Anime command(s): <p>fight",
+      "usage": "<p>fight"
+    },
+    "featured": false,
+    "rating": {
+      "average": 0.0,
+      "count": 0
+    },
+    "downloads": 0
+  },
+  {
+    "name": "happy.py",
+    "category": "Anime",
+    "path": "scripts/Anime/happy.py",
+    "sha256": "36768454edd6c3f734811900d27368cd226c40d361b5619525be54bd9d88a6f9",
+    "created_at": "2026-12-19 02:49:13",
+    "created_at_ts": 1797648553,
+    "metadata": {
+      "name": "happy",
+      "author": "Nighty Community",
+      "description": "Anime command(s): <p>happy",
+      "usage": "<p>happy"
+    },
+    "featured": false,
+    "rating": {
+      "average": 0.0,
+      "count": 0
+    },
+    "downloads": 0
+  },
+  {
+    "name": "hide.py",
+    "category": "Anime",
+    "path": "scripts/Anime/hide.py",
+    "sha256": "7accd7f593794a6644fd80b5973f6233cf909d5a574df21e9e834968bfc91481",
+    "created_at": "2026-12-19 02:49:13",
+    "created_at_ts": 1797648553,
+    "metadata": {
+      "name": "hide",
+      "author": "Nighty Community",
+      "description": "Anime command(s): <p>hide",
+      "usage": "<p>hide"
+    },
+    "featured": false,
+    "rating": {
+      "average": 0.0,
+      "count": 0
+    },
+    "downloads": 0
+  },
+  {
+    "name": "highfive.py",
+    "category": "Anime",
+    "path": "scripts/Anime/highfive.py",
+    "sha256": "1cc0ece893460736790d946a2b8265685a86b1aeac0501267babb5740b7ce82e",
+    "created_at": "2026-12-19 02:49:13",
+    "created_at_ts": 1797648553,
+    "metadata": {
+      "name": "highfive",
+      "author": "Nighty Community",
+      "description": "Anime command(s): <p>highfive",
+      "usage": "<p>highfive"
+    },
+    "featured": false,
+    "rating": {
+      "average": 0.0,
+      "count": 0
+    },
+    "downloads": 0
+  },
+  {
+    "name": "kill.py",
+    "category": "Anime",
+    "path": "scripts/Anime/kill.py",
+    "sha256": "1929509a017d96b68bcc9a3d00cfb81ec6a7a9e6f501440d33298a059085be90",
+    "created_at": "2026-12-19 02:49:13",
+    "created_at_ts": 1797648553,
+    "metadata": {
+      "name": "kill",
+      "author": "Nighty Community",
+      "description": "Anime command(s): <p>kill",
+      "usage": "<p>kill"
+    },
+    "featured": false,
+    "rating": {
+      "average": 0.0,
+      "count": 0
+    },
+    "downloads": 0
+  },
+  {
+    "name": "laugh.py",
+    "category": "Anime",
+    "path": "scripts/Anime/laugh.py",
+    "sha256": "65f001054873ea5760aa0ea4464bc55b08ef29aa02ea478559659ae06ee2b9d8",
+    "created_at": "2026-12-19 02:49:13",
+    "created_at_ts": 1797648553,
+    "metadata": {
+      "name": "laugh",
+      "author": "Nighty Community",
+      "description": "Anime command(s): <p>laugh",
+      "usage": "<p>laugh"
+    },
+    "featured": false,
+    "rating": {
+      "average": 0.0,
+      "count": 0
+    },
+    "downloads": 0
+  },
+  {
+    "name": "lick.py",
+    "category": "Anime",
+    "path": "scripts/Anime/lick.py",
+    "sha256": "c3f89b4934364089b0fe0d3e9462457566918c45b4c2872a6d990c7347a9f313",
+    "created_at": "2026-12-19 02:49:13",
+    "created_at_ts": 1797648553,
+    "metadata": {
+      "name": "lick",
+      "author": "Nighty Community",
+      "description": "Anime command(s): <p>lick",
+      "usage": "<p>lick"
+    },
+    "featured": false,
+    "rating": {
+      "average": 0.0,
+      "count": 0
+    },
+    "downloads": 0
+  },
+  {
+    "name": "lonely.py",
+    "category": "Anime",
+    "path": "scripts/Anime/lonely.py",
+    "sha256": "1cfc4d26766f2e03ea62ae5c2b18bc8a279a06cb2a9fb0710de39fe44bd6f17f",
+    "created_at": "2026-12-19 02:49:13",
+    "created_at_ts": 1797648553,
+    "metadata": {
+      "name": "lonely",
+      "author": "Nighty Community",
+      "description": "Anime command(s): <p>lonely",
+      "usage": "<p>lonely"
+    },
+    "featured": false,
+    "rating": {
+      "average": 0.0,
+      "count": 0
+    },
+    "downloads": 0
+  },
+  {
+    "name": "love.py",
+    "category": "Anime",
+    "path": "scripts/Anime/love.py",
+    "sha256": "16a6ff095db1369fbbb11641a66ea7e4681fc4303c1d6d3fdda155643aef9d2c",
+    "created_at": "2026-12-19 02:49:13",
+    "created_at_ts": 1797648553,
+    "metadata": {
+      "name": "love",
+      "author": "Nighty Community",
+      "description": "Anime command(s): <p>love",
+      "usage": "<p>love"
+    },
+    "featured": false,
+    "rating": {
+      "average": 0.0,
+      "count": 0
+    },
+    "downloads": 0
+  },
+  {
+    "name": "mad.py",
+    "category": "Anime",
+    "path": "scripts/Anime/mad.py",
+    "sha256": "2838622d01a8fe97bc1d05e185ba4f3d7415d39f712f25cd422e5e00970feca6",
+    "created_at": "2026-12-19 02:49:13",
+    "created_at_ts": 1797648553,
+    "metadata": {
+      "name": "mad",
+      "author": "Nighty Community",
+      "description": "Anime command(s): <p>mad",
+      "usage": "<p>mad"
+    },
+    "featured": false,
+    "rating": {
+      "average": 0.0,
+      "count": 0
+    },
+    "downloads": 0
+  },
+  {
+    "name": "money.py",
+    "category": "Anime",
+    "path": "scripts/Anime/money.py",
+    "sha256": "9893f6a5d945e46a3fcad9cd3597a4dfeba6a8077b185c726d02d724d57f083c",
+    "created_at": "2026-12-19 02:49:13",
+    "created_at_ts": 1797648553,
+    "metadata": {
+      "name": "money",
+      "author": "Nighty Community",
+      "description": "Anime command(s): <p>money",
+      "usage": "<p>money"
+    },
+    "featured": false,
+    "rating": {
+      "average": 0.0,
+      "count": 0
+    },
+    "downloads": 0
+  },
+  {
+    "name": "nom.py",
+    "category": "Anime",
+    "path": "scripts/Anime/nom.py",
+    "sha256": "dcd1983ab51bdb6437a7f0c3b7233d4821613f3b0ca5e7469a93045246bc6d88",
+    "created_at": "2026-12-19 02:49:13",
+    "created_at_ts": 1797648553,
+    "metadata": {
+      "name": "nom",
+      "author": "Nighty Community",
+      "description": "Anime command(s): <p>nom",
+      "usage": "<p>nom"
+    },
+    "featured": false,
+    "rating": {
+      "average": 0.0,
+      "count": 0
+    },
+    "downloads": 0
+  },
+  {
+    "name": "nosebleed.py",
+    "category": "Anime",
+    "path": "scripts/Anime/nosebleed.py",
+    "sha256": "57ee0c948eebd22a703889816cd13ccd32b00be4d44598762805b75a2b5dbd7b",
+    "created_at": "2026-12-19 02:49:13",
+    "created_at_ts": 1797648553,
+    "metadata": {
+      "name": "nosebleed",
+      "author": "Nighty Community",
+      "description": "Anime command(s): <p>nosebleed",
+      "usage": "<p>nosebleed"
+    },
+    "featured": false,
+    "rating": {
+      "average": 0.0,
+      "count": 0
+    },
+    "downloads": 0
+  },
+  {
+    "name": "ok.py",
+    "category": "Anime",
+    "path": "scripts/Anime/ok.py",
+    "sha256": "ad45332ceb6c8876da6ffcc8d96adeb54312870040f3d31345030ced080b5e7f",
+    "created_at": "2026-12-19 02:49:13",
+    "created_at_ts": 1797648553,
+    "metadata": {
+      "name": "ok",
+      "author": "Nighty Community",
+      "description": "Anime command(s): <p>ok",
+      "usage": "<p>ok"
+    },
+    "featured": false,
+    "rating": {
+      "average": 0.0,
+      "count": 0
+    },
+    "downloads": 0
+  },
+  {
+    "name": "party.py",
+    "category": "Anime",
+    "path": "scripts/Anime/party.py",
+    "sha256": "5726c0b3676e1d08f05dc6ed18596810ee9cb5a52d017737df9bf233d029052d",
+    "created_at": "2026-12-19 02:49:13",
+    "created_at_ts": 1797648553,
+    "metadata": {
+      "name": "party",
+      "author": "Nighty Community",
+      "description": "Anime command(s): <p>party",
+      "usage": "<p>party"
+    },
+    "featured": false,
+    "rating": {
+      "average": 0.0,
+      "count": 0
+    },
+    "downloads": 0
+  },
+  {
+    "name": "pat.py",
+    "category": "Anime",
+    "path": "scripts/Anime/pat.py",
+    "sha256": "87994ec8de4d3924079dfe2d5fd422ff5e201e09e61d3044bb07e564314478d2",
+    "created_at": "2026-12-19 02:49:13",
+    "created_at_ts": 1797648553,
+    "metadata": {
+      "name": "pat",
+      "author": "Nighty Community",
+      "description": "Anime command(s): <p>pat",
+      "usage": "<p>pat"
+    },
+    "featured": false,
+    "rating": {
+      "average": 0.0,
+      "count": 0
+    },
+    "downloads": 0
+  },
+  {
+    "name": "peek.py",
+    "category": "Anime",
+    "path": "scripts/Anime/peek.py",
+    "sha256": "4c4069eb958f250ef19db9e0eb1d87fc42a2b0e03fba700aceed28ade0ff4aff",
+    "created_at": "2026-12-19 02:49:13",
+    "created_at_ts": 1797648553,
+    "metadata": {
+      "name": "peek",
+      "author": "Nighty Community",
+      "description": "Anime command(s): <p>peek",
+      "usage": "<p>peek"
+    },
+    "featured": false,
+    "rating": {
+      "average": 0.0,
+      "count": 0
+    },
+    "downloads": 0
+  },
+  {
+    "name": "poke.py",
+    "category": "Anime",
+    "path": "scripts/Anime/poke.py",
+    "sha256": "d6bbbd601bfa43a24ce662d4f9cfcaf0a136fae5d7bb363a6c0a81811b89b40c",
+    "created_at": "2026-12-19 02:49:13",
+    "created_at_ts": 1797648553,
+    "metadata": {
+      "name": "poke",
+      "author": "Nighty Community",
+      "description": "Anime command(s): <p>poke",
+      "usage": "<p>poke"
+    },
+    "featured": false,
+    "rating": {
+      "average": 0.0,
+      "count": 0
+    },
+    "downloads": 0
+  },
+  {
+    "name": "pout.py",
+    "category": "Anime",
+    "path": "scripts/Anime/pout.py",
+    "sha256": "c78cf8e22705a3c28effda3f41ef3e56e63021ca76122ddc51ece43d74ebe292",
+    "created_at": "2026-12-19 02:49:13",
+    "created_at_ts": 1797648553,
+    "metadata": {
+      "name": "pout",
+      "author": "Nighty Community",
+      "description": "Anime command(s): <p>pout",
+      "usage": "<p>pout"
+    },
+    "featured": false,
+    "rating": {
+      "average": 0.0,
+      "count": 0
+    },
+    "downloads": 0
+  },
+  {
+    "name": "protect.py",
+    "category": "Anime",
+    "path": "scripts/Anime/protect.py",
+    "sha256": "ea950104c96e89dcb03d619808e3dc6cecfc529d1a2de137a82a42469442c374",
+    "created_at": "2026-12-19 02:49:13",
+    "created_at_ts": 1797648553,
+    "metadata": {
+      "name": "protect",
+      "author": "Nighty Community",
+      "description": "Anime command(s): <p>protect",
+      "usage": "<p>protect"
+    },
+    "featured": false,
+    "rating": {
+      "average": 0.0,
+      "count": 0
+    },
+    "downloads": 0
+  },
+  {
+    "name": "puke.py",
+    "category": "Anime",
+    "path": "scripts/Anime/puke.py",
+    "sha256": "35ebfc229409d7d301cb7ffcb59ea5ad0486befd7b883d4085053dfeaa3dc0fc",
+    "created_at": "2026-12-19 02:49:13",
+    "created_at_ts": 1797648553,
+    "metadata": {
+      "name": "puke",
+      "author": "Nighty Community",
+      "description": "Anime command(s): <p>puke",
+      "usage": "<p>puke"
+    },
+    "featured": false,
+    "rating": {
+      "average": 0.0,
+      "count": 0
+    },
+    "downloads": 0
+  },
+  {
+    "name": "punch.py",
+    "category": "Anime",
+    "path": "scripts/Anime/punch.py",
+    "sha256": "968d14e85478326e461930af489957ee150a3e6a54caea6db24662bb4ad12a50",
+    "created_at": "2026-12-19 02:49:13",
+    "created_at_ts": 1797648553,
+    "metadata": {
+      "name": "punch",
+      "author": "Nighty Community",
+      "description": "Anime command(s): <p>punch",
+      "usage": "<p>punch"
+    },
+    "featured": false,
+    "rating": {
+      "average": 0.0,
+      "count": 0
+    },
+    "downloads": 0
+  },
+  {
+    "name": "purr.py",
+    "category": "Anime",
+    "path": "scripts/Anime/purr.py",
+    "sha256": "5405a048396a1de09f28cdf068a82248f0c30c82284c088d8180e7a9ec0bf97e",
+    "created_at": "2026-12-19 02:49:13",
+    "created_at_ts": 1797648553,
+    "metadata": {
+      "name": "purr",
+      "author": "Nighty Community",
+      "description": "Anime command(s): <p>purr",
+      "usage": "<p>purr"
+    },
+    "featured": false,
+    "rating": {
+      "average": 0.0,
+      "count": 0
+    },
+    "downloads": 0
+  },
+  {
+    "name": "pusheen.py",
+    "category": "Anime",
+    "path": "scripts/Anime/pusheen.py",
+    "sha256": "7eb5d81e3b68741e4e55899994fc5b8e52091957559b891c3e4bea8b40fd4a3c",
+    "created_at": "2026-12-19 02:49:13",
+    "created_at_ts": 1797648553,
+    "metadata": {
+      "name": "pusheen",
+      "author": "Nighty Community",
+      "description": "Anime command(s): <p>pusheen",
+      "usage": "<p>pusheen"
+    },
+    "featured": false,
+    "rating": {
+      "average": 0.0,
+      "count": 0
+    },
+    "downloads": 0
+  },
+  {
+    "name": "run.py",
+    "category": "Anime",
+    "path": "scripts/Anime/run.py",
+    "sha256": "334051c2edb525e98e552eeecfeffd2ff3b5fa3a57aa224edd0e9ab56877886a",
+    "created_at": "2026-12-19 02:49:13",
+    "created_at_ts": 1797648553,
+    "metadata": {
+      "name": "run",
+      "author": "Nighty Community",
+      "description": "Anime command(s): <p>run",
+      "usage": "<p>run"
+    },
+    "featured": false,
+    "rating": {
+      "average": 0.0,
+      "count": 0
+    },
+    "downloads": 0
+  },
+  {
+    "name": "salute.py",
+    "category": "Anime",
+    "path": "scripts/Anime/salute.py",
+    "sha256": "8b736ed338842a0521162a4dc0b509cea4e6f3e73c27b657010cc5520941a169",
+    "created_at": "2026-12-19 02:49:13",
+    "created_at_ts": 1797648553,
+    "metadata": {
+      "name": "salute",
+      "author": "Nighty Community",
+      "description": "Anime command(s): <p>salute",
+      "usage": "<p>salute"
+    },
+    "featured": false,
+    "rating": {
+      "average": 0.0,
+      "count": 0
+    },
+    "downloads": 0
+  },
+  {
+    "name": "scared.py",
+    "category": "Anime",
+    "path": "scripts/Anime/scared.py",
+    "sha256": "26546845db5a47718f44061dde5853aa05d228a9b3f2c092450a40370bf2c22c",
+    "created_at": "2026-12-19 02:49:13",
+    "created_at_ts": 1797648553,
+    "metadata": {
+      "name": "scared",
+      "author": "Nighty Community",
+      "description": "Anime command(s): <p>scared",
+      "usage": "<p>scared"
+    },
+    "featured": false,
+    "rating": {
+      "average": 0.0,
+      "count": 0
+    },
+    "downloads": 0
+  },
+  {
+    "name": "scream.py",
+    "category": "Anime",
+    "path": "scripts/Anime/scream.py",
+    "sha256": "1443ff4e69234eef9bf03a7cf6dde57cb8a831bf7a3600ba9acb2831c92d68c7",
+    "created_at": "2026-12-19 02:49:13",
+    "created_at_ts": 1797648553,
+    "metadata": {
+      "name": "scream",
+      "author": "Nighty Community",
+      "description": "Anime command(s): <p>scream",
+      "usage": "<p>scream"
+    },
+    "featured": false,
+    "rating": {
+      "average": 0.0,
+      "count": 0
+    },
+    "downloads": 0
+  },
+  {
+    "name": "shame.py",
+    "category": "Anime",
+    "path": "scripts/Anime/shame.py",
+    "sha256": "b5a35637eab9d8181903118aa0d51c93a8bd4556ab055c91786456dba508fe9f",
+    "created_at": "2026-12-19 02:49:13",
+    "created_at_ts": 1797648553,
+    "metadata": {
+      "name": "shame",
+      "author": "Nighty Community",
+      "description": "Anime command(s): <p>shame",
+      "usage": "<p>shame"
+    },
+    "featured": false,
+    "rating": {
+      "average": 0.0,
+      "count": 0
+    },
+    "downloads": 0
+  },
+  {
+    "name": "shocked.py",
+    "category": "Anime",
+    "path": "scripts/Anime/shocked.py",
+    "sha256": "746fd17ed5c530094aa477c7b7195384cfdfd9387369541c781ea930f0d1a7d6",
+    "created_at": "2026-12-19 02:49:13",
+    "created_at_ts": 1797648553,
+    "metadata": {
+      "name": "shocked",
+      "author": "Nighty Community",
+      "description": "Anime command(s): <p>shocked",
+      "usage": "<p>shocked"
+    },
+    "featured": false,
+    "rating": {
+      "average": 0.0,
+      "count": 0
+    },
+    "downloads": 0
+  },
+  {
+    "name": "shoot.py",
+    "category": "Anime",
+    "path": "scripts/Anime/shoot.py",
+    "sha256": "2b174efc61b00699be540f6d9b56cb12cb638723aed37d2e91be61b404751ee3",
+    "created_at": "2026-12-19 02:49:13",
+    "created_at_ts": 1797648553,
+    "metadata": {
+      "name": "shoot",
+      "author": "Nighty Community",
+      "description": "Anime command(s): <p>shoot",
+      "usage": "<p>shoot"
+    },
+    "featured": false,
+    "rating": {
+      "average": 0.0,
+      "count": 0
+    },
+    "downloads": 0
+  },
+  {
+    "name": "shrug.py",
+    "category": "Anime",
+    "path": "scripts/Anime/shrug.py",
+    "sha256": "213490921c7053072b4d265d1add03f02180d1e70d2c5ed1c400da993cb171c2",
+    "created_at": "2026-12-19 02:49:13",
+    "created_at_ts": 1797648553,
+    "metadata": {
+      "name": "shrug",
+      "author": "Nighty Community",
+      "description": "Anime command(s): <p>shrug",
+      "usage": "<p>shrug"
+    },
+    "featured": false,
+    "rating": {
+      "average": 0.0,
+      "count": 0
+    },
+    "downloads": 0
+  },
+  {
+    "name": "sip.py",
+    "category": "Anime",
+    "path": "scripts/Anime/sip.py",
+    "sha256": "62d81f82eae6cab0e6521bd4eef492f5abeb4e403a2f3df2c4591238c9f8f438",
+    "created_at": "2026-12-19 02:49:13",
+    "created_at_ts": 1797648553,
+    "metadata": {
+      "name": "sip",
+      "author": "Nighty Community",
+      "description": "Anime command(s): <p>sip",
+      "usage": "<p>sip"
+    },
+    "featured": false,
+    "rating": {
+      "average": 0.0,
+      "count": 0
+    },
+    "downloads": 0
+  },
+  {
+    "name": "sit.py",
+    "category": "Anime",
+    "path": "scripts/Anime/sit.py",
+    "sha256": "7e24c0d598d561a160bf03757a2a7742b30b775eaba29164033546a8ba1a71c2",
+    "created_at": "2026-12-19 02:49:13",
+    "created_at_ts": 1797648553,
+    "metadata": {
+      "name": "sit",
+      "author": "Nighty Community",
+      "description": "Anime command(s): <p>sit",
+      "usage": "<p>sit"
+    },
+    "featured": false,
+    "rating": {
+      "average": 0.0,
+      "count": 0
+    },
+    "downloads": 0
+  },
+  {
+    "name": "sleepy.py",
+    "category": "Anime",
+    "path": "scripts/Anime/sleepy.py",
+    "sha256": "f0cc17925142a2d0aa3dc3799daa6dca5db260c42d0c09d30b81fca65b186a80",
+    "created_at": "2026-12-19 02:49:13",
+    "created_at_ts": 1797648553,
+    "metadata": {
+      "name": "sleepy",
+      "author": "Nighty Community",
+      "description": "Anime command(s): <p>sleepy",
+      "usage": "<p>sleepy"
+    },
+    "featured": false,
+    "rating": {
+      "average": 0.0,
+      "count": 0
+    },
+    "downloads": 0
+  },
+  {
+    "name": "smile.py",
+    "category": "Anime",
+    "path": "scripts/Anime/smile.py",
+    "sha256": "09b282b4417e330d764cf7d02822a4d246d6b8c88c15f0ecf9054a16d16d3f1b",
+    "created_at": "2026-12-19 02:49:13",
+    "created_at_ts": 1797648553,
+    "metadata": {
+      "name": "smile",
+      "author": "Nighty Community",
+      "description": "Anime command(s): <p>smile",
+      "usage": "<p>smile"
+    },
+    "featured": false,
+    "rating": {
+      "average": 0.0,
+      "count": 0
+    },
+    "downloads": 0
+  },
+  {
+    "name": "smoke.py",
+    "category": "Anime",
+    "path": "scripts/Anime/smoke.py",
+    "sha256": "a9cbb82ba725c8702a480b753fc4e5fa589bbbcf67c3020b128bb0fe8d893ede",
+    "created_at": "2026-12-19 02:49:13",
+    "created_at_ts": 1797648553,
+    "metadata": {
+      "name": "smoke",
+      "author": "Nighty Community",
+      "description": "Anime command(s): <p>smoke",
+      "usage": "<p>smoke"
+    },
+    "featured": false,
+    "rating": {
+      "average": 0.0,
+      "count": 0
+    },
+    "downloads": 0
+  },
+  {
+    "name": "smug.py",
+    "category": "Anime",
+    "path": "scripts/Anime/smug.py",
+    "sha256": "44ae335ad798a79765b46f2d294e4b45f9d0cc288556cf40fc8cb4b8817d8bbb",
+    "created_at": "2026-12-19 02:49:13",
+    "created_at_ts": 1797648553,
+    "metadata": {
+      "name": "smug",
+      "author": "Nighty Community",
+      "description": "Anime command(s): <p>smug",
+      "usage": "<p>smug"
+    },
+    "featured": false,
+    "rating": {
+      "average": 0.0,
+      "count": 0
+    },
+    "downloads": 0
+  },
+  {
+    "name": "spin.py",
+    "category": "Anime",
+    "path": "scripts/Anime/spin.py",
+    "sha256": "92f75c6ef0bffda9e4ba767a8e7f71ed6ffdfdf10748622246997a79259b655c",
+    "created_at": "2026-12-19 02:49:13",
+    "created_at_ts": 1797648553,
+    "metadata": {
+      "name": "spin",
+      "author": "Nighty Community",
+      "description": "Anime command(s): <p>spin",
+      "usage": "<p>spin"
+    },
+    "featured": false,
+    "rating": {
+      "average": 0.0,
+      "count": 0
+    },
+    "downloads": 0
+  },
+  {
+    "name": "stare.py",
+    "category": "Anime",
+    "path": "scripts/Anime/stare.py",
+    "sha256": "aa84c413a3cfe74ebfe4c62ab54513102e38e2c45d168c1f4a593cfe913e63fb",
+    "created_at": "2026-12-19 02:49:13",
+    "created_at_ts": 1797648553,
+    "metadata": {
+      "name": "stare",
+      "author": "Nighty Community",
+      "description": "Anime command(s): <p>stare",
+      "usage": "<p>stare"
+    },
+    "featured": false,
+    "rating": {
+      "average": 0.0,
+      "count": 0
+    },
+    "downloads": 0
+  },
+  {
+    "name": "stomp.py",
+    "category": "Anime",
+    "path": "scripts/Anime/stomp.py",
+    "sha256": "a40d88c7662dddb5c87cf5e2e29955775f98087194991da015d5090eb4da88e2",
+    "created_at": "2026-12-19 02:49:13",
+    "created_at_ts": 1797648553,
+    "metadata": {
+      "name": "stomp",
+      "author": "Nighty Community",
+      "description": "Anime command(s): <p>stomp",
+      "usage": "<p>stomp"
+    },
+    "featured": false,
+    "rating": {
+      "average": 0.0,
+      "count": 0
+    },
+    "downloads": 0
+  },
+  {
+    "name": "tickle.py",
+    "category": "Anime",
+    "path": "scripts/Anime/tickle.py",
+    "sha256": "3f9cfee78b17b6735ac0896e293a9ce38b76ce2533cf5df9465e1603b0660a3b",
+    "created_at": "2026-12-19 02:49:13",
+    "created_at_ts": 1797648553,
+    "metadata": {
+      "name": "tickle",
+      "author": "Nighty Community",
+      "description": "Anime command(s): <p>tickle",
+      "usage": "<p>tickle"
+    },
+    "featured": false,
+    "rating": {
+      "average": 0.0,
+      "count": 0
+    },
+    "downloads": 0
+  },
+  {
+    "name": "trap.py",
+    "category": "Anime",
+    "path": "scripts/Anime/trap.py",
+    "sha256": "041e171d03b5fe3189a0752e198a2640593eb115c2c9dc7b1de3590bf2a163b8",
+    "created_at": "2026-12-19 02:49:13",
+    "created_at_ts": 1797648553,
+    "metadata": {
+      "name": "trap",
+      "author": "Nighty Community",
+      "description": "Anime command(s): <p>trap",
+      "usage": "<p>trap"
+    },
+    "featured": false,
+    "rating": {
+      "average": 0.0,
+      "count": 0
+    },
+    "downloads": 0
+  },
+  {
+    "name": "triggered.py",
+    "category": "Anime",
+    "path": "scripts/Anime/triggered.py",
+    "sha256": "6374d6a0770eff9cdede34d039757e8eb468347c01f75d1dc61b03d9cb8a0dcf",
+    "created_at": "2026-12-19 02:49:13",
+    "created_at_ts": 1797648553,
+    "metadata": {
+      "name": "triggered",
+      "author": "Nighty Community",
+      "description": "Anime command(s): <p>triggered",
+      "usage": "<p>triggered"
+    },
+    "featured": false,
+    "rating": {
+      "average": 0.0,
+      "count": 0
+    },
+    "downloads": 0
+  },
+  {
+    "name": "uwu.py",
+    "category": "Anime",
+    "path": "scripts/Anime/uwu.py",
+    "sha256": "3cdc5cc238b868edf58ff04528653e14e017b4422aa1dcdb9fca3aa42eb699cf",
+    "created_at": "2026-12-19 02:49:13",
+    "created_at_ts": 1797648553,
+    "metadata": {
+      "name": "uwu",
+      "author": "Nighty Community",
+      "description": "Anime command(s): <p>uwu",
+      "usage": "<p>uwu"
+    },
+    "featured": false,
+    "rating": {
+      "average": 0.0,
+      "count": 0
+    },
+    "downloads": 0
+  },
+  {
+    "name": "wasted.py",
+    "category": "Anime",
+    "path": "scripts/Anime/wasted.py",
+    "sha256": "b147b0c5dfd86944762a0b4f60e79f87adbc25d00277195ffb64805c039d4f17",
+    "created_at": "2026-12-19 02:49:13",
+    "created_at_ts": 1797648553,
+    "metadata": {
+      "name": "wasted",
+      "author": "Nighty Community",
+      "description": "Anime command(s): <p>wasted",
+      "usage": "<p>wasted"
+    },
+    "featured": false,
+    "rating": {
+      "average": 0.0,
+      "count": 0
+    },
+    "downloads": 0
+  },
+  {
+    "name": "wave.py",
+    "category": "Anime",
+    "path": "scripts/Anime/wave.py",
+    "sha256": "76c3d6cc768e39a4bab829fab8dc77b0d85f91b8fff12b52584a1ffc698d2c5f",
+    "created_at": "2026-12-19 02:49:13",
+    "created_at_ts": 1797648553,
+    "metadata": {
+      "name": "wave",
+      "author": "Nighty Community",
+      "description": "Anime command(s): <p>wave",
+      "usage": "<p>wave"
+    },
+    "featured": false,
+    "rating": {
+      "average": 0.0,
+      "count": 0
+    },
+    "downloads": 0
+  },
+  {
+    "name": "wiggle.py",
+    "category": "Anime",
+    "path": "scripts/Anime/wiggle.py",
+    "sha256": "f72d80c83de8fa2fe93b5fb7f914e7562c6f4c558e45041245b9dd8ca9fe4767",
+    "created_at": "2026-12-19 02:49:13",
+    "created_at_ts": 1797648553,
+    "metadata": {
+      "name": "wiggle",
+      "author": "Nighty Community",
+      "description": "Anime command(s): <p>wiggle",
+      "usage": "<p>wiggle"
+    },
+    "featured": false,
+    "rating": {
+      "average": 0.0,
+      "count": 0
+    },
+    "downloads": 0
+  },
+  {
+    "name": "wink.py",
+    "category": "Anime",
+    "path": "scripts/Anime/wink.py",
+    "sha256": "c219cf52d5034215bdab9e7eefe4dceb890b5f7e5efaf416c9f296a150402bdc",
+    "created_at": "2026-12-19 02:49:13",
+    "created_at_ts": 1797648553,
+    "metadata": {
+      "name": "wink",
+      "author": "Nighty Community",
+      "description": "Anime command(s): <p>wink",
+      "usage": "<p>wink"
+    },
+    "featured": false,
+    "rating": {
+      "average": 0.0,
+      "count": 0
+    },
+    "downloads": 0
+  },
+  {
+    "name": "yeet.py",
+    "category": "Anime",
+    "path": "scripts/Anime/yeet.py",
+    "sha256": "18c5fcf9932c09e79d94a84304f15701bf837864e6fa571a6db4261f19407ae1",
+    "created_at": "2026-12-19 02:49:13",
+    "created_at_ts": 1797648553,
+    "metadata": {
+      "name": "yeet",
+      "author": "Nighty Community",
+      "description": "Anime command(s): <p>yeet",
+      "usage": "<p>yeet"
+    },
+    "featured": false,
+    "rating": {
+      "average": 0.0,
+      "count": 0
+    },
+    "downloads": 0
+  },
+  {
+    "name": "afk.py",
+    "category": "Automation",
+    "path": "scripts/Automation/afk.py",
+    "sha256": "f0a41953343e15dea98ec0996fc3520768cc3f693a74ed58e959b6889fffc55b",
+    "created_at": "2026-12-19 02:49:13",
+    "created_at_ts": 1797648553,
+    "metadata": {
+      "name": "AFK - Offline Replier",
+      "author": "@ca0k",
+      "description": "Auto-reply to DMs when in custom AFK mode; activity dashboard with jump, delete, and selection controls.",
+      "usage": "Configure settings in the Smart Replier tab"
+    },
+    "featured": false,
+    "rating": {
+      "average": 0.0,
+      "count": 0
+    },
+    "downloads": 0
+  },
+  {
+    "name": "afkMode.py",
+    "category": "Automation",
+    "path": "scripts/Automation/afkMode.py",
+    "sha256": "9f9d3a0b371239a31eed0be5f40f6aa342085a0ec732f451770292ca1173b375",
+    "created_at": "29 March 2025, at 09:51:20",
+    "created_at_ts": 1743241880,
+    "metadata": {
+      "name": "AFK Mode",
+      "author": "@.yuhkix",
+      "description": "Toggle AFK mode and automatically reply to mentions or DMs with a custom message.",
+      "usage": "Use the UI to toggle AFK mode and set your message. The AFK mode is persistent between restarts."
+    },
+    "featured": false,
+    "rating": {
+      "score": 4.58,
+      "rates": 12,
+      "userRating": null
+    },
+    "downloads": 1
+  },
+  {
+    "name": "Auto Bump.py",
+    "category": "Automation",
+    "path": "scripts/Automation/Auto Bump.py",
+    "sha256": "34a832189d2cac73094c57ef19f1aadc1b8df60c01c8ee6f2607ff9313639c9f",
+    "created_at": "04 May 2025, at 01:22:58",
+    "created_at_ts": 1746321778,
+    "metadata": {
+      "name": "Auto Bump",
+      "author": "jealousy",
+      "description": "Auto bumps server with Disboard",
+      "usage": "UI tab!"
+    },
+    "featured": false,
+    "rating": {
+      "score": 5.0,
+      "rates": 5,
+      "userRating": null
+    },
+    "downloads": 0
+  },
+  {
+    "name": "Auto Packer.py",
+    "category": "Automation",
+    "path": "scripts/Automation/Auto Packer.py",
+    "sha256": "d88faa88b16034477f4ba57d9b6a889ea4a782432aeb8193e0abc86cfdf9f222",
+    "created_at": "21 March 2025, at 07:08:36",
+    "created_at_ts": 1742540916,
+    "metadata": {
+      "name": "Pack Script",
+      "author": "Polak",
+      "description": "Sends random humorous quotes to the mentioned user.",
+      "usage": "pack <User> <loop_count>"
+    },
+    "featured": false,
+    "rating": {
+      "score": 1.0,
+      "rates": 1,
+      "userRating": null
+    },
+    "downloads": 1
+  },
+  {
+    "name": "auto_reacter.py",
+    "category": "Automation",
+    "path": "scripts/Automation/auto_reacter.py",
+    "sha256": "de0d7043b31f0891e9ab2d986bdc9ea3d6c8fe491642a29b2ad3a8818e877422",
+    "created_at": "21 March 2025, at 07:08:37",
+    "created_at_ts": 1742540917,
+    "metadata": {
+      "name": "Auto Reacter",
+      "author": "Flixer",
+      "description": "Automatically reacts to messages containing specific keywords with an emoji",
+      "usage": "No commands, works in background (setup in the code to use)"
+    },
+    "featured": false,
+    "rating": {
+      "score": 3.62,
+      "rates": 4,
+      "userRating": null
+    },
+    "downloads": 0
+  },
+  {
+    "name": "autoHide.py",
+    "category": "Automation",
+    "path": "scripts/Automation/autoHide.py",
+    "sha256": "5e16531a7d27e57de0fc7a9afd9d00fe193afa546ac920252fddd491cadcccf3",
+    "created_at": "26 March 2025, at 07:14:06",
+    "created_at_ts": 1742973246,
+    "metadata": {
+      "name": "Auto Hide on Startup",
+      "author": "nes",
+      "description": "Hide nighty on startup",
+      "usage": "To be enabled through the Auto Hide tab."
+    },
+    "featured": false,
+    "rating": {
+      "score": 3.88,
+      "rates": 4,
+      "userRating": null
+    },
+    "downloads": 0
+  },
+  {
+    "name": "autoleavegc.py",
+    "category": "Automation",
+    "path": "scripts/Automation/autoleavegc.py",
+    "sha256": "6838d2fbf171cac7df57530dc82d13d6c616e45c407e24992aab7044fe9312d3",
+    "created_at": "2026-12-19 02:49:13",
+    "created_at_ts": 1797648553,
+    "metadata": {
+      "name": "Automatically leave groupchats",
+      "author": "oncaged",
+      "description": "Automatically leave groupchats when you're added.",
+      "usage": ".autoleavegc (toggle)"
+    },
+    "featured": false,
+    "rating": {
+      "average": 0.0,
+      "count": 0
+    },
+    "downloads": 0
+  },
+  {
+    "name": "AutoMessageEditor.py",
+    "category": "Automation",
+    "path": "scripts/Automation/AutoMessageEditor.py",
+    "sha256": "088a0aa98899b370db73a1ca25d0fb2110569b82bacb3c4ddf23395eec080f96",
+    "created_at": "21 March 2025, at 07:08:36",
+    "created_at_ts": 1742540916,
+    "metadata": {
+      "name": "Auto Message Editer",
+      "author": "Polak",
+      "description": "Auto edits messages with specific keywords",
+      "usage": ""
+    },
+    "featured": false,
+    "rating": {
+      "score": 5.0,
+      "rates": 1,
+      "userRating": null
+    },
+    "downloads": 1
+  },
+  {
+    "name": "automessagesender.py",
+    "category": "Automation",
+    "path": "scripts/Automation/automessagesender.py",
+    "sha256": "177bfeee9e7f7951d3d349e8617e369fef6fd6921e682b6b4f080eb8134c7643",
+    "created_at": "21 March 2025, at 07:08:37",
+    "created_at_ts": 1742540917,
+    "metadata": {
+      "name": "Auto Message Sender",
+      "author": "Flixer",
+      "description": "Automatically send message to multiple channels with an interval. ID system for each message for easy management to stop or list all the tasks, advanced error logging.",
+      "usage": "asend <interval> <channel> <message>"
+    },
+    "featured": false,
+    "rating": {
+      "score": 5.0,
+      "rates": 7,
+      "userRating": null
+    },
+    "downloads": 1
+  },
+  {
+    "name": "autoreactor.py",
+    "category": "Automation",
+    "path": "scripts/Automation/autoreactor.py",
+    "sha256": "8f13cbf38a2a966c0f82bd2ad1ca184cc9485f510fed27cca9fb1351ee6dad4a",
+    "created_at": "2026-12-19 02:49:13",
+    "created_at_ts": 1797648553,
+    "metadata": {
+      "name": "Auto Reactor [UI]",
+      "author": "Factz",
+      "description": "Auto react (emoji) to messages from target users with global and per-user customizable servers, emojis, channel filters, and super reactions.",
+      "usage": "<p>autoreact help"
+    },
+    "featured": false,
+    "rating": {
+      "average": 0.0,
+      "count": 0
+    },
+    "downloads": 0
+  },
+  {
+    "name": "autoreply.py",
+    "category": "Automation",
+    "path": "scripts/Automation/autoreply.py",
+    "sha256": "780e8fd9f0d114f420cb8fb68469e0c6e09e9bc60faf3f8f04ed46d05e221cf8",
+    "created_at": "2026-12-19 02:49:13",
+    "created_at_ts": 1797648553,
+    "metadata": {
+      "name": "Auto Reply",
+      "author": "0pyr",
+      "description": "Automatically reply to messages based on configured triggers with fuzzy matching",
+      "usage": "Configure via UI tab\n    Automatically sends replies when messages match configured triggers.\n    Supports exact and fuzzy matching with channel-specific triggers.\n\n    FEATURES:\n    - Exact or fuzzy (contains) matching\n    - Per-channel trigger configuration\n    - Configurable reply delays\n    - Blacklist phrases to ignore\n    - Reply to self toggle\n    - Enable/disable globally\n\n    CONFIGURATION:\n    All configuration is done through the Auto Reply tab in the Nighty UI.\n\n    NOTES:\n    - Triggers are stored in json/auto_reply_config.json\n    - Each trigger can have its own delay\n    - Fuzzy match finds trigger phrase anywhere in message\n    - Blacklist ignores messages containing certain words"
+    },
+    "featured": false,
+    "rating": {
+      "average": 0.0,
+      "count": 0
+    },
+    "downloads": 0
+  },
+  {
+    "name": "autoreplydm.py",
+    "category": "Automation",
+    "path": "scripts/Automation/autoreplydm.py",
+    "sha256": "934d3806d5163ae8fe3284b6d9ab0b7949ee94adc470bd3cb5659533024c38c3",
+    "created_at": "2026-12-19 02:49:13",
+    "created_at_ts": 1797648553,
+    "metadata": {
+      "name": "Auto Reply DM",
+      "author": "0pyr",
+      "description": "Automatically reply to DM messages based on configured triggers",
+      "usage": "<p>ardm - Toggle DM auto-reply on/off"
+    },
+    "featured": false,
+    "rating": {
+      "average": 0.0,
+      "count": 0
+    },
+    "downloads": 0
+  },
+  {
+    "name": "autoreplyuser.py",
+    "category": "Automation",
+    "path": "scripts/Automation/autoreplyuser.py",
+    "sha256": "6a2c0562891eea9735332f638908c9362fa7eba7a0eb01a1e1c957aa04a8f480",
+    "created_at": "2026-12-19 02:49:13",
+    "created_at_ts": 1797648553,
+    "metadata": {
+      "name": "UserAutoReply",
+      "author": "0pyr",
+      "description": "Automatically reply to specific users when they send messages",
+      "usage": "<p>autoreply <@user/UserID> <reply text> OR <p>ar <@user/UserID> <reply text>\n    USER AUTO REPLY SCRIPT\n    ----------------------\n\n    Automatically sends a reply whenever a specified user sends a message.\n    Uses Discord's native reply feature to reply directly to their messages.\n\n    COMMANDS:\n    <p>autoreply <@user/UserID> <reply text> - Set an auto-reply for a user\n    <p>autoreply list - Show all active auto-replies in this context\n    <p>autoreply remove <@user/UserID> - Remove auto-reply for a user\n    <p>autoreply clear - Remove all auto-replies in this context\n    <p>autoreply toggle - Enable/disable auto-replies globally\n    <p>autoreply delay <seconds> - Set delay before replying (0-60 seconds, default: 0)\n\n    ALIAS: <p>ar (shorthand for <p>autoreply)\n\n    EXAMPLES:\n    <p>autoreply @John Hey there buddy!\n    <p>autoreply 123456789012345678 Stop spamming dude\n    <p>autoreply list\n    <p>autoreply remove @John\n    <p>autoreply delay 2\n    <p>autoreply toggle\n\n    Or use the short alias:\n    <p>ar @John Hey there buddy!\n    <p>ar list\n\n    NOTES:\n    - Auto-replies are context-specific (server or DM)\n    - Uses Discord's reply feature to reply directly to messages\n    - Can add a delay to make replies look more natural\n    - Toggle on/off without losing your saved replies\n    - Replies are sent as the selfbot (you)\n    - Configuration saved to: json/UserAutoReplyConf.json"
+    },
+    "featured": false,
+    "rating": {
+      "average": 0.0,
+      "count": 0
+    },
+    "downloads": 0
+  },
+  {
+    "name": "autoresponder.py",
+    "category": "Automation",
+    "path": "scripts/Automation/autoresponder.py",
+    "sha256": "6bd79c522307208f1f1ee523bb199ff25c596166a4b77f80e97a771ba0810bfe",
+    "created_at": "2026-12-19 02:49:13",
+    "created_at_ts": 1797648553,
+    "metadata": {
+      "name": "Auto Responder [UI]",
+      "author": "Factz",
+      "description": "Auto-responder with pattern matching, response rotation, typing delay, and UI management.",
+      "usage": "<p>autoresponder help"
+    },
+    "featured": false,
+    "rating": {
+      "average": 0.0,
+      "count": 0
+    },
+    "downloads": 0
+  },
+  {
+    "name": "broadcaster.py",
+    "category": "Automation",
+    "path": "scripts/Automation/broadcaster.py",
+    "sha256": "e435b257bacb513d9490b72d810f9a5fb4e3479c4e3d8e697ae00b322a47c436",
+    "created_at": "2026-12-19 02:49:13",
+    "created_at_ts": 1797648553,
+    "metadata": {
+      "name": "Broadcaster [UI]",
+      "author": "Factz",
+      "description": "Multi-channel message and advertisement broadcaster with scheduled rotations, channel pools, and UI management.",
+      "usage": "<p>bc help | <p>bc status | <p>bc list | <p>bc post <name> | <p>bc toggle <name>"
+    },
+    "featured": false,
+    "rating": {
+      "average": 0.0,
+      "count": 0
+    },
+    "downloads": 0
+  },
+  {
+    "name": "command_responder.py",
+    "category": "Automation",
+    "path": "scripts/Automation/command_responder.py",
+    "sha256": "99305e71ea2550d9612137c8c038a71300288613cc758a59a705cc3b14b129d9",
+    "created_at": "21 March 2025, at 07:08:37",
+    "created_at_ts": 1742540917,
+    "metadata": {
+      "name": "Commands Responder",
+      "author": "Flixer",
+      "description": "Responds to commands run by other users (channel and dms) with a message chosen by you",
+      "usage": "No commands, works in background (setup in the code to use)"
+    },
+    "featured": false,
+    "rating": {
+      "score": 4.62,
+      "rates": 4,
+      "userRating": null
+    },
+    "downloads": 1
+  },
+  {
+    "name": "customcommandrunner.py",
+    "category": "Automation",
+    "path": "scripts/Automation/customcommandrunner.py",
+    "sha256": "2fe76aec862fae1e3223a1507f91b83ff0c323921e0c32baea06b78ab63486df",
+    "created_at": "2026-12-19 02:49:13",
+    "created_at_ts": 1797648553,
+    "metadata": {
+      "name": "Custom Command Runner",
+      "author": "Luxed",
+      "description": "Runs user-defined custom commands in specified channels via a UI.",
+      "usage": "UI Script"
+    },
+    "featured": false,
+    "rating": {
+      "average": 0.0,
+      "count": 0
+    },
+    "downloads": 0
+  },
+  {
+    "name": "Everyone responder V2.py",
+    "category": "Automation",
+    "path": "scripts/Automation/Everyone responder V2.py",
+    "sha256": "bad26f805f4b7cecb4a6ddf4edf72e26fe7b4e3f98da2a6a3038c3a6e9b79ba1",
+    "created_at": "21 March 2025, at 19:34:18",
+    "created_at_ts": 1742585658,
+    "metadata": {
+      "name": "@everyone Ping Responder V1.2",
+      "author": "Boredom + Claude",
+      "description": "Responds to everyone pings with a fallback reaction",
+      "usage": "<p>pingresponse on/off\n<p>pingthreshold <number>\n<p>pingmessage <message> (or blank to disable message response)\n<p>pingemoji <emoji> (or blank to disable emoji reaction)\n<p>addpingserver <server_id>\n<p>removepingserver <server_id>\n<p>listpingservers\n<p>pingstatus"
+    },
+    "featured": false,
+    "rating": null,
+    "downloads": 0
+  },
+  {
+    "name": "giveawayjoiner.py",
+    "category": "Automation",
+    "path": "scripts/Automation/giveawayjoiner.py",
+    "sha256": "2b5d812823e4a2bf0ae7f5a98c541b7fd7a04e169b8f353509abd19debaf7d6e",
+    "created_at": "2026-12-19 02:49:13",
+    "created_at_ts": 1797648553,
+    "metadata": {
+      "name": "Giveaway Joiner",
+      "author": "Luxed",
+      "description": "Universal multi-token giveaway detection and auto-join system with blacklist filtering and analytics",
+      "usage": "UI OR [p]gw add <message_id>"
+    },
+    "featured": false,
+    "rating": {
+      "average": 0.0,
+      "count": 0
+    },
+    "downloads": 0
+  },
+  {
+    "name": "KeywordAutoReplyV1.2.py",
+    "category": "Automation",
+    "path": "scripts/Automation/KeywordAutoReplyV1.2.py",
+    "sha256": "9b13f556a3c676fb35ccf7ccfc899637cb0220e4c89c20ef9a940f486529e18a",
+    "created_at": "21 March 2025, at 07:08:38",
+    "created_at_ts": 1742540918,
+    "metadata": {
+      "name": "Keyword Auto-Reply",
+      "author": "thedorekaczynski",
+      "description": "Automatically replies to messages containing specific keywords",
+      "usage": "<p>autoreply add <keyword> | <response> [--channel <channel_id>] [--user <user_id>] [--server <server_id>]\n<p>autoreply remove <keyword> [--channel <channel_id>] [--user <user_id>] [--server <server_id>]\n<p>autoreply list\n<p>autoreply toggle"
+    },
+    "featured": false,
+    "rating": {
+      "score": 5.0,
+      "rates": 1,
+      "userRating": null
+    },
+    "downloads": 0
+  },
+  {
+    "name": "messagescheduler.py",
+    "category": "Automation",
+    "path": "scripts/Automation/messagescheduler.py",
+    "sha256": "cec15f1e427891c9b88185a7c697a3dae5e27b38b0fc5d0153d9cc9fc5ba61ef",
+    "created_at": "2026-12-19 02:49:13",
+    "created_at_ts": 1797648553,
+    "metadata": {
+      "name": "Message Scheduler",
+      "author": "Hay",
+      "description": "Sends repeating messages to specified channels with independent delays.",
+      "usage": ".sendmessages <name>, triple_quoted_message, <channel>, <delay_seconds>"
+    },
+    "featured": false,
+    "rating": {
+      "average": 0.0,
+      "count": 0
+    },
+    "downloads": 0
+  },
+  {
+    "name": "msgdeleterar.py",
+    "category": "Automation",
+    "path": "scripts/Automation/msgdeleterar.py",
+    "sha256": "14ddd53f24984a9115f46adf451fc58dfbc2f3c0681a6a3301fce3b39d66f0b5",
+    "created_at": "21 March 2025, at 07:08:38",
+    "created_at_ts": 1742540918,
+    "metadata": {
+      "name": "Message Deleter",
+      "author": "Polak",
+      "description": "Automates the deletion of messages based on custom settings.",
+      "usage": "<p>artoggle, <p>arinterval <seconds>, <p>arblacklist <add|remove> <guildid>, <p>archangeid"
+    },
+    "featured": false,
+    "rating": {
+      "score": 5.0,
+      "rates": 2,
+      "userRating": null
+    },
+    "downloads": 1
+  },
+  {
+    "name": "reactlatest.py",
+    "category": "Automation",
+    "path": "scripts/Automation/reactlatest.py",
+    "sha256": "93083d89a080be697f4b9a859faac1083bfa7e55db989f3c5b05990690bf92db",
+    "created_at": "2026-12-19 02:49:13",
+    "created_at_ts": 1797648553,
+    "metadata": {
+      "name": "Latest Message Reactor",
+      "author": "Syn",
+      "description": "Reacts to the latest message in a Discord channel with a specified emoji.",
+      "usage": "Use (prefix)reactlatest"
+    },
+    "featured": false,
+    "rating": {
+      "average": 0.0,
+      "count": 0
+    },
+    "downloads": 0
+  },
+  {
+    "name": "Slash Command Scheduler V1.3.py",
+    "category": "Automation",
+    "path": "scripts/Automation/Slash Command Scheduler V1.3.py",
+    "sha256": "a2f93c8d95aa15131a8980d78997ffb1699336264d340e396ad0380b85a62d1f",
+    "created_at": "29 March 2025, at 10:02:36",
+    "created_at_ts": 1743242556,
+    "metadata": {
+      "name": "Slash Command Scheduler V1.3",
+      "author": "Boredom",
+      "description": "Schedule automatic slash commands with configurable delays, with new kill command",
+      "usage": "<p>cmdadd <bot_id> <command> <delay_minutes> [args...]\n<p>cmdstatus - View all active scheduled commands\n<p>cmdstop [id] - Stop a specific command or all commands\n<p>cmdstats - View usage statistics\n<p>cmdhelp - Show detailed help information  # <------HELPCMD--------\n<p>cmdkill - Emergency stop the entire scheduler"
+    },
+    "featured": false,
+    "rating": {
+      "score": 2.5,
+      "rates": 3,
+      "userRating": null
+    },
+    "downloads": 0
+  },
+  {
+    "name": "StickyMessages.py",
+    "category": "Automation",
+    "path": "scripts/Automation/StickyMessages.py",
+    "sha256": "5647133d45fa5d40cc85038de2f2a5dace1cbac9e6ee1d8a8aa9327ae32d1529",
+    "created_at": "21 March 2025, at 07:08:39",
+    "created_at_ts": 1742540919,
+    "metadata": {
+      "name": "Sticky Messages",
+      "author": "Flixer",
+      "description": "Send sticky messages to specific channels, ensuring they remain at the top.",
+      "usage": "sm <channel> <delay> <message>"
+    },
+    "featured": false,
+    "rating": {
+      "score": 4.79,
+      "rates": 7,
+      "userRating": null
+    },
+    "downloads": 1
+  },
+  {
+    "name": "temp_message.py",
+    "category": "Automation",
+    "path": "scripts/Automation/temp_message.py",
+    "sha256": "df252d4801c13e11e997b1fa1387f478311343a3fa1f4a75ba8f126d2b64f03e",
+    "created_at": "21 March 2025, at 07:08:39",
+    "created_at_ts": 1742540919,
+    "metadata": {
+      "name": "Temp Message",
+      "author": "glowx",
+      "description": "Send a temporary message that deletes itself after a specified duration",
+      "usage": "[p]tempmsg <time><s/m> <message>"
+    },
+    "featured": false,
+    "rating": null,
+    "downloads": 1
+  },
+  {
+    "name": "ticketReplier.py",
+    "category": "Automation",
+    "path": "scripts/Automation/ticketReplier.py",
+    "sha256": "a398419fed8f7097f66816f943177f338196e23455db33cbd993e28cdba9bd96",
+    "created_at": "21 March 2025, at 07:08:39",
+    "created_at_ts": 1742540919,
+    "metadata": {
+      "name": "Ticket Replier",
+      "author": "Flixer",
+      "description": "Ticket replier supporting multi type tickets and multiple servers",
+      "usage": "Works passively after its edited correctly in the script editor"
+    },
+    "featured": false,
+    "rating": {
+      "score": 4.92,
+      "rates": 6,
+      "userRating": null
+    },
+    "downloads": 1
+  },
+  {
+    "name": "timedrepeat.py",
+    "category": "Automation",
+    "path": "scripts/Automation/timedrepeat.py",
+    "sha256": "ed557e08e6e90b4597d21e7f5dc4c7fec2c19f44963ad0e82658667368fb320c",
+    "created_at": "2026-12-19 02:49:13",
+    "created_at_ts": 1797648553,
+    "metadata": {
+      "name": "Timed Message Repeater",
+      "author": "Syn",
+      "description": "Sends custom messages at specified time intervals",
+      "usage": ".timedrepeat <time> <message>"
+    },
+    "featured": false,
+    "rating": {
+      "average": 0.0,
+      "count": 0
+    },
+    "downloads": 0
+  },
+  {
+    "name": "betterpayments.py",
+    "category": "Crypto",
+    "path": "scripts/Crypto/betterpayments.py",
+    "sha256": "0b8f08a39c618804b9f63b0ed1a7b3a5c11528f1502b47d86c5a4b4d3e1c1041",
+    "created_at": "2026-12-19 02:49:13",
+    "created_at_ts": 1797648553,
+    "metadata": {
+      "name": "Better Payments",
+      "author": "m1nx",
+      "description": "Native message forwarding for payment embeds across channels and DMs.",
+      "usage": "<p>createpayment <name> <message_id_or_link> | <p>deletepayment <name> | <p>payments"
+    },
+    "featured": false,
+    "rating": {
+      "average": 0.0,
+      "count": 0
+    },
+    "downloads": 0
+  },
+  {
+    "name": "checkbtc.py",
+    "category": "Crypto",
+    "path": "scripts/Crypto/checkbtc.py",
+    "sha256": "bee3f70971fbc8fea1ecaf40bf5e7db95c16807051c3e627e08883d0a02b1320",
+    "created_at": "2026-12-19 02:49:13",
+    "created_at_ts": 1797648553,
+    "metadata": {
+      "name": "checkbtc",
+      "author": "Nighty Community",
+      "description": "Crypto command(s): <p>checkbtc",
+      "usage": "<p>checkbtc"
+    },
+    "featured": false,
+    "rating": {
+      "average": 0.0,
+      "count": 0
+    },
+    "downloads": 0
+  },
+  {
+    "name": "checkltc.py",
+    "category": "Crypto",
+    "path": "scripts/Crypto/checkltc.py",
+    "sha256": "9b6b16456ecb52124647c313da30d6f8d8ad2d8f62f4c530496015f411667d79",
+    "created_at": "2026-12-19 02:49:13",
+    "created_at_ts": 1797648553,
+    "metadata": {
+      "name": "checkltc",
+      "author": "Nighty Community",
+      "description": "Crypto command(s): <p>checkltc",
+      "usage": "<p>checkltc"
+    },
+    "featured": false,
+    "rating": {
+      "average": 0.0,
+      "count": 0
+    },
+    "downloads": 0
+  },
+  {
+    "name": "cryptoinfo.py",
+    "category": "Crypto",
+    "path": "scripts/Crypto/cryptoinfo.py",
+    "sha256": "ecb5872c2b7db5c8c35520f35cd6d181b60888574dc97b377e1545bb6cd99310",
+    "created_at": "2026-12-19 02:49:13",
+    "created_at_ts": 1797648553,
+    "metadata": {
+      "name": "Crypto Address Info v1.10",
+      "author": "simnJS",
+      "description": "Fetches information about cryptocurrency addresses.",
+      "usage": "<p>cryptoinfo <currency> <address>"
+    },
+    "featured": false,
+    "rating": {
+      "average": 0.0,
+      "count": 0
+    },
+    "downloads": 0
+  },
+  {
+    "name": "paymentsv2.py",
+    "category": "Crypto",
+    "path": "scripts/Crypto/paymentsv2.py",
+    "sha256": "33cd08eead6f0c7c4c363903596ba1ccf313e78da6aba7ebfd8863fa1a652515",
+    "created_at": "29 March 2025, at 10:06:02",
+    "created_at_ts": 1743242762,
+    "metadata": {
+      "name": "Payment Settings V2",
+      "author": "rico x Wraith",
+      "description": "UI Script | Configure payment information display through a user interface",
+      "usage": "UI Script"
+    },
+    "featured": false,
+    "rating": {
+      "score": 3.3,
+      "rates": 10,
+      "userRating": null
+    },
+    "downloads": 0
+  },
+  {
+    "name": "txlookup.py",
+    "category": "Crypto",
+    "path": "scripts/Crypto/txlookup.py",
+    "sha256": "0e7b353dae638dc24a99574a7a4d9c0df5a26ed7d4193d205c9451be36248554",
+    "created_at": "2026-12-19 02:49:13",
+    "created_at_ts": 1797648553,
+    "metadata": {
+      "name": "Universal TX Checker",
+      "author": "icetea_lemon",
+      "description": "Checks BTC, BCH, ETH, LTC, DOGE, DASH (via BlockCypher) and SOL (via public RPC).",
+      "usage": "UI Script | Enter TX hash only"
+    },
+    "featured": false,
+    "rating": {
+      "average": 0.0,
+      "count": 0
+    },
+    "downloads": 0
+  },
+  {
+    "name": "accountcleaner.py",
+    "category": "Discord",
+    "path": "scripts/Discord/accountcleaner.py",
+    "sha256": "574b4c199dc91b48724e275c46b2bbd27f66df29c885065f62565236d3aef60d",
+    "created_at": "2026-12-19 02:49:13",
+    "created_at_ts": 1797648553,
+    "metadata": {
+      "name": "Account Cleaner",
+      "author": "Twister",
+      "description": "Clean your Discord account: remove all friends, leave all servers/groups, delete all your own messages.",
+      "usage": "Click buttons to clean up your account"
+    },
+    "featured": false,
+    "rating": {
+      "average": 0.0,
+      "count": 0
+    },
+    "downloads": 0
+  },
+  {
+    "name": "authmanager.py",
+    "category": "Discord",
+    "path": "scripts/Discord/authmanager.py",
+    "sha256": "964c02fba3a3aaf3916e99f91fbdd5882784885bd9ab9f87c294706f87601c38",
+    "created_at": "2026-12-19 02:49:13",
+    "created_at_ts": 1797648553,
+    "metadata": {
+      "name": "Authorization Manager",
+      "author": "Factz",
+      "description": "Manage authorized apps on your Discord account.",
+      "usage": "<p>authlist | <p>deauth <auth_id(s)|all> | <p>authwl add/remove <app_id(s)|all>"
+    },
+    "featured": false,
+    "rating": {
+      "average": 0.0,
+      "count": 0
+    },
+    "downloads": 0
+  },
+  {
+    "name": "betterspam.py",
+    "category": "Discord",
+    "path": "scripts/Discord/betterspam.py",
+    "sha256": "90af68d777d1be1fefe45235fc77470671e63b65ca3de4cbd260769ccf9412f2",
+    "created_at": "2026-12-19 02:49:13",
+    "created_at_ts": 1797648553,
+    "metadata": {
+      "name": "Better Spam [UI]",
+      "author": "Factz",
+      "description": "Channel spammer using initial messages and fast edits.",
+      "usage": "<p>spam help | <p>spam start | <p>spam stop | <p>spam status"
+    },
+    "featured": false,
+    "rating": {
+      "average": 0.0,
+      "count": 0
+    },
+    "downloads": 0
+  },
+  {
+    "name": "Context Search.py",
+    "category": "Discord",
+    "path": "scripts/Discord/Context Search.py",
+    "sha256": "27cbc41690be8f88010ab57c83ed18c0d7589c3be986dab03f96d56d5eb04e83",
+    "created_at": "21 March 2025, at 07:08:37",
+    "created_at_ts": 1742540917,
+    "metadata": {
+      "name": "Context Search",
+      "author": "zmni",
+      "description": "Monitors specific words in your specified channels.",
+      "usage": "[p]csearch [on|off] | [p]csearch_add <words> <target>"
+    },
+    "featured": false,
+    "rating": null,
+    "downloads": 1
+  },
+  {
+    "name": "Devmode.py",
+    "category": "Discord",
+    "path": "scripts/Discord/Devmode.py",
+    "sha256": "03d9e58e390c6ce743deae1b87ccb0bb15207bd85a15920beeddedcf9e0d621b",
+    "created_at": "2026-12-19 02:49:13",
+    "created_at_ts": 1797648553,
+    "metadata": {
+      "name": "Devmode",
+      "author": "Nighty Community",
+      "description": "Discord command(s): <p>devmode",
+      "usage": "<p>devmode"
+    },
+    "featured": false,
+    "rating": {
+      "average": 0.0,
+      "count": 0
+    },
+    "downloads": 0
+  },
+  {
+    "name": "dmcleaner.py",
+    "category": "Discord",
+    "path": "scripts/Discord/dmcleaner.py",
+    "sha256": "8556d1179a23d3b90dced462316037cefbb7f47e9f74911edf980f00d19fb27b",
+    "created_at": "2026-12-19 02:49:13",
+    "created_at_ts": 1797648553,
+    "metadata": {
+      "name": "DM Cleaner",
+      "author": "factz",
+      "description": "Deletes the last N messages you sent in every DM, then optionally sends a follow-up message to each person.",
+      "usage": "<p>dmclean"
+    },
+    "featured": false,
+    "rating": {
+      "average": 0.0,
+      "count": 0
+    },
+    "downloads": 0
+  },
+  {
+    "name": "friendmanager.py",
+    "category": "Discord",
+    "path": "scripts/Discord/friendmanager.py",
+    "sha256": "e4819b2d679f5594dcbbcc1de4446fba746338c720b6570aaffbaf267cb025fd",
+    "created_at": "2026-12-19 02:49:13",
+    "created_at_ts": 1797648553,
+    "metadata": {
+      "name": "Friend Manager Pro",
+      "author": "X",
+      "description": "Manage your Discord friends with bulk operations and whitelist protection",
+      "usage": "Mass unfriend with safety features and friend list management"
+    },
+    "featured": false,
+    "rating": {
+      "average": 0.0,
+      "count": 0
+    },
+    "downloads": 0
+  },
+  {
+    "name": "gcprotector.py",
+    "category": "Discord",
+    "path": "scripts/Discord/gcprotector.py",
+    "sha256": "15eb387439592c13a658a4d3b361613e7254c9ee7746db79996e632cffa0e41b",
+    "created_at": "2026-12-19 02:49:13",
+    "created_at_ts": 1797648553,
+    "metadata": {
+      "name": "GC Name Protector",
+      "author": "0pyr",
+      "description": "Protects a Group DM's name from being changed by others.",
+      "usage": "<p>gcprotect <new name> | <p>gcprotect <Group ID> <new name>"
+    },
+    "featured": false,
+    "rating": {
+      "average": 0.0,
+      "count": 0
+    },
+    "downloads": 0
+  },
+  {
+    "name": "gprole.py",
+    "category": "Discord",
+    "path": "scripts/Discord/gprole.py",
+    "sha256": "2f77521c212daeed9907988f7de9006e90289d2d9f2ad26bc3eba2285a611fb4",
+    "created_at": "21 March 2025, at 07:08:37",
+    "created_at_ts": 1742540917,
+    "metadata": {
+      "name": "GhostPingRole",
+      "author": "glowx",
+      "description": "Ghostping a role",
+      "usage": "[p]gprole"
+    },
+    "featured": false,
+    "rating": null,
+    "downloads": 1
+  },
+  {
+    "name": "groupmanager.py",
+    "category": "Discord",
+    "path": "scripts/Discord/groupmanager.py",
+    "sha256": "36a66990e5217699dd4e324f0d9ebcd5bcdf810163e54768971c75d971c13dee",
+    "created_at": "2026-12-19 02:49:13",
+    "created_at_ts": 1797648553,
+    "metadata": {
+      "name": "Group Chat Manager",
+      "author": "Krispcode",
+      "description": "Manage Discord group chats with nojoin, noleave, and lockdown features",
+      "usage": "<p>gm <subcommand> [args] - See <p>gm help for details"
+    },
+    "featured": false,
+    "rating": {
+      "average": 0.0,
+      "count": 0
+    },
+    "downloads": 0
+  },
+  {
+    "name": "guildtagchanger.py",
+    "category": "Discord",
+    "path": "scripts/Discord/guildtagchanger.py",
+    "sha256": "b0b0366df7bede7710adde14893cf98e4292964c6feb0436364c836d9ef05319",
+    "created_at": "04 May 2025, at 01:22:58",
+    "created_at_ts": 1746321778,
+    "metadata": {
+      "name": "Guild tag changer - Linux",
+      "author": "Linux,Claude AI, GPT 4o",
+      "description": "This script automatically changes your Discord guild tags at regular intervals.",
+      "usage": ""
+    },
+    "featured": false,
+    "rating": {
+      "score": 3.42,
+      "rates": 6,
+      "userRating": null
+    },
+    "downloads": 0
+  },
+  {
+    "name": "honeypot.py",
+    "category": "Discord",
+    "path": "scripts/Discord/honeypot.py",
+    "sha256": "9f0b8eb8d78cd8d9edc6a7abe332f9fb0615be02fe65b59aec9372d71cc26a06",
+    "created_at": "2026-12-19 02:49:13",
+    "created_at_ts": 1797648553,
+    "metadata": {
+      "name": "Honeypot",
+      "author": "factz",
+      "description": "Advanced honeypot & bait channel defense system with channel pool picker, granular role/user/permission whitelisting, automated actions (delete, kick, ban, timeout), live telemetry, and incident logging.",
+      "usage": "UI Script — opens in Honeypot tab. Chat commands: <p>honeypot status | on | off | add <ch_id> | remove <ch_id> | clear"
+    },
+    "featured": false,
+    "rating": {
+      "average": 0.0,
+      "count": 0
+    },
+    "downloads": 0
+  },
+  {
+    "name": "impersonate.py",
+    "category": "Discord",
+    "path": "scripts/Discord/impersonate.py",
+    "sha256": "83636826530658e2448f4c919f52901207a6a901c4013c6a8f00ef148f5a085b",
+    "created_at": "21 March 2025, at 07:08:38",
+    "created_at_ts": 1742540918,
+    "metadata": {
+      "name": "Impersonate a Person - Fixed",
+      "author": "ogn",
+      "description": "Uses display name to impersonate with webhook",
+      "usage": "imi <@user> <text>"
+    },
+    "featured": false,
+    "rating": {
+      "score": 4.8,
+      "rates": 5,
+      "userRating": null
+    },
+    "downloads": 1
+  },
+  {
+    "name": "iperms.py",
+    "category": "Discord",
+    "path": "scripts/Discord/iperms.py",
+    "sha256": "9e8b8fa6c6eb0988d4a95856d8872d6c41bcfd5e5797a461085b4c900c6a06e3",
+    "created_at": "2026-12-19 02:49:13",
+    "created_at_ts": 1797648553,
+    "metadata": {
+      "name": "Interactive Permission Setter",
+      "author": "0pyr",
+      "description": "Step-by-step guided flow: pick a channel, pick a role, pick permissions to set. No memorizing IDs.",
+      "usage": "<p>setperms, <p>iperms, or <p>sp to start the flow. Type 'cancel' at any step to abort.\n    INTERACTIVE PERMISSION SETTER\n    ------------------------------\n\n    Guided multi-step flow for setting channel permissions.\n    Run the command and it'll walk you through it like you're five.\n\n    Step 1 — Lists all channels. You type a number to pick one.\n    Step 2 — Lists all roles. You type a number to pick one.\n    Step 3 — Lists permissions with their current state. You type numbers to toggle.\n    Step 4 — Confirm and apply. Or cancel.\n\n    COMMANDS:\n    <p>setperms        - Start the interactive permission setup flow\n\n    NOTES:\n    - Only responds to your own messages during the flow (selfbot only).\n    - Type 'cancel' at any step to abort.\n    - Multiple sessions not supported — finish or cancel before starting a new one."
+    },
+    "featured": false,
+    "rating": {
+      "average": 0.0,
+      "count": 0
+    },
+    "downloads": 0
+  },
+  {
+    "name": "leaveallservers.py",
+    "category": "Discord",
+    "path": "scripts/Discord/leaveallservers.py",
+    "sha256": "b7e7182bd5f913759caf5befbe779ad205c8680ddb054d1c4986414d61390698",
+    "created_at": "21 March 2025, at 07:08:38",
+    "created_at_ts": 1742540918,
+    "metadata": {
+      "name": "Leave Servers",
+      "author": "X",
+      "description": "Leaves all servers except whitelisted ones",
+      "usage": "Use (prefix)leaveall"
+    },
+    "featured": false,
+    "rating": {
+      "score": 2.83,
+      "rates": 3,
+      "userRating": null
+    },
+    "downloads": 1
+  },
+  {
+    "name": "massdm.py",
+    "category": "Discord",
+    "path": "scripts/Discord/massdm.py",
+    "sha256": "3abfb5c108c4444fcfa2dfab14f594a5c8e31c05f91985195c5467cac97d0935",
+    "created_at": "21 March 2025, at 07:08:38",
+    "created_at_ts": 1742540918,
+    "metadata": {
+      "name": "Mass DM",
+      "author": "dani",
+      "description": "Mass DMs every user from your friend list",
+      "usage": "UI Script"
+    },
+    "featured": false,
+    "rating": {
+      "score": 4.57,
+      "rates": 7,
+      "userRating": null
+    },
+    "downloads": 1
+  },
+  {
+    "name": "messagecleaner.py",
+    "category": "Discord",
+    "path": "scripts/Discord/messagecleaner.py",
+    "sha256": "2fb4e4c05dad9a5c2b10be5cec2ba1ce6a784173c2bcb8d154d4b409538a6e5a",
+    "created_at": "2026-12-19 02:49:13",
+    "created_at_ts": 1797648553,
+    "metadata": {
+      "name": "Message Cleaner",
+      "author": "7xeh",
+      "description": "Delete your own Discord messages from servers, groups, or DMs with UI helpers and the dpm command.",
+      "usage": "dpm <amount|all>"
+    },
+    "featured": false,
+    "rating": {
+      "average": 0.0,
+      "count": 0
+    },
+    "downloads": 0
+  },
+  {
+    "name": "mostreacted.py",
+    "category": "Discord",
+    "path": "scripts/Discord/mostreacted.py",
+    "sha256": "9fa9b0691bf0840e50a465dd2e9ed33aaa8ec09626e65f0e28e5cf4c019a5a2e",
+    "created_at": "2026-12-19 02:49:13",
+    "created_at_ts": 1797648553,
+    "metadata": {
+      "name": "Most Reacted",
+      "author": "0pyr",
+      "description": "Finds the most reacted message in a channel.",
+      "usage": "<p>mostreacted <channelID>"
+    },
+    "featured": false,
+    "rating": {
+      "average": 0.0,
+      "count": 0
+    },
+    "downloads": 0
+  },
+  {
+    "name": "New Account Restrictor.py",
+    "category": "Discord",
+    "path": "scripts/Discord/New Account Restrictor.py",
+    "sha256": "4c8b8ec59d6c400070c46c9df825486aa04a821e8b22ec14fadf767fc41ea6a5",
+    "created_at": "04 May 2025, at 01:22:58",
+    "created_at_ts": 1746321778,
+    "metadata": {
+      "name": "New Account Restrictor",
+      "author": "jealousy",
+      "description": "Restricts new accounts from sending files/links and limits them to basic messaging",
+      "usage": "`.restrict setup <server_id>` - Set up in a server\n`.restrict on/off` - Enable/disable the system\n`.restrict days <number>` - Set minimum account age\n`.restrict role <name>` - Set role name\n`.restrict status` - Check current settings\n`.restrict reset` - Clear user cache\n`.restrict kill` - Stop script"
+    },
+    "featured": false,
+    "rating": {
+      "score": 5.0,
+      "rates": 2,
+      "userRating": null
+    },
+    "downloads": 0
+  },
+  {
+    "name": "notifmanager.py",
+    "category": "Discord",
+    "path": "scripts/Discord/notifmanager.py",
+    "sha256": "9d98305d6f50e5c9f8e2752502ef344431846133f4a14287b80910a164ce6218",
+    "created_at": "2026-12-19 02:49:13",
+    "created_at_ts": 1797648553,
+    "metadata": {
+      "name": "Server Notification Manager",
+      "author": "Factz",
+      "description": "mutes all useless pings in servers.",
+      "usage": "<p>setnotifs"
+    },
+    "featured": false,
+    "rating": {
+      "average": 0.0,
+      "count": 0
+    },
+    "downloads": 0
+  },
+  {
+    "name": "nowelcome.py",
+    "category": "Discord",
+    "path": "scripts/Discord/nowelcome.py",
+    "sha256": "c52e31960fc428d7b4e0871090794ffca548152f7b988e2db6e27829f3a70ee0",
+    "created_at": "2026-12-19 02:49:13",
+    "created_at_ts": 1797648553,
+    "metadata": {
+      "name": "nowelcome",
+      "author": "Nighty Community",
+      "description": "Discord community script",
+      "usage": ""
+    },
+    "featured": false,
+    "rating": {
+      "average": 0.0,
+      "count": 0
+    },
+    "downloads": 0
+  },
+  {
+    "name": "nuker.py",
+    "category": "Discord",
+    "path": "scripts/Discord/nuker.py",
+    "sha256": "b10f3c42548e4287e62ec8034e7acfedf78b9a6f53e0da8c0064df055e50455f",
+    "created_at": "2026-12-19 02:49:13",
+    "created_at_ts": 1797648553,
+    "metadata": {
+      "name": "Discord Server Nuker - Command Version",
+      "author": "Awizz",
+      "description": "Basic Nuker made by Awizz - Free Version",
+      "usage": "<p>nuke, <p>spam, <p>nukeset, <p>nukehelp"
+    },
+    "featured": false,
+    "rating": {
+      "average": 0.0,
+      "count": 0
+    },
+    "downloads": 0
+  },
+  {
+    "name": "PermanentInviteLink.py",
+    "category": "Discord",
+    "path": "scripts/Discord/PermanentInviteLink.py",
+    "sha256": "d2b63cfe0dc489fa4fae1107e54ee0fc4835aa05638e549811278766dbd102cf",
+    "created_at": "17 June 2025, at 09:38:39",
+    "created_at_ts": 1750153119,
+    "metadata": {
+      "name": "Permanent Invite Link",
+      "author": "ca0k",
+      "description": "Script to create a permanent invite link without using the server's vanity URL",
+      "usage": "Use (prefix)invite"
+    },
+    "featured": false,
+    "rating": {
+      "score": 4.17,
+      "rates": 3,
+      "userRating": null
+    },
+    "downloads": 1
+  },
+  {
+    "name": "TransferBans.py",
+    "category": "Discord",
+    "path": "scripts/Discord/TransferBans.py",
+    "sha256": "592686cdf950a449a769d2bd59c747d23f2fc386736e38a437b99e4fcaa08b6f",
+    "created_at": "21 March 2025, at 07:08:39",
+    "created_at_ts": 1742540919,
+    "metadata": {
+      "name": "Transfer Bans",
+      "author": "Luxed",
+      "description": "Transfers all bans from one server to another.",
+      "usage": "Use (prefix)transferbans (FromServerID) (ToServerID)"
+    },
+    "featured": false,
+    "rating": {
+      "score": 4.83,
+      "rates": 3,
+      "userRating": null
+    },
+    "downloads": 1
+  },
+  {
+    "name": "TransferBansV2.py",
+    "category": "Discord",
+    "path": "scripts/Discord/TransferBansV2.py",
+    "sha256": "73b9b8c867d3fc2eb731b641afd2aec750641e4b57787840673f91583f869321",
+    "created_at": "21 March 2025, at 07:08:39",
+    "created_at_ts": 1742540919,
+    "metadata": {
+      "name": "Transfer Bans V2",
+      "author": "Luxed",
+      "description": "Transfers all bans from one server to another.",
+      "usage": "Use (prefix)transferbans (FromServerID) (ToServerID) or use the UI"
+    },
+    "featured": false,
+    "rating": {
+      "score": 4.5,
+      "rates": 1,
+      "userRating": null
+    },
+    "downloads": 0
+  },
+  {
+    "name": "Welcome Message.py",
+    "category": "Discord",
+    "path": "scripts/Discord/Welcome Message.py",
+    "sha256": "6478e51ac129032b4dfc43953b77156cef9b19640dc617eff7863d1b12b9f1ac",
+    "created_at": "21 March 2025, at 07:08:40",
+    "created_at_ts": 1742540920,
+    "metadata": {
+      "name": "Welcome Message",
+      "author": "Polak",
+      "description": "Handles welcome messages for specified servers",
+      "usage": "<p>wlchelp, <p>updatewlc"
+    },
+    "featured": false,
+    "rating": {
+      "score": 4.5,
+      "rates": 1,
+      "userRating": null
+    },
+    "downloads": 1
+  },
+  {
+    "name": "whatplatform.py",
+    "category": "Discord",
+    "path": "scripts/Discord/whatplatform.py",
+    "sha256": "412ab8a6bf246a23fb7e47607afbd63ae2775f2e2725b8a7ffcfc85e45314b33",
+    "created_at": "2026-12-19 02:49:13",
+    "created_at_ts": 1797648553,
+    "metadata": {
+      "name": "whatplatform",
+      "author": "jagob",
+      "description": "Script to find what platform a given user is on.",
+      "usage": ".whatplatform <user - if blank then yourself>"
+    },
+    "featured": false,
+    "rating": {
+      "average": 0.0,
+      "count": 0
+    },
+    "downloads": 0
+  },
+  {
+    "name": "adler32.py",
+    "category": "Encryption",
+    "path": "scripts/Encryption/adler32.py",
+    "sha256": "4bbf1d8bf5adce558fbd88b7877e9f8bcd463a92dfdb19d600bb1bdd7d2b7d59",
+    "created_at": "2026-12-19 02:49:13",
+    "created_at_ts": 1797648553,
+    "metadata": {
+      "name": "adler32",
+      "author": "Nighty Community",
+      "description": "Encryption command(s): <p>adler32",
+      "usage": "<p>adler32"
+    },
+    "featured": false,
+    "rating": {
+      "average": 0.0,
+      "count": 0
+    },
+    "downloads": 0
+  },
+  {
+    "name": "ascii85.py",
+    "category": "Encryption",
+    "path": "scripts/Encryption/ascii85.py",
+    "sha256": "08b4bc882554b910982467dc1ddcc19a65c026e336be40b0b8117804c3bfbcb6",
+    "created_at": "2026-12-19 02:49:13",
+    "created_at_ts": 1797648553,
+    "metadata": {
+      "name": "ascii85",
+      "author": "Nighty Community",
+      "description": "Encryption command(s): <p>ascii85",
+      "usage": "<p>ascii85"
+    },
+    "featured": false,
+    "rating": {
+      "average": 0.0,
+      "count": 0
+    },
+    "downloads": 0
+  },
+  {
+    "name": "base32.py",
+    "category": "Encryption",
+    "path": "scripts/Encryption/base32.py",
+    "sha256": "0725a6c7c4e9c42d5d8769c21aab367bc845a99cf517ad197b53f01feabd4e61",
+    "created_at": "2026-12-19 02:49:13",
+    "created_at_ts": 1797648553,
+    "metadata": {
+      "name": "base32",
+      "author": "Nighty Community",
+      "description": "Encryption command(s): <p>base32",
+      "usage": "<p>base32"
+    },
+    "featured": false,
+    "rating": {
+      "average": 0.0,
+      "count": 0
+    },
+    "downloads": 0
+  },
+  {
+    "name": "base36.py",
+    "category": "Encryption",
+    "path": "scripts/Encryption/base36.py",
+    "sha256": "36dad18703dcaa02807588c8d9d62e7ebe07c3c052b52451408a34bd24460d8b",
+    "created_at": "2026-12-19 02:49:13",
+    "created_at_ts": 1797648553,
+    "metadata": {
+      "name": "base36",
+      "author": "Nighty Community",
+      "description": "Encryption command(s): <p>base36",
+      "usage": "<p>base36"
+    },
+    "featured": false,
+    "rating": {
+      "average": 0.0,
+      "count": 0
+    },
+    "downloads": 0
+  },
+  {
+    "name": "base85.py",
+    "category": "Encryption",
+    "path": "scripts/Encryption/base85.py",
+    "sha256": "45d4f7e0528789bad8291200704790d95f3d5791e61c6d4276da5071fb2fabbc",
+    "created_at": "2026-12-19 02:49:13",
+    "created_at_ts": 1797648553,
+    "metadata": {
+      "name": "base85",
+      "author": "Nighty Community",
+      "description": "Encryption command(s): <p>base85",
+      "usage": "<p>base85"
+    },
+    "featured": false,
+    "rating": {
+      "average": 0.0,
+      "count": 0
+    },
+    "downloads": 0
+  },
+  {
+    "name": "blake2b.py",
+    "category": "Encryption",
+    "path": "scripts/Encryption/blake2b.py",
+    "sha256": "5833b144137a44b257823a811d4bfab6308523c70d2de108a6767d1fba005370",
+    "created_at": "2026-12-19 02:49:13",
+    "created_at_ts": 1797648553,
+    "metadata": {
+      "name": "blake2b",
+      "author": "Nighty Community",
+      "description": "Encryption command(s): <p>blake2b",
+      "usage": "<p>blake2b"
+    },
+    "featured": false,
+    "rating": {
+      "average": 0.0,
+      "count": 0
+    },
+    "downloads": 0
+  },
+  {
+    "name": "blake2s.py",
+    "category": "Encryption",
+    "path": "scripts/Encryption/blake2s.py",
+    "sha256": "5fd35ad7e86a44d66866b2dca76ade306da92df9de246e1647255bb3403d4bf1",
+    "created_at": "2026-12-19 02:49:13",
+    "created_at_ts": 1797648553,
+    "metadata": {
+      "name": "blake2s",
+      "author": "Nighty Community",
+      "description": "Encryption command(s): <p>blake2s",
+      "usage": "<p>blake2s"
+    },
+    "featured": false,
+    "rating": {
+      "average": 0.0,
+      "count": 0
+    },
+    "downloads": 0
+  },
+  {
+    "name": "crc32.py",
+    "category": "Encryption",
+    "path": "scripts/Encryption/crc32.py",
+    "sha256": "0ec839f1ec34ba936cda8b7505149ba70f9d952fd9e467931aba14e2d1e2ffcd",
+    "created_at": "2026-12-19 02:49:13",
+    "created_at_ts": 1797648553,
+    "metadata": {
+      "name": "crc32",
+      "author": "Nighty Community",
+      "description": "Encryption command(s): <p>crc32",
+      "usage": "<p>crc32"
+    },
+    "featured": false,
+    "rating": {
+      "average": 0.0,
+      "count": 0
+    },
+    "downloads": 0
+  },
+  {
+    "name": "fnv32.py",
+    "category": "Encryption",
+    "path": "scripts/Encryption/fnv32.py",
+    "sha256": "0b76fbf0d48d7581508813f5b48370f4db4d94c3d2bcf07eb54e521eec1db504",
+    "created_at": "2026-12-19 02:49:13",
+    "created_at_ts": 1797648553,
+    "metadata": {
+      "name": "fnv32",
+      "author": "Nighty Community",
+      "description": "Encryption command(s): <p>fnv32",
+      "usage": "<p>fnv32"
+    },
+    "featured": false,
+    "rating": {
+      "average": 0.0,
+      "count": 0
+    },
+    "downloads": 0
+  },
+  {
+    "name": "Half Token.py",
+    "category": "Encryption",
+    "path": "scripts/Encryption/Half Token.py",
+    "sha256": "dee32b0ad87e463e1985b610bd7a2cc76e96d5a3d38e473fb038b9f8905547e9",
+    "created_at": "21 March 2025, at 07:08:37",
+    "created_at_ts": 1742540917,
+    "metadata": {
+      "name": "Half Token",
+      "author": "Imperf3ct",
+      "description": "Generate users half token.",
+      "usage": "halftoken @user"
+    },
+    "featured": false,
+    "rating": {
+      "score": 3.5,
+      "rates": 3,
+      "userRating": null
+    },
+    "downloads": 1
+  },
+  {
+    "name": "md5.py",
+    "category": "Encryption",
+    "path": "scripts/Encryption/md5.py",
+    "sha256": "65186a62ce2514f0c06c799ffdce492bced5947484d0e7783f52c05c7972c7b9",
+    "created_at": "2026-12-19 02:49:13",
+    "created_at_ts": 1797648553,
+    "metadata": {
+      "name": "md5",
+      "author": "Nighty Community",
+      "description": "Encryption command(s): <p>md5",
+      "usage": "<p>md5"
+    },
+    "featured": false,
+    "rating": {
+      "average": 0.0,
+      "count": 0
+    },
+    "downloads": 0
+  },
+  {
+    "name": "rot13.py",
+    "category": "Encryption",
+    "path": "scripts/Encryption/rot13.py",
+    "sha256": "89246538503b135cf0e951e30f366ef78c081e8d3f0ff7663b924fe81b8f2667",
+    "created_at": "2026-12-19 02:49:13",
+    "created_at_ts": 1797648553,
+    "metadata": {
+      "name": "rot13",
+      "author": "Nighty Community",
+      "description": "Encryption command(s): <p>rot13",
+      "usage": "<p>rot13"
+    },
+    "featured": false,
+    "rating": {
+      "average": 0.0,
+      "count": 0
+    },
+    "downloads": 0
+  },
+  {
+    "name": "SecretCipher-UI.py",
+    "category": "Encryption",
+    "path": "scripts/Encryption/SecretCipher-UI.py",
+    "sha256": "b707d53efa0d18e6a068a0e8060a264c69d6c5edbe4bb4f5fe2bff75c7c93abb",
+    "created_at": "05 May 2025, at 17:48:38",
+    "created_at_ts": 1746467318,
+    "metadata": {
+      "name": "SecretCipher UI",
+      "author": "Boredom",
+      "description": "Hide messages that only Nighty users can read with multi-layer encryption.",
+      "usage": "<p>xhide <message>\n<p>xshow <message>\n<p>xid <message_id>\nOR use the UI tab"
+    },
+    "featured": false,
+    "rating": {
+      "score": 4.5,
+      "rates": 1,
+      "userRating": null
+    },
+    "downloads": 0
+  },
+  {
+    "name": "sha1.py",
+    "category": "Encryption",
+    "path": "scripts/Encryption/sha1.py",
+    "sha256": "c5b159c9248189f387eddfdd15d8bfdc2af82b237df8153d4c367c9235383b16",
+    "created_at": "2026-12-19 02:49:13",
+    "created_at_ts": 1797648553,
+    "metadata": {
+      "name": "sha1",
+      "author": "Nighty Community",
+      "description": "Encryption command(s): <p>sha1",
+      "usage": "<p>sha1"
+    },
+    "featured": false,
+    "rating": {
+      "average": 0.0,
+      "count": 0
+    },
+    "downloads": 0
+  },
+  {
+    "name": "sha224.py",
+    "category": "Encryption",
+    "path": "scripts/Encryption/sha224.py",
+    "sha256": "630e2920eae914b8805c2de32ca60e22d15e8b8e18b760e01251c543e22481ea",
+    "created_at": "2026-12-19 02:49:13",
+    "created_at_ts": 1797648553,
+    "metadata": {
+      "name": "sha224",
+      "author": "Nighty Community",
+      "description": "Encryption command(s): <p>sha224",
+      "usage": "<p>sha224"
+    },
+    "featured": false,
+    "rating": {
+      "average": 0.0,
+      "count": 0
+    },
+    "downloads": 0
+  },
+  {
+    "name": "sha256.py",
+    "category": "Encryption",
+    "path": "scripts/Encryption/sha256.py",
+    "sha256": "a9f6417673b5e4e0255b5bbe1dc4e8caf954c147f6ab8c74b4b869fac7581f95",
+    "created_at": "2026-12-19 02:49:13",
+    "created_at_ts": 1797648553,
+    "metadata": {
+      "name": "sha256",
+      "author": "Nighty Community",
+      "description": "Encryption command(s): <p>sha256",
+      "usage": "<p>sha256"
+    },
+    "featured": false,
+    "rating": {
+      "average": 0.0,
+      "count": 0
+    },
+    "downloads": 0
+  },
+  {
+    "name": "sha384.py",
+    "category": "Encryption",
+    "path": "scripts/Encryption/sha384.py",
+    "sha256": "18b4df8850d5cb1bc47fb12663b72e0c3370bf8af53e079d044accaaa5f6cd1c",
+    "created_at": "2026-12-19 02:49:13",
+    "created_at_ts": 1797648553,
+    "metadata": {
+      "name": "sha384",
+      "author": "Nighty Community",
+      "description": "Encryption command(s): <p>sha384",
+      "usage": "<p>sha384"
+    },
+    "featured": false,
+    "rating": {
+      "average": 0.0,
+      "count": 0
+    },
+    "downloads": 0
+  },
+  {
+    "name": "sha512.py",
+    "category": "Encryption",
+    "path": "scripts/Encryption/sha512.py",
+    "sha256": "ba88b05b08b9c37bd000d665879ae1e4ccbc90a23f46780b9679b32832af7743",
+    "created_at": "2026-12-19 02:49:13",
+    "created_at_ts": 1797648553,
+    "metadata": {
+      "name": "sha512",
+      "author": "Nighty Community",
+      "description": "Encryption command(s): <p>sha512",
+      "usage": "<p>sha512"
+    },
+    "featured": false,
+    "rating": {
+      "average": 0.0,
+      "count": 0
+    },
+    "downloads": 0
+  },
+  {
+    "name": "dadfinder.py",
+    "category": "Fun",
+    "path": "scripts/Fun/dadfinder.py",
+    "sha256": "817d2881fc888ac0225869b1c0c5953d1888e876669e40b1208656f59d08e711",
+    "created_at": "2026-12-19 02:49:13",
+    "created_at_ts": 1797648553,
+    "metadata": {
+      "name": "dadfinder",
+      "author": "Nighty Community",
+      "description": "Fun command(s): <p>dadfinder",
+      "usage": "<p>dadfinder"
+    },
+    "featured": false,
+    "rating": {
+      "average": 0.0,
+      "count": 0
+    },
+    "downloads": 0
+  },
+  {
+    "name": "dadjokes.py",
+    "category": "Fun",
+    "path": "scripts/Fun/dadjokes.py",
+    "sha256": "09c9db90749d1decc9d248a870484aa106b3fc01e2b42b1d1c93d5bdd724a585",
+    "created_at": "2026-12-19 02:49:13",
+    "created_at_ts": 1797648553,
+    "metadata": {
+      "name": "dadjokes",
+      "author": "Nighty Community",
+      "description": "Send a random Dad Joke",
+      "usage": "<p>dadjoke"
+    },
+    "featured": false,
+    "rating": {
+      "average": 0.0,
+      "count": 0
+    },
+    "downloads": 0
+  },
+  {
+    "name": "Giveaway.py",
+    "category": "Fun",
+    "path": "scripts/Fun/Giveaway.py",
+    "sha256": "3bdc800216c6e2b3b94a9df4f2062cce3b2301dc769c741de20d4b8bf764dd32",
+    "created_at": "21 March 2025, at 07:08:37",
+    "created_at_ts": 1742540917,
+    "metadata": {
+      "name": "Giveaway Creator!",
+      "author": "DeFirestarRX",
+      "description": "Creates a giveaway! The time can range from seconds(s), minutes(m), or hours(h)!",
+      "usage": "giveaway <prize> <end> <winners>"
+    },
+    "featured": false,
+    "rating": {
+      "score": 4.9,
+      "rates": 5,
+      "userRating": null
+    },
+    "downloads": 1
+  },
+  {
+    "name": "giveawayV2.py",
+    "category": "Fun",
+    "path": "scripts/Fun/giveawayV2.py",
+    "sha256": "802dc3d86f8c8ddaf8e3cc0dfa3d3cc887691034a16cdbbce88099df428782d4",
+    "created_at": "21 March 2025, at 07:08:37",
+    "created_at_ts": 1742540917,
+    "metadata": {
+      "name": "Giveaway creator v2!",
+      "author": "InstantName",
+      "description": "Create your own giveaways! Supports <time> <winners> <prize> or <prize> <time> <winners>.",
+      "usage": "giveaway <duration> <winners> <prize>"
+    },
+    "featured": false,
+    "rating": {
+      "score": 5.0,
+      "rates": 4,
+      "userRating": null
+    },
+    "downloads": 0
+  },
+  {
+    "name": "hi.py",
+    "category": "Fun",
+    "path": "scripts/Fun/hi.py",
+    "sha256": "b86078de18fe83bc02b96293875c485eb7dc15d295cb40553d87e796e97cd790",
+    "created_at": "21 March 2025, at 07:08:37",
+    "created_at_ts": 1742540917,
+    "metadata": {
+      "name": "Hi toast",
+      "author": "nes",
+      "description": "script that says hello in toast notification",
+      "usage": "Use (prefix)hi"
+    },
+    "featured": false,
+    "rating": {
+      "score": 5.0,
+      "rates": 4,
+      "userRating": null
+    },
+    "downloads": 1
+  },
+  {
+    "name": "hiddenping.py",
+    "category": "Fun",
+    "path": "scripts/Fun/hiddenping.py",
+    "sha256": "e97f8a633d9bd1f19e26286a4f3312b27525c8388e3803102da8c0e4eff93510",
+    "created_at": "21 March 2025, at 07:08:37",
+    "created_at_ts": 1742540917,
+    "metadata": {
+      "name": "HiddenPing",
+      "author": "glowx",
+      "description": "Send a hidden ping with a message",
+      "usage": "[p]hiddenping <@user|@role|ID> <message>"
+    },
+    "featured": false,
+    "rating": {
+      "score": 5.0,
+      "rates": 2,
+      "userRating": null
+    },
+    "downloads": 1
+  },
+  {
+    "name": "MessageDeleter.py",
+    "category": "Fun",
+    "path": "scripts/Fun/MessageDeleter.py",
+    "sha256": "67939b22015f11ebc51dedb65298db7d806928326df2db44a110160e095885f0",
+    "created_at": "21 March 2025, at 07:08:38",
+    "created_at_ts": 1742540918,
+    "metadata": {
+      "name": "Message Deleter",
+      "author": "@ca0k",
+      "description": "Auto Deletes Your Messages",
+      "usage": "Automatically Deletes Your Messages After X Seconds"
+    },
+    "featured": false,
+    "rating": {
+      "score": 5.0,
+      "rates": 2,
+      "userRating": null
+    },
+    "downloads": 1
+  },
+  {
+    "name": "randomBibleVerse.py",
+    "category": "Fun",
+    "path": "scripts/Fun/randomBibleVerse.py",
+    "sha256": "ab57b9b56920ba2991c41ad092dbe12b68d9a3daeb117e82b8f63660b0e5a5bd",
+    "created_at": "09 May 2025, at 01:14:31",
+    "created_at_ts": 1746753271,
+    "metadata": {
+      "name": "Random bible verse",
+      "author": "nes",
+      "description": "Get random bible verse.",
+      "usage": ".verse"
+    },
+    "featured": false,
+    "rating": {
+      "score": 5.0,
+      "rates": 4,
+      "userRating": null
+    },
+    "downloads": 0
+  },
+  {
+    "name": "randomdice.py",
+    "category": "Fun",
+    "path": "scripts/Fun/randomdice.py",
+    "sha256": "cd7024736c0f71f6aba5d35f63e07c0ec28641af2f199324d7eb23552e14ba42",
+    "created_at": "21 March 2025, at 07:08:38",
+    "created_at_ts": 1742540918,
+    "metadata": {
+      "name": "Dice",
+      "author": "ohhq",
+      "description": "A quick script to roll a dice (1-6) with Discord reply and toast notification",
+      "usage": "Use (prefix)dice"
+    },
+    "featured": false,
+    "rating": {
+      "score": 3.0,
+      "rates": 2,
+      "userRating": null
+    },
+    "downloads": 1
+  },
+  {
+    "name": "slots.py",
+    "category": "Fun",
+    "path": "scripts/Fun/slots.py",
+    "sha256": "ca68258493bedee5d4359b3f3cefe73665ac93efefc121b5862bae26a574eb5a",
+    "created_at": "06 April 2025, at 08:21:21",
+    "created_at_ts": 1743927681,
+    "metadata": {
+      "name": "Slots v2",
+      "author": "_fxd.",
+      "description": "Slots Game with Betting System",
+      "usage": "slots <bet: number|'all'|'balance'|'bal'>"
+    },
+    "featured": false,
+    "rating": {
+      "score": 4.5,
+      "rates": 15,
+      "userRating": null
+    },
+    "downloads": 0
+  },
+  {
+    "name": "SpamFile.py",
+    "category": "Fun",
+    "path": "scripts/Fun/SpamFile.py",
+    "sha256": "1fb32d4bcd3a76f5da2f56ce8879fd67b54541f0009c77600ef2fbaec208a5df",
+    "created_at": "21 March 2025, at 07:08:39",
+    "created_at_ts": 1742540919,
+    "metadata": {
+      "name": "Spam File",
+      "author": ".yuhki",
+      "description": "Reads a .txt file and sends each line as a separate message.",
+      "usage": "(prefix)spamfile <filename> | make sure to include the file in the same directory/folder as where Nighty.exe is located."
+    },
+    "featured": false,
+    "rating": {
+      "score": 5.0,
+      "rates": 1,
+      "userRating": null
+    },
+    "downloads": 1
+  },
+  {
+    "name": "tictactoe.py",
+    "category": "Fun",
+    "path": "scripts/Fun/tictactoe.py",
+    "sha256": "51d2752d246e66edd7cfab362b378c07701dfe583c44395e42da4dd1a83cffba",
+    "created_at": "21 March 2025, at 07:08:39",
+    "created_at_ts": 1742540919,
+    "metadata": {
+      "name": "Tic Tac Toe",
+      "author": "Flixer",
+      "description": "Play Tic Tac Toe with another user using reactions and messages.",
+      "usage": "ttt <user_to_play_against>"
+    },
+    "featured": false,
+    "rating": {
+      "score": 3.86,
+      "rates": 7,
+      "userRating": null
+    },
+    "downloads": 1
+  },
+  {
+    "name": "trollnitro.py",
+    "category": "Fun",
+    "path": "scripts/Fun/trollnitro.py",
+    "sha256": "85df2b16364f787e1f2ecee7a0ba7ccabd927c664487cf4b05a61860a566bffa",
+    "created_at": "21 March 2025, at 07:08:40",
+    "created_at_ts": 1742540920,
+    "metadata": {
+      "name": "trollnitro",
+      "author": "glowx",
+      "description": "Send a fake Nitro gift link",
+      "usage": "[p]trollnitro"
+    },
+    "featured": false,
+    "rating": {
+      "score": 3.5,
+      "rates": 5,
+      "userRating": null
+    },
+    "downloads": 1
+  },
+  {
+    "name": "TrollReply.py",
+    "category": "Fun",
+    "path": "scripts/Fun/TrollReply.py",
+    "sha256": "8c639508cf3bf23862e321713cd80b8ac67f846b1390cc362ec7825d9d446f79",
+    "created_at": "21 March 2025, at 07:08:40",
+    "created_at_ts": 1742540920,
+    "metadata": {
+      "name": "Troll Reply",
+      "author": "ca0k",
+      "description": "Troll a user and roast them with funny responses",
+      "usage": "Use .trollreply <userid>"
+    },
+    "featured": false,
+    "rating": {
+      "score": 3.5,
+      "rates": 3,
+      "userRating": null
+    },
+    "downloads": 1
+  },
+  {
+    "name": "yepee.py",
+    "category": "Fun",
+    "path": "scripts/Fun/yepee.py",
+    "sha256": "7ed5badbe0e2c068b4848e1c269549965e85dbf113b8b72cb9807f533bc0c109",
+    "created_at": "21 March 2025, at 07:08:40",
+    "created_at_ts": 1742540920,
+    "metadata": {
+      "name": "yepee",
+      "author": "fektefh",
+      "description": "yepee, animation",
+      "usage": "[p]yepee"
+    },
+    "featured": false,
+    "rating": {
+      "score": 2.67,
+      "rates": 3,
+      "userRating": null
+    },
+    "downloads": 1
+  },
+  {
+    "name": "achievement.py",
+    "category": "Image",
+    "path": "scripts/Image/achievement.py",
+    "sha256": "d505c2b3dad7aa04cb1b6e11509033392f2f55abcaee87e336e301efba6bb933",
+    "created_at": "2026-12-19 02:49:13",
+    "created_at_ts": 1797648553,
+    "metadata": {
+      "name": "achievement",
+      "author": "Nighty Community",
+      "description": "Image command(s): <p>achievement",
+      "usage": "<p>achievement"
+    },
+    "featured": false,
+    "rating": {
+      "average": 0.0,
+      "count": 0
+    },
+    "downloads": 0
+  },
+  {
+    "name": "car.py",
+    "category": "Image",
+    "path": "scripts/Image/car.py",
+    "sha256": "6bf2b38f3a0feba8246e1e2efebc1a72ed1a7a038d19095cf969a7869cff5adf",
+    "created_at": "2026-12-19 02:49:13",
+    "created_at_ts": 1797648553,
+    "metadata": {
+      "name": "car",
+      "author": "Nighty Community",
+      "description": "Image command(s): <p>car",
+      "usage": "<p>car"
+    },
+    "featured": false,
+    "rating": {
+      "average": 0.0,
+      "count": 0
+    },
+    "downloads": 0
+  },
+  {
+    "name": "cat.py",
+    "category": "Image",
+    "path": "scripts/Image/cat.py",
+    "sha256": "7377e0c87588981c66f433f6bb3d65e9d5f7ed0e1cbc6e8fe2bf8e0c8a49e1e8",
+    "created_at": "21 March 2025, at 07:08:37",
+    "created_at_ts": 1742540917,
+    "metadata": {
+      "name": "Random Cats",
+      "author": "Aestoris",
+      "description": "Sends a random cat picture or GIF when you use the .cat command. You can also add custom text to the image.",
+      "usage": "cat [text] /gif"
+    },
+    "featured": false,
+    "rating": {
+      "score": 5.0,
+      "rates": 1,
+      "userRating": null
+    },
+    "downloads": 0
+  },
+  {
+    "name": "Challenge.py",
+    "category": "Image",
+    "path": "scripts/Image/Challenge.py",
+    "sha256": "ed83547f097a364e0af406f6805b174705d4719ad6bcbb6f49b6d1a3b781ea57",
+    "created_at": "2026-12-19 02:49:13",
+    "created_at_ts": 1797648553,
+    "metadata": {
+      "name": "Challenge",
+      "author": "Nighty Community",
+      "description": "Image command(s): <p>challenge",
+      "usage": "<p>challenge"
+    },
+    "featured": false,
+    "rating": {
+      "average": 0.0,
+      "count": 0
+    },
+    "downloads": 0
+  },
+  {
+    "name": "duck.py",
+    "category": "Image",
+    "path": "scripts/Image/duck.py",
+    "sha256": "c8b66094afaf3015a98a02c923c104eefe237c35507d4ec6f09896857ca0d33c",
+    "created_at": "2026-12-19 02:49:13",
+    "created_at_ts": 1797648553,
+    "metadata": {
+      "name": "duck",
+      "author": "Nighty Community",
+      "description": "Image command(s): <p>duck",
+      "usage": "<p>duck"
+    },
+    "featured": false,
+    "rating": {
+      "average": 0.0,
+      "count": 0
+    },
+    "downloads": 0
+  },
+  {
+    "name": "httpcat.py",
+    "category": "Image",
+    "path": "scripts/Image/httpcat.py",
+    "sha256": "ac39755abbd14d832925d016b86c990fc43bcd48fbd7a5c35673d94f66bfc253",
+    "created_at": "31 March 2025, at 12:47:36",
+    "created_at_ts": 1743425256,
+    "metadata": {
+      "name": "httpcat",
+      "author": "feketefh",
+      "description": "Get a http.cat image.",
+      "usage": "[p]httpcat <http status code>"
+    },
+    "featured": false,
+    "rating": null,
+    "downloads": 0
+  },
+  {
+    "name": "image to text.py",
+    "category": "Image",
+    "path": "scripts/Image/image to text.py",
+    "sha256": "4d08860b5623a5c32ef75fb267031891b7f876dc278ff4bae1b29241cf5f4f00",
+    "created_at": "21 March 2025, at 07:08:38",
+    "created_at_ts": 1742540918,
+    "metadata": {
+      "name": "Image to Text (i2t) Converter",
+      "author": "zorex",
+      "description": "Extracts text from an image or link",
+      "usage": "i2t <link/attachment>"
+    },
+    "featured": false,
+    "rating": {
+      "score": 2.75,
+      "rates": 4,
+      "userRating": null
+    },
+    "downloads": 0
+  },
+  {
+    "name": "Image2Gif.py",
+    "category": "Image",
+    "path": "scripts/Image/Image2Gif.py",
+    "sha256": "cdf1e739e054c68f91566def7a65a823d6c9113979b683762086c499ba3e7b3c",
+    "created_at": "21 March 2025, at 07:08:38",
+    "created_at_ts": 1742540918,
+    "metadata": {
+      "name": "Image to Gif",
+      "author": "DeFirestarRX",
+      "description": "Attach images to the message to convert them to a gif!",
+      "usage": "I2G <attachments go here>"
+    },
+    "featured": false,
+    "rating": {
+      "score": 3.42,
+      "rates": 6,
+      "userRating": null
+    },
+    "downloads": 0
+  },
+  {
+    "name": "Imgur-Imagе-Uploader.py",
+    "category": "Image",
+    "path": "scripts/Image/Imgur-Imagе-Uploader.py",
+    "sha256": "462c2f20c665bfaf5d47cd21adc5f29ed27605e4f4991bbb8cfb7ced2d614655",
+    "created_at": "26 March 2025, at 07:09:34",
+    "created_at_ts": 1742972974,
+    "metadata": {
+      "name": "Imgur Image Uploader",
+      "author": "Brembo.py",
+      "description": "Upload images to Imgur (with automatic fallback host) via Discord command",
+      "usage": "Command: [Prefix]uploadimg (attach or reply to an image)"
+    },
+    "featured": false,
+    "rating": {
+      "score": 3.5,
+      "rates": 3,
+      "userRating": null
+    },
+    "downloads": 0
+  },
+  {
+    "name": "jail.py",
+    "category": "Image",
+    "path": "scripts/Image/jail.py",
+    "sha256": "cc294ca1be65ad5c9202812a5258c99ff7fc9469ae07deed518494968f67de6b",
+    "created_at": "2026-12-19 02:49:13",
+    "created_at_ts": 1797648553,
+    "metadata": {
+      "name": "jail",
+      "author": "Nighty Community",
+      "description": "Image command(s): <p>jail",
+      "usage": "<p>jail"
+    },
+    "featured": false,
+    "rating": {
+      "average": 0.0,
+      "count": 0
+    },
+    "downloads": 0
+  },
+  {
+    "name": "kangaroo.py",
+    "category": "Image",
+    "path": "scripts/Image/kangaroo.py",
+    "sha256": "77f4ba5d86d377a1316607bad26a0d2e13d9103f2e27e8811a46d02740ded485",
+    "created_at": "2026-12-19 02:49:13",
+    "created_at_ts": 1797648553,
+    "metadata": {
+      "name": "kangaroo",
+      "author": "Nighty Community",
+      "description": "Image command(s): <p>kangaroo",
+      "usage": "<p>kangaroo"
+    },
+    "featured": false,
+    "rating": {
+      "average": 0.0,
+      "count": 0
+    },
+    "downloads": 0
+  },
+  {
+    "name": "koala.py",
+    "category": "Image",
+    "path": "scripts/Image/koala.py",
+    "sha256": "5b959daafa5900df4c919b081651d94edd1d4ac3949ec72028cc14af14401428",
+    "created_at": "2026-12-19 02:49:13",
+    "created_at_ts": 1797648553,
+    "metadata": {
+      "name": "koala",
+      "author": "Nighty Community",
+      "description": "Image command(s): <p>koala",
+      "usage": "<p>koala"
+    },
+    "featured": false,
+    "rating": {
+      "average": 0.0,
+      "count": 0
+    },
+    "downloads": 0
+  },
+  {
+    "name": "MakeGif.py",
+    "category": "Image",
+    "path": "scripts/Image/MakeGif.py",
+    "sha256": "50dd24b07f02492ffada761708030a73659c4331d046162f65ed79b1afb8258b",
+    "created_at": "06 April 2025, at 08:21:21",
+    "created_at_ts": 1743927681,
+    "metadata": {
+      "name": "MakeGif",
+      "author": "feketefh",
+      "description": "Make a gif with this simple command.",
+      "usage": "[p]mkgif <gif length in sec> <text - optional> | attach an image/video - optional"
+    },
+    "featured": false,
+    "rating": {
+      "score": 5.0,
+      "rates": 1,
+      "userRating": null
+    },
+    "downloads": 0
+  },
+  {
+    "name": "mcachiev.py",
+    "category": "Image",
+    "path": "scripts/Image/mcachiev.py",
+    "sha256": "2c57f73b10c30e7179368af53c87ae171b47851d213bca7e1714796ad3d8eea6",
+    "created_at": "21 March 2025, at 07:08:38",
+    "created_at_ts": 1742540918,
+    "metadata": {
+      "name": "Generate Minecraft Achievement",
+      "author": "Polak",
+      "description": "Generates a custom Minecraft achievement image.",
+      "usage": "mc <message>"
+    },
+    "featured": false,
+    "rating": {
+      "score": 4.83,
+      "rates": 3,
+      "userRating": null
+    },
+    "downloads": 1
+  },
+  {
+    "name": "mnm.py",
+    "category": "Image",
+    "path": "scripts/Image/mnm.py",
+    "sha256": "fa449b0a338ae59263a12b23ea5a88b5d1a10756f805c91fcbd15b976e375967",
+    "created_at": "2026-12-19 02:49:13",
+    "created_at_ts": 1797648553,
+    "metadata": {
+      "name": "mnm",
+      "author": "Nighty Community",
+      "description": "Image command(s): <p>mnm",
+      "usage": "<p>mnm"
+    },
+    "featured": false,
+    "rating": {
+      "average": 0.0,
+      "count": 0
+    },
+    "downloads": 0
+  },
+  {
+    "name": "nokia.py",
+    "category": "Image",
+    "path": "scripts/Image/nokia.py",
+    "sha256": "f377bd4a2135de15c23fd201876b37224c8c51c70c1412a7b539a20522000438",
+    "created_at": "2026-12-19 02:49:13",
+    "created_at_ts": 1797648553,
+    "metadata": {
+      "name": "nokia",
+      "author": "Nighty Community",
+      "description": "Image command(s): <p>nokia",
+      "usage": "<p>nokia"
+    },
+    "featured": false,
+    "rating": {
+      "average": 0.0,
+      "count": 0
+    },
+    "downloads": 0
+  },
+  {
+    "name": "panda.py",
+    "category": "Image",
+    "path": "scripts/Image/panda.py",
+    "sha256": "cf5a9790f3555cc634fce56f2e655676529f01cc3c4cb4821f80ca5a48371954",
+    "created_at": "2026-12-19 02:49:13",
+    "created_at_ts": 1797648553,
+    "metadata": {
+      "name": "panda",
+      "author": "Nighty Community",
+      "description": "Image command(s): <p>panda",
+      "usage": "<p>panda"
+    },
+    "featured": false,
+    "rating": {
+      "average": 0.0,
+      "count": 0
+    },
+    "downloads": 0
+  },
+  {
+    "name": "pikachu.py",
+    "category": "Image",
+    "path": "scripts/Image/pikachu.py",
+    "sha256": "5d67ee99b4b87daed2eb4cedddbefcce21346a50bcaad44737ee1940aec0cb31",
+    "created_at": "2026-12-19 02:49:13",
+    "created_at_ts": 1797648553,
+    "metadata": {
+      "name": "pikachu",
+      "author": "Nighty Community",
+      "description": "Image command(s): <p>pikachu",
+      "usage": "<p>pikachu"
+    },
+    "featured": false,
+    "rating": {
+      "average": 0.0,
+      "count": 0
+    },
+    "downloads": 0
+  },
+  {
+    "name": "quote.py",
+    "category": "Image",
+    "path": "scripts/Image/quote.py",
+    "sha256": "ba5e014b6c750d1690ab41acfab2145accab8ebbb48a7dc1991f03c28b51d2f4",
+    "created_at": "21 March 2025, at 07:08:38",
+    "created_at_ts": 1742540918,
+    "metadata": {
+      "name": "Inspiring quote",
+      "author": "_fxd.",
+      "description": "Fetches a random inspiring quote.",
+      "usage": "quote"
+    },
+    "featured": false,
+    "rating": {
+      "score": 2.75,
+      "rates": 2,
+      "userRating": null
+    },
+    "downloads": 0
+  },
+  {
+    "name": "raccoon.py",
+    "category": "Image",
+    "path": "scripts/Image/raccoon.py",
+    "sha256": "8b58a07ac577d0bf8c2fbf65d353fed0104fabcc0ac54c97897bfb18f3fda747",
+    "created_at": "2026-12-19 02:49:13",
+    "created_at_ts": 1797648553,
+    "metadata": {
+      "name": "raccoon",
+      "author": "Nighty Community",
+      "description": "Image command(s): <p>raccoon",
+      "usage": "<p>raccoon"
+    },
+    "featured": false,
+    "rating": {
+      "average": 0.0,
+      "count": 0
+    },
+    "downloads": 0
+  },
+  {
+    "name": "randomdog.py",
+    "category": "Image",
+    "path": "scripts/Image/randomdog.py",
+    "sha256": "e75751a8fe88ed9aab226ff7cf6dd57358cfcc5febe67cb8a4517e746523a72d",
+    "created_at": "21 March 2025, at 07:08:38",
+    "created_at_ts": 1742540918,
+    "metadata": {
+      "name": "Random Dogs",
+      "author": "Cloud",
+      "description": "Sends a random dog picture or GIF when you use the .dog command.",
+      "usage": "dog [text] /gif"
+    },
+    "featured": false,
+    "rating": {
+      "score": 2.5,
+      "rates": 1,
+      "userRating": null
+    },
+    "downloads": 0
+  },
+  {
+    "name": "removebackground.py",
+    "category": "Image",
+    "path": "scripts/Image/removebackground.py",
+    "sha256": "93d3972698459a3529cae7e934de732980951ee5d2f0cb9c4a7d1d75e677b476",
+    "created_at": "2026-12-19 02:49:13",
+    "created_at_ts": 1797648553,
+    "metadata": {
+      "name": "removebackground",
+      "author": "Nighty Community",
+      "description": "Image command(s): <p>removebg",
+      "usage": "<p>removebg"
+    },
+    "featured": false,
+    "rating": {
+      "average": 0.0,
+      "count": 0
+    },
+    "downloads": 0
+  },
+  {
+    "name": "rimage.py",
+    "category": "Image",
+    "path": "scripts/Image/rimage.py",
+    "sha256": "53fc9194ced60a835b5ab7449af7db167eabd163c43bd50789686aee7b3ade09",
+    "created_at": "05 May 2025, at 17:48:30",
+    "created_at_ts": 1746467310,
+    "metadata": {
+      "name": "RandomImages",
+      "author": "feketefh",
+      "description": "A script to get random/dog/cat etc..",
+      "usage": "[prefix]rimage - Get a random image\n[prefix]rdog - Get a random image of a dog\n[prefix]rcat - Get a random image of a cat\n[prefix]rcapybara - Get a random image of a capybara\n[prefix]rfox - Get a random image of a fox\n[prefix]rkoala - Get a random image of a koala\n[prefix]rkangaroo - Get a random image of a kangaroo\n[prefix]rwhale - Get a random image of a whale\n[prefix]rpanda - Get a random image of a panda\n[prefix]rredpanda - Get a random image of a red panda"
+    },
+    "featured": false,
+    "rating": {
+      "score": 4.5,
+      "rates": 1,
+      "userRating": null
+    },
+    "downloads": 0
+  },
+  {
+    "name": "shibe.py",
+    "category": "Image",
+    "path": "scripts/Image/shibe.py",
+    "sha256": "ef3bf61816123d74e52e10f3846dfcfe7f8235f9e8ab6710d056261fc961f8dc",
+    "created_at": "2026-12-19 02:49:13",
+    "created_at_ts": 1797648553,
+    "metadata": {
+      "name": "shibe",
+      "author": "Nighty Community",
+      "description": "Image command(s): <p>shibe",
+      "usage": "<p>shibe"
+    },
+    "featured": false,
+    "rating": {
+      "average": 0.0,
+      "count": 0
+    },
+    "downloads": 0
+  },
+  {
+    "name": "speechbubble.py",
+    "category": "Image",
+    "path": "scripts/Image/speechbubble.py",
+    "sha256": "4e512f238cce80581c365d9ee7ec70c860c02d1d8c9580c3b6880ad6cc22a7dd",
+    "created_at": "2026-12-19 02:49:13",
+    "created_at_ts": 1797648553,
+    "metadata": {
+      "name": "speechbubble",
+      "author": "Nighty Community",
+      "description": "Image command(s): <p>speechbubble",
+      "usage": "<p>speechbubble"
+    },
+    "featured": false,
+    "rating": {
+      "average": 0.0,
+      "count": 0
+    },
+    "downloads": 0
+  },
+  {
+    "name": "watermark.py",
+    "category": "Image",
+    "path": "scripts/Image/watermark.py",
+    "sha256": "83160eb590dd60ade077a4bc7e7f7149f833d201c857b02784d33f87f4c7245e",
+    "created_at": "21 March 2025, at 07:08:40",
+    "created_at_ts": 1742540920,
+    "metadata": {
+      "name": "Watermark Adder",
+      "author": "Flixer",
+      "description": "Adds a watermark at the end of your message",
+      "usage": "This script works automatically after being loaded."
+    },
+    "featured": false,
+    "rating": {
+      "score": 4.94,
+      "rates": 8,
+      "userRating": null
+    },
+    "downloads": 1
+  },
+  {
+    "name": "whale.py",
+    "category": "Image",
+    "path": "scripts/Image/whale.py",
+    "sha256": "61e2032bc696f69a7a1ae072df314d680663e7e172fb9b8b89397136adacce16",
+    "created_at": "2026-12-19 02:49:13",
+    "created_at_ts": 1797648553,
+    "metadata": {
+      "name": "whale",
+      "author": "Nighty Community",
+      "description": "Image command(s): <p>whale",
+      "usage": "<p>whale"
+    },
+    "featured": false,
+    "rating": {
+      "average": 0.0,
+      "count": 0
+    },
+    "downloads": 0
+  },
+  {
+    "name": "accountauditlogger.py",
+    "category": "Logging",
+    "path": "scripts/Logging/accountauditlogger.py",
+    "sha256": "cc4aabd1b50c6cdab6e067eeda8ea87d9187a2660e3c88963f5f7900c1841db4",
+    "created_at": "2026-12-19 02:49:13",
+    "created_at_ts": 1797648553,
+    "metadata": {
+      "name": "Account Audit Logger [UI]",
+      "author": "Factz",
+      "description": "24/7 audit logger for your Discord account. Logs all your sent messages, edits, deletes, reactions, voice activity, server changes, and profile updates to a webhook and desktop notifications.",
+      "usage": "<p>audit help"
+    },
+    "featured": false,
+    "rating": {
+      "average": 0.0,
+      "count": 0
+    },
+    "downloads": 0
+  },
+  {
+    "name": "dmlogger.py",
+    "category": "Logging",
+    "path": "scripts/Logging/dmlogger.py",
+    "sha256": "f9560dd61a5031c56a3666b60735dc644070b2bc71aeb30fb5e02e37b8148d44",
+    "created_at": "2026-12-19 02:49:13",
+    "created_at_ts": 1797648553,
+    "metadata": {
+      "name": "DM Logger",
+      "author": "0pyr",
+      "description": "Logs DMs using webhooks",
+      "usage": "Configure via UI tab"
+    },
+    "featured": false,
+    "rating": {
+      "average": 0.0,
+      "count": 0
+    },
+    "downloads": 0
+  },
+  {
+    "name": "editreactionsnipe.py",
+    "category": "Logging",
+    "path": "scripts/Logging/editreactionsnipe.py",
+    "sha256": "ad81e9e9f84749431e94465be13d37aa17e1be7d3912f18f09d33499ba1f1523",
+    "created_at": "21 March 2025, at 19:34:18",
+    "created_at_ts": 1742585658,
+    "metadata": {
+      "name": "Edit & Reaction Snipe v1.1",
+      "author": "thedorekaczynski",
+      "description": "Recovers edited messages and removed reactions in channels and DMs",
+      "usage": "<p>editsnipe [count] - Show last edited message(s)\n<p>reactionsnipe [count] - Show last removed reaction(s)\n<p>clearsnipes - Clear stored edits and reactions"
+    },
+    "featured": false,
+    "rating": {
+      "score": 5.0,
+      "rates": 1,
+      "userRating": null
+    },
+    "downloads": 0
+  },
+  {
+    "name": "impersonateDetector.py",
+    "category": "Logging",
+    "path": "scripts/Logging/impersonateDetector.py",
+    "sha256": "a396cf5dec29eda9d498b1e304e4db4ad32673909b422bba9b9960de48875ca1",
+    "created_at": "21 March 2025, at 07:08:38",
+    "created_at_ts": 1742540918,
+    "metadata": {
+      "name": "Impersonate detector",
+      "author": "nes",
+      "description": "Detect impersonators & get notified about it.",
+      "usage": "Works as soon as the script is enabled."
+    },
+    "featured": false,
+    "rating": {
+      "score": 4.88,
+      "rates": 4,
+      "userRating": null
+    },
+    "downloads": 1
+  },
+  {
+    "name": "joinlogger.py",
+    "category": "Logging",
+    "path": "scripts/Logging/joinlogger.py",
+    "sha256": "a5908695a313778175fbcd30c8cbba6b43fac07052c881599f332eeeaa98cdab",
+    "created_at": "2026-12-19 02:49:13",
+    "created_at_ts": 1797648553,
+    "metadata": {
+      "name": "Join Logger",
+      "author": "Syn",
+      "description": "Logs all Joins to all discord servers that the bot is in.",
+      "usage": "UI"
+    },
+    "featured": false,
+    "rating": {
+      "average": 0.0,
+      "count": 0
+    },
+    "downloads": 0
+  },
+  {
+    "name": "messagelog.py",
+    "category": "Logging",
+    "path": "scripts/Logging/messagelog.py",
+    "sha256": "3f2c7ada931c916ff0268d78283de7226466743e91406d3106242f0a5f8b443a",
+    "created_at": "21 March 2025, at 07:08:38",
+    "created_at_ts": 1742540918,
+    "metadata": {
+      "name": "Message Logger with Attachments",
+      "author": "@Rayyy",
+      "description": "Logs deleted, edited, and bulk deleted messages to a webhook for DMs, Groups, and specified servers. Supports dynamic server management, including commands to add, remove, and view monitored servers.",
+      "usage": "Commands:\n• `(prefix)addmsglog <server_id>` → Adds a server to the message log monitored servers.\n• `(prefix)removemsglog <server_id>` → Removes a server from the monitored servers.\n• `(prefix)showmsglog` → Displays all monitored servers.\n\nAutomatically logs deleted, edited, and bulk deleted messages for servers in the monitored servers, including message content and attachments."
+    },
+    "featured": false,
+    "rating": {
+      "score": 4.6,
+      "rates": 5,
+      "userRating": null
+    },
+    "downloads": 1
+  },
+  {
+    "name": "scamdetector.py",
+    "category": "Logging",
+    "path": "scripts/Logging/scamdetector.py",
+    "sha256": "9cdfcb3cf67b1eb3b1a1704f5ffa9b2618e7c72278c3c73cece67be31208f0ad",
+    "created_at": "2026-12-19 02:49:13",
+    "created_at_ts": 1797648553,
+    "metadata": {
+      "name": "MrBeast Scam Detector",
+      "author": "factz",
+      "description": "Real-time multi-channel attachment detector for compromised accounts spreading MrBeast / Nitro QR scams.",
+      "usage": "<p>scam | <p>scam toggle | <p>scam stats | <p>scam clear | <p>scam test"
+    },
+    "featured": false,
+    "rating": {
+      "average": 0.0,
+      "count": 0
+    },
+    "downloads": 0
+  },
+  {
+    "name": "showDM.py",
+    "category": "Logging",
+    "path": "scripts/Logging/showDM.py",
+    "sha256": "087aa308e75906cbffe80ae0653a095eff8d57027200467050e699425a433431",
+    "created_at": "21 March 2025, at 07:08:39",
+    "created_at_ts": 1742540919,
+    "metadata": {
+      "name": "Show DM",
+      "author": "nes",
+      "description": "Show DMs in a toast notification",
+      "usage": "As soon as enabled, this will get to work"
+    },
+    "featured": false,
+    "rating": {
+      "score": 4.9,
+      "rates": 5,
+      "userRating": null
+    },
+    "downloads": 1
+  },
+  {
+    "name": "statustracker.py",
+    "category": "Logging",
+    "path": "scripts/Logging/statustracker.py",
+    "sha256": "e4dddc2b6fee8a930b097e0cab164f52afa4f35d0610adb7fda3bfa6892e099b",
+    "created_at": "2026-12-19 02:49:13",
+    "created_at_ts": 1797648553,
+    "metadata": {
+      "name": "Status Tracker",
+      "author": "factz",
+      "description": "Real-time online and status tracker with automated channel creation (#<userid>), webhook logging with target user's avatar and name, and elapsed time tracking.",
+      "usage": "Configure via UI tab or use chat commands: <p>tracker help | add <uid> [guild_id] | remove <uid> | test <uid> | list"
+    },
+    "featured": false,
+    "rating": {
+      "average": 0.0,
+      "count": 0
+    },
+    "downloads": 0
+  },
+  {
+    "name": "vclog.py",
+    "category": "Logging",
+    "path": "scripts/Logging/vclog.py",
+    "sha256": "d1a81a9330a0d08f1586acf443554b5300c148b8b4af0f75c8b87dd25f851637",
+    "created_at": "21 March 2025, at 07:08:40",
+    "created_at_ts": 1742540920,
+    "metadata": {
+      "name": "Voice State Logger with Dynamic Server Management",
+      "author": "Rayyy",
+      "description": "Monitors and logs voice channel activity, including joins, leaves, and switches. Supports dynamic server management, allowing you to add or remove monitored servers via commands.",
+      "usage": "Features:\n• 🔊 Logs when users **join, leave, or switch** voice channels.\n• 🌐 Dynamically manages monitored servers via commands.\n• 📡 Sends logs to a configured webhook with detailed information.\n\nCommands:\n• `(prefix)addvclog <server_id>` → Adds a server to the voice log watch list.\n• `(prefix)removevclog <server_id>` → Removes a server from the watch list.\n• `(prefix)showvclog` → Displays all monitored servers.\n\n💡 Only logs activity for servers that are in the watch list."
+    },
+    "featured": false,
+    "rating": {
+      "score": 5.0,
+      "rates": 2,
+      "userRating": null
+    },
+    "downloads": 1
+  },
+  {
+    "name": "cfxfinder.py",
+    "category": "Lookup",
+    "path": "scripts/Lookup/cfxfinder.py",
+    "sha256": "1d6b805d8577e80fba0cbeddd833b9a901d9ab934686081443a8ed6ebf79d808",
+    "created_at": "21 March 2025, at 07:08:37",
+    "created_at_ts": 1742540917,
+    "metadata": {
+      "name": "Cfx Finder",
+      "author": "Polak",
+      "description": "Fetch detailed FiveM server information and list players.",
+      "usage": "<p>cfx <cfx.re/join/code> <show_discord: yes>, <p>cfxplayers <cfx.re/join/code> <msg|txt>"
+    },
+    "featured": false,
+    "rating": {
+      "score": 5.0,
+      "rates": 4,
+      "userRating": null
+    },
+    "downloads": 1
+  },
+  {
+    "name": "invitelookup.py",
+    "category": "Lookup",
+    "path": "scripts/Lookup/invitelookup.py",
+    "sha256": "e77e2343f397c0d57ba9943cfbf3e7dce70bae3219b27255917019321a7bd161",
+    "created_at": "17 June 2025, at 09:38:33",
+    "created_at_ts": 1750153113,
+    "metadata": {
+      "name": "Advanced Invite Lookup",
+      "author": "windowsed",
+      "description": "Fetches comprehensive Discord server invite information with detailed analysis including boost data",
+      "usage": "<p>invlook <invite_code>"
+    },
+    "featured": false,
+    "rating": {
+      "score": 4.67,
+      "rates": 3,
+      "userRating": null
+    },
+    "downloads": 0
+  },
+  {
+    "name": "iss.py",
+    "category": "Lookup",
+    "path": "scripts/Lookup/iss.py",
+    "sha256": "680c70fc6e9036f1ef0c88e73d1fa048fc1748a4cda023bea5d7f20b5432fceb",
+    "created_at": "21 March 2025, at 07:08:38",
+    "created_at_ts": 1742540918,
+    "metadata": {
+      "name": "ISS location fetcher",
+      "author": "_fxd.",
+      "description": "Fetches the current ISS location.",
+      "usage": "iss"
+    },
+    "featured": false,
+    "rating": {
+      "score": 4.33,
+      "rates": 3,
+      "userRating": null
+    },
+    "downloads": 0
+  },
+  {
+    "name": "nowplaying.py",
+    "category": "Lookup",
+    "path": "scripts/Lookup/nowplaying.py",
+    "sha256": "e56def621f391bb8ce82ae495ec8e6627053b8ae39e995ed493f30c484bf9044",
+    "created_at": "17 June 2025, at 09:38:33",
+    "created_at_ts": 1750153113,
+    "metadata": {
+      "name": "Last.fm | Now Playing",
+      "author": "angelminecraft2009",
+      "description": "Displays current/recent track with album art",
+      "usage": "<p>fm [username], <p>fmset <api_key> [username]"
+    },
+    "featured": false,
+    "rating": null,
+    "downloads": 0
+  },
+  {
+    "name": "rbfetcher v1.4.py",
+    "category": "Lookup",
+    "path": "scripts/Lookup/rbfetcher v1.4.py",
+    "sha256": "4441c83b6996a9a7104a575f84b15a900c457e8631b582749a3e65e03d749312",
+    "created_at": "17 June 2025, at 09:38:47",
+    "created_at_ts": 1750153127,
+    "metadata": {
+      "name": "Roblox User Info v1.4",
+      "author": "thedorekaczynski",
+      "description": "Fetches information about a Roblox user.",
+      "usage": "<p>roblox <username> [--img]"
+    },
+    "featured": false,
+    "rating": {
+      "score": 3.67,
+      "rates": 3,
+      "userRating": null
+    },
+    "downloads": 0
+  },
+  {
+    "name": "riskserver.py",
+    "category": "Lookup",
+    "path": "scripts/Lookup/riskserver.py",
+    "sha256": "e72b4fc576037441ce677153e57c3ed33ebb5ba4e7e9b41f718f1501479c0a12",
+    "created_at": "21 March 2025, at 07:08:39",
+    "created_at_ts": 1742540919,
+    "metadata": {
+      "name": "Riskserver",
+      "author": "Polak",
+      "description": "Check for a server with dangerous permissions.",
+      "usage": "riskserver"
+    },
+    "featured": false,
+    "rating": {
+      "score": 4.7,
+      "rates": 5,
+      "userRating": null
+    },
+    "downloads": 1
+  },
+  {
+    "name": "roblox info.py",
+    "category": "Lookup",
+    "path": "scripts/Lookup/roblox info.py",
+    "sha256": "6b1499421991543f05776b2433e645f2d0465797b1c8747edb292a934fe0552b",
+    "created_at": "21 March 2025, at 07:08:39",
+    "created_at_ts": 1742540919,
+    "metadata": {
+      "name": "Roblox User Info",
+      "author": "Dexy",
+      "description": "Roblox Username Info Script",
+      "usage": ".roblox <username>"
+    },
+    "featured": false,
+    "rating": {
+      "score": 3.38,
+      "rates": 8,
+      "userRating": null
+    },
+    "downloads": 1
+  },
+  {
+    "name": "roblox_asset.py",
+    "category": "Lookup",
+    "path": "scripts/Lookup/roblox_asset.py",
+    "sha256": "d8ed4397cf73ba07ce3df03f5f1808733f75df296f95ce7617616b7c79012252",
+    "created_at": "2026-12-19 02:49:13",
+    "created_at_ts": 1797648553,
+    "metadata": {
+      "name": "roblox_asset",
+      "author": "Nighty Community",
+      "description": "Lookup command(s): <p>asset",
+      "usage": "<p>asset"
+    },
+    "featured": false,
+    "rating": {
+      "average": 0.0,
+      "count": 0
+    },
+    "downloads": 0
+  },
+  {
+    "name": "robloxinfo.py",
+    "category": "Lookup",
+    "path": "scripts/Lookup/robloxinfo.py",
+    "sha256": "172884fab04944f964cbfc4334737dd52ae31cd809d35c5b4743474f3d070c28",
+    "created_at": "2026-12-19 02:49:13",
+    "created_at_ts": 1797648553,
+    "metadata": {
+      "name": "Player Info Roblox",
+      "author": "l5se & ChatGPT",
+      "description": "gets some roblox user information | made with chatgpt",
+      "usage": ".r <username|userid>"
+    },
+    "featured": false,
+    "rating": {
+      "average": 0.0,
+      "count": 0
+    },
+    "downloads": 0
+  },
+  {
+    "name": "server_activity.py",
+    "category": "Lookup",
+    "path": "scripts/Lookup/server_activity.py",
+    "sha256": "80dab1354f51c416ca1e1e59e9d5b2b7576cab03b6a99be35822b3ec150b164d",
+    "created_at": "21 March 2025, at 07:08:39",
+    "created_at_ts": 1742540919,
+    "metadata": {
+      "name": "Server Activity Viewer",
+      "author": "nighty.one",
+      "description": "UI Script | Be able to see and catch any live events on any of your servers, such as user joins, deleted messages, or even audit log entries, this is meant for moderation purposes",
+      "usage": "UI Script"
+    },
+    "featured": false,
+    "rating": {
+      "score": 5.0,
+      "rates": 4,
+      "userRating": null
+    },
+    "downloads": 1
+  },
+  {
+    "name": "User_Activity_V1.1.py",
+    "category": "Lookup",
+    "path": "scripts/Lookup/User_Activity_V1.1.py",
+    "sha256": "3bf68dca306e2cf986821f6d9e9dbe194be3e9c2d970611c8ac63f03822dd5ec",
+    "created_at": "21 March 2025, at 07:08:40",
+    "created_at_ts": 1742540920,
+    "metadata": {
+      "name": "User Activity Tracker",
+      "author": "Luxed",
+      "description": "Track specific users' activity across all servers or dms",
+      "usage": "UI Script (v1.1)"
+    },
+    "featured": false,
+    "rating": {
+      "score": 4.94,
+      "rates": 8,
+      "userRating": null
+    },
+    "downloads": 0
+  },
+  {
+    "name": "userinfo.py",
+    "category": "Lookup",
+    "path": "scripts/Lookup/userinfo.py",
+    "sha256": "66cd46adff5924502d38814fd099982cc763ae2db9da32c6265284456e78ba3c",
+    "created_at": "2026-12-19 02:49:13",
+    "created_at_ts": 1797648553,
+    "metadata": {
+      "name": "userinfo",
+      "author": "Nighty Community",
+      "description": "Lookup command(s): <p>userinfo",
+      "usage": "<p>userinfo"
+    },
+    "featured": false,
+    "rating": {
+      "average": 0.0,
+      "count": 0
+    },
+    "downloads": 0
+  },
+  {
+    "name": "custom_settings.py",
+    "category": "Nighty",
+    "path": "scripts/Nighty/custom_settings.py",
+    "sha256": "86fd8168bd47841dd6248493d398216fe1328eaea9c59b65a07ba8892e9bc0e3",
+    "created_at": "21 March 2025, at 07:08:37",
+    "created_at_ts": 1742540917,
+    "metadata": {
+      "name": "Custom settings",
+      "author": "nighty.one",
+      "description": "UI Script | Change basic nighty settings through the user interface, this serves as example for our new ui scripting system",
+      "usage": "UI Script"
+    },
+    "featured": false,
+    "rating": {
+      "score": 4.82,
+      "rates": 14,
+      "userRating": null
+    },
+    "downloads": 1
+  },
+  {
+    "name": "customLyrics.py",
+    "category": "Nighty",
+    "path": "scripts/Nighty/customLyrics.py",
+    "sha256": "b4fdab5053f0ea257d5a1d802946f10aec00f88eb8fe63fd841bf5460f3276a4",
+    "created_at": "09 May 2025, at 01:17:47",
+    "created_at_ts": 1746753467,
+    "metadata": {
+      "name": "Lyrics Manager",
+      "author": "nes",
+      "description": "Dynamic value {custom_lyrics} that cycles through the lyrics of your selected song on Spotify or YouTube.",
+      "usage": "Custom UI"
+    },
+    "featured": false,
+    "rating": {
+      "score": 5.0,
+      "rates": 2,
+      "userRating": null
+    },
+    "downloads": 0
+  },
+  {
+    "name": "datetimevalues.py",
+    "category": "Nighty",
+    "path": "scripts/Nighty/datetimevalues.py",
+    "sha256": "9463fe8de60e019fc5ed910c32b43f40db1cc332fd4e360222617b3971891a30",
+    "created_at": "2026-12-19 02:49:13",
+    "created_at_ts": 1797648553,
+    "metadata": {
+      "name": "Date & Time Dynamic Values",
+      "author": "Factz",
+      "description": "Better Date/Time dynamic values, Example: 5:00 PM | Monday, January 1st, 2026",
+      "usage": "{date_now} & {time_now} on User profile tab."
+    },
+    "featured": false,
+    "rating": {
+      "average": 0.0,
+      "count": 0
+    },
+    "downloads": 0
+  },
+  {
+    "name": "Enhanced Command Viewer.py",
+    "category": "Nighty",
+    "path": "scripts/Nighty/Enhanced Command Viewer.py",
+    "sha256": "e7ae1d4aa2541df92db244bc048f1955d3b6ceae95085e9908852612d12ce09f",
+    "created_at": "04 May 2025, at 01:22:58",
+    "created_at_ts": 1746321778,
+    "metadata": {
+      "name": "Enhanced Command Viewer",
+      "author": "Original: Boredom, Enhanced: Claude",
+      "description": "Advanced command management with aliases, templates, statistics, sharing, and rate limiting.",
+      "usage": "<p>help - Show all available commands with descriptions\n<p>help <feature> - Get help on a specific feature (e.g., alias, group, template)\n<p>tutorial - Show a beginner's guide to using this script\n<p>helpcommands - List all saved commands\n<p>savecommand <cmd1>, <cmd2>, ... - Save commands manually\n<p>delcommand <cmd> - Delete a saved command\n<p>clearcommands - Clear all saved commands\n<p>movecommand <cmd> <category> - Move a command to a different category\n<p>setprefix <char> - Change the prefix the script detects\n<p>adddesc <cmd> <description> - Add description to a command\n<p>search <term> - Search for commands\n<p>validate - Review and validate pending commands\n<p>alias add <alias> <command> - Add a command alias\n<p>alias remove <alias> - Remove a command alias\n<p>alias list - List all aliases\n<p>stats [cmd] - View usage statistics (optional: for specific command)\n<p>export [category] - Export commands (optional: specific category)\n<p>import <code> - Import commands from export code\n<p>group create <name> <cmd1> <cmd2> ... - Create a command group\n<p>group add <name> <cmd> - Add command to group\n<p>group remove <name> <cmd> - Remove command from group\n<p>group run <name> - Run all commands in a group\n<p>group list - List all command groups\n<p>template create <name> <template> - Create a command template\n<p>template use <name> <params> - Use a template\n<p>template list - List all templates\n<p>suggest - Get command suggestions based on usage\n<p>docs [format] - Generate command documentation\n<p>favorite <command> - Add a command to favorites\n<p>unfavorite <command> - Remove a command from favorites\n<p>ratelimit - Configure rate limit protection\n<p>ratelimit on/off - Enable or disable rate protection\n<p>ratelimit threshold <type> <value> - Set rate limit threshold\n<p>ratelimit pattern add <regex> - Add error pattern for detection\n<p>ratelimit servers <num> - Set multi-server threshold\n<p>ratelogs - View rate limit event logs\n<p>emergency - Activate emergency cleanup and restart"
+    },
+    "featured": false,
+    "rating": {
+      "score": 5.0,
+      "rates": 2,
+      "userRating": null
+    },
+    "downloads": 0
+  },
+  {
+    "name": "lastfmrpc.py",
+    "category": "Nighty",
+    "path": "scripts/Nighty/lastfmrpc.py",
+    "sha256": "03227e167c3b4c2536603d82310b3e3ef2f57c3cd72c2fd702b0590242aac9db",
+    "created_at": "2026-12-19 02:49:13",
+    "created_at_ts": 1797648553,
+    "metadata": {
+      "name": "Last.fm Rich Presence",
+      "author": "nullified",
+      "description": "Show your currently playing Last.fm track as Discord Rich Presence.",
+      "usage": "<p>lastfm <subcommand> [args]"
+    },
+    "featured": false,
+    "rating": {
+      "average": 0.0,
+      "count": 0
+    },
+    "downloads": 0
+  },
+  {
+    "name": "loginManager.py",
+    "category": "Nighty",
+    "path": "scripts/Nighty/loginManager.py",
+    "sha256": "6cda752f915f81e59bb2fdb60dcf7457f08e15554b0d423818e901bd66b81155",
+    "created_at": "23 March 2025, at 23:26:23",
+    "created_at_ts": 1742772383,
+    "metadata": {
+      "name": "Login Manager",
+      "author": "nes",
+      "description": "Notify or block login attempts on your account via the gateway. Some may refer to this as an \"anti token log\". However, it does not protect against HTTP-based attacks, which are the most common method used in token logging. This feature only detects logins made through the gateway (e.g., discord.com/login).",
+      "usage": "UI script"
+    },
+    "featured": false,
+    "rating": {
+      "score": 4.07,
+      "rates": 7,
+      "userRating": null
+    },
+    "downloads": 0
+  },
+  {
+    "name": "ModuleShearch.py",
+    "category": "Nighty",
+    "path": "scripts/Nighty/ModuleShearch.py",
+    "sha256": "9eeb64be57b45c74621f8fd05fd946fc7f5efdf0673df90312a6d97ec6d5b1ed",
+    "created_at": "21 March 2025, at 07:08:38",
+    "created_at_ts": 1742540918,
+    "metadata": {
+      "name": "Module Viewer",
+      "author": "feketefh",
+      "description": "For Nighty Scripters | UI script to displays and search in imported modules",
+      "usage": ""
+    },
+    "featured": false,
+    "rating": {
+      "score": 3.5,
+      "rates": 1,
+      "userRating": null
+    },
+    "downloads": 0
+  },
+  {
+    "name": "Nighty Auto Start.py",
+    "category": "Nighty",
+    "path": "scripts/Nighty/Nighty Auto Start.py",
+    "sha256": "41447724ccf95dd0292d5e6273f34705d7be204bf68fedeada173c7cd40dfae0",
+    "created_at": "04 May 2025, at 01:22:58",
+    "created_at_ts": 1746321778,
+    "metadata": {
+      "name": "[V2] Nighty Auto Start",
+      "author": "Flixer",
+      "description": "Make Nighty run automatically on Window's startup",
+      "usage": "Script just needs to be on, it will also replace automatically any new version of nighty to the startup (you have to open the new exe for this)"
+    },
+    "featured": false,
+    "rating": {
+      "score": 4.96,
+      "rates": 35,
+      "userRating": null
+    },
+    "downloads": 1
+  },
+  {
+    "name": "nodrag.py",
+    "category": "Nighty",
+    "path": "scripts/Nighty/nodrag.py",
+    "sha256": "bd8ac01ff9a55be70307eb9384e4d4a5ed61695c80cb7d4ee211118a8ccefe34",
+    "created_at": "26 March 2025, at 07:10:30",
+    "created_at_ts": 1742973030,
+    "metadata": {
+      "name": "Anti Drag",
+      "author": "Wraith",
+      "description": "Drag's you back to your previous voice channel if you are dragged.",
+      "usage": "Enable/Disable Script"
+    },
+    "featured": false,
+    "rating": {
+      "score": 5.0,
+      "rates": 4,
+      "userRating": null
+    },
+    "downloads": 0
+  },
+  {
+    "name": "reloadscripts.py",
+    "category": "Nighty",
+    "path": "scripts/Nighty/reloadscripts.py",
+    "sha256": "9726294914577aa6faf34ab66abb140ef0c0f6cb9a4f35b6468541af6f21d0de",
+    "created_at": "2026-12-19 02:49:13",
+    "created_at_ts": 1797648553,
+    "metadata": {
+      "name": "reloadscripts",
+      "author": "Nighty Community",
+      "description": "Reload all installed Nighty scripts",
+      "usage": "<p>reloadscripts"
+    },
+    "featured": false,
+    "rating": {
+      "average": 0.0,
+      "count": 0
+    },
+    "downloads": 0
+  },
+  {
+    "name": "restart_nighty.py",
+    "category": "Nighty",
+    "path": "scripts/Nighty/restart_nighty.py",
+    "sha256": "3e012649f1b04d8e91f1813d7101658783204b6f43caeb061c93c9594f978788",
+    "created_at": "21 March 2025, at 07:08:39",
+    "created_at_ts": 1742540919,
+    "metadata": {
+      "name": "Restart Nighty Command",
+      "author": "Luxed",
+      "description": "Restart nighty from the (p)restart command, perfect for those who use nighty on a vps",
+      "usage": "(prefix)restart'"
+    },
+    "featured": false,
+    "rating": {
+      "score": 5.0,
+      "rates": 2,
+      "userRating": null
+    },
+    "downloads": 0
+  },
+  {
+    "name": "sendscript.py",
+    "category": "Nighty",
+    "path": "scripts/Nighty/sendscript.py",
+    "sha256": "d9aa0bb583fa7ee34bacbab191d23a3f2b5610f4c5900945adbd35b8d6bfcfff",
+    "created_at": "21 March 2025, at 07:08:39",
+    "created_at_ts": 1742540919,
+    "metadata": {
+      "name": "Send Script",
+      "author": "Luxed",
+      "description": "Sends a specific script to a user or current channel. Use [p]scripts to list installed scripts.",
+      "usage": "Use [p]sendscript {id or mention} {script name}, or use [p]scripts to see your scripts"
+    },
+    "featured": false,
+    "rating": null,
+    "downloads": 1
+  },
+  {
+    "name": "slashapi.py",
+    "category": "Nighty",
+    "path": "scripts/Nighty/slashapi.py",
+    "sha256": "db0721d2a3af74e7238e2af20d848b1874c7502684260ed7e97fbca42ea26327",
+    "created_at": "2026-12-19 02:49:13",
+    "created_at_ts": 1797648553,
+    "metadata": {
+      "name": "Slash API",
+      "author": "m1nx.fr",
+      "description": "Framework for building Discord slash commands in NightyScripts",
+      "usage": "<p>slashapi <status|sync|list|clear|prune>"
+    },
+    "featured": false,
+    "rating": {
+      "average": 0.0,
+      "count": 0
+    },
+    "downloads": 0
+  },
+  {
+    "name": "themesv2.py",
+    "category": "Nighty",
+    "path": "scripts/Nighty/themesv2.py",
+    "sha256": "be8e4897bf5c5cbe663cbbe80493702455e2d5f4b1a24ed6b889d503076f5c7b",
+    "created_at": "2026-12-19 02:49:13",
+    "created_at_ts": 1797648553,
+    "metadata": {
+      "name": "Custom themes v2 [BETA]",
+      "author": "nes @ nighty.one",
+      "description": "Temporary builder for themes v2 while awaiting official support in Themes tab.",
+      "usage": "UI Script"
+    },
+    "featured": false,
+    "rating": {
+      "average": 0.0,
+      "count": 0
+    },
+    "downloads": 0
+  },
+  {
+    "name": "twelveHourDynamicValue.py",
+    "category": "Nighty",
+    "path": "scripts/Nighty/twelveHourDynamicValue.py",
+    "sha256": "0ee54d8e9ceced868f1448c29b9d181c9bdaeb19a87b1a3ee689d046a8a7ffaa",
+    "created_at": "21 March 2025, at 07:08:40",
+    "created_at_ts": 1742540920,
+    "metadata": {
+      "name": "12 Hour - Dynamic value",
+      "author": "for positive",
+      "description": "Adds a dynamic value for 12 hour local time",
+      "usage": "For rich presence dynamic values"
+    },
+    "featured": false,
+    "rating": {
+      "score": 4.92,
+      "rates": 6,
+      "userRating": null
+    },
+    "downloads": 0
+  },
+  {
+    "name": "weatherdrpc.py",
+    "category": "Nighty",
+    "path": "scripts/Nighty/weatherdrpc.py",
+    "sha256": "02e2655036986c48f9217fdd61c25cd26c71d7e0c2914622e3931cb2e9e3f35a",
+    "created_at": "2026-12-19 02:49:13",
+    "created_at_ts": 1797648553,
+    "metadata": {
+      "name": "Weather & Time",
+      "author": "Luhan",
+      "description": "Fetches cozy weather and time for a city using WeatherAPI with a showcase image. Sign up at https://www.weatherapi.com/ for a free API key. Public version for nighty.one community.",
+      "usage": ""
+    },
+    "featured": false,
+    "rating": {
+      "average": 0.0,
+      "count": 0
+    },
+    "downloads": 0
+  },
+  {
+    "name": "weathervalues.py",
+    "category": "Nighty",
+    "path": "scripts/Nighty/weathervalues.py",
+    "sha256": "69f4b90a5e5ba68a51f66939167a43d629dc8cad429663e030fa1e3770dbf660",
+    "created_at": "2026-12-19 02:49:13",
+    "created_at_ts": 1797648553,
+    "metadata": {
+      "name": "Weather Dynamic Values",
+      "author": "0pyr",
+      "description": "Live weather as dynamic values for rich presence. Run <p>weatherhelp to get started with the setup.",
+      "usage": "<p>weatherhelp, <p>weatherset <key> <city>, <p>weathercity <city>, <p>weatherunits <metric|imperial> <p>weathertest\n    WEATHER DYNAMIC VALUES\n    ----------------------\n    Provides live weather data as dynamic values for Nighty rich presence.\n\n    DYNAMIC VALUES:\n    {weather_temp}        - Current temperature (e.g. \"72 F\")\n    {weather_feels_like}  - Feels like temperature (e.g. \"69 F\")\n    {weather_desc}        - Short weather description (e.g. \"clear sky\")\n    {weather_humidity}    - Humidity percentage (e.g. \"54%\")\n    {weather_city}        - City name from API response (e.g. \"Dallas\")\n    {weather_full}        - One-line summary (e.g. \"Dallas: 72 F, clear sky\")\n\n    COMMANDS:\n    <p>weatherhelp                        - Setup guide and command reference\n    <p>weatherset <api_key> <city>        - Set API key and city\n    <p>weathercity <city>                 - Change city only\n    <p>weatherunits <metric|imperial>     - Toggle Celsius / Fahrenheit\n    <p>weathertest                        - Fetch weather now\n\n    NOTES:\n    - API key from https://openweathermap.org (free tier works)\n    - New API keys can take up to 2 hours to activate after signup\n    - City format: \"CityName,CountryCode\" e.g. \"London,GB\" or \"Dallas,US\"\n    - Weather data is cached for 5 minutes to avoid rate limiting"
+    },
+    "featured": false,
+    "rating": {
+      "average": 0.0,
+      "count": 0
+    },
+    "downloads": 0
+  },
+  {
+    "name": "weathervars.py",
+    "category": "Nighty",
+    "path": "scripts/Nighty/weathervars.py",
+    "sha256": "e3ba4586e5ae8ba52bf16c535284f9c2a013f2a3e100e29a26a13740bad20095",
+    "created_at": "2026-12-19 02:49:13",
+    "created_at_ts": 1797648553,
+    "metadata": {
+      "name": "weathervars",
+      "author": "Nighty Community",
+      "description": "Nighty community script",
+      "usage": ""
+    },
+    "featured": false,
+    "rating": {
+      "average": 0.0,
+      "count": 0
+    },
+    "downloads": 0
+  },
+  {
+    "name": "gelbooru.py",
+    "category": "NSFW",
+    "path": "scripts/NSFW/gelbooru.py",
+    "sha256": "253cef05336ebe0954fe5302c1fb5128d6f3cf2ac3ab53896e0ab74e0a4f8711",
+    "created_at": "2026-12-19 02:49:13",
+    "created_at_ts": 1797648553,
+    "metadata": {
+      "name": "gelbooru",
+      "author": "Nighty Community",
+      "description": "NSFW command(s): <p>gelbooru",
+      "usage": "<p>gelbooru"
+    },
+    "featured": false,
+    "rating": {
+      "average": 0.0,
+      "count": 0
+    },
+    "downloads": 0
+  },
+  {
+    "name": "konachan.py",
+    "category": "NSFW",
+    "path": "scripts/NSFW/konachan.py",
+    "sha256": "31ec41a9ad52cb0d15c5b22f8d3a9923405b732303738bb15b6355f23a426bd7",
+    "created_at": "2026-12-19 02:49:13",
+    "created_at_ts": 1797648553,
+    "metadata": {
+      "name": "konachan",
+      "author": "Nighty Community",
+      "description": "NSFW command(s): <p>konachan",
+      "usage": "<p>konachan"
+    },
+    "featured": false,
+    "rating": {
+      "average": 0.0,
+      "count": 0
+    },
+    "downloads": 0
+  },
+  {
+    "name": "botchecker.py",
+    "category": "Scraping",
+    "path": "scripts/Scraping/botchecker.py",
+    "sha256": "7e51a520bec2fdd046326b66a98347929ae775af08d38ae708a14513029648a9",
+    "created_at": "2026-12-19 02:49:13",
+    "created_at_ts": 1797648553,
+    "metadata": {
+      "name": "Bot Checker",
+      "author": "factz",
+      "description": "Pick a server to scan and list all bots with roles, permissions, avatars, and status.",
+      "usage": "<p>bots [server_id] | <p>botchecker [server_id] | <p>botinfo <bot_id>"
+    },
+    "featured": false,
+    "rating": {
+      "average": 0.0,
+      "count": 0
+    },
+    "downloads": 0
+  },
+  {
+    "name": "Channel Message Migrator.py",
+    "category": "Scraping",
+    "path": "scripts/Scraping/Channel Message Migrator.py",
+    "sha256": "5dbf5c697c29f1a45b86d3adc8dd28df3e73d38d781f9218aca65cd195a57926",
+    "created_at": "04 May 2025, at 01:22:58",
+    "created_at_ts": 1746321778,
+    "metadata": {
+      "name": "Channel Message Migrator",
+      "author": "jealousy",
+      "description": "Transfer messages from one channel to another, even across different servers",
+      "usage": ".migratemessages <source_channel_id> <destination_channel_id> [limit]"
+    },
+    "featured": false,
+    "rating": {
+      "score": 0.5,
+      "rates": 1,
+      "userRating": null
+    },
+    "downloads": 0
+  },
+  {
+    "name": "chat_summarizer.py",
+    "category": "Scraping",
+    "path": "scripts/Scraping/chat_summarizer.py",
+    "sha256": "291b807d2a9a47a02bcc7715d54f2301e4bea2cdfd419d93852b227dc8fc2406",
+    "created_at": "05 May 2025, at 17:48:46",
+    "created_at_ts": 1746467326,
+    "metadata": {
+      "name": "Chat Summarizer v2.7",
+      "author": "thedorekaczynski",
+      "description": "Chat with and summarize the last 250 messages using OpenRouter API with chat history support and UI",
+      "usage": "<p>summarize - Generate a summary of the last 250 messages in the current channel\n<p>summarize --channel <channel_id> - Generate a summary of the last 250 messages in the specified channel\n<p>summarize chat <message> - Chat with the full logs of the last 250 messages (requires a summary to be generated first)\n<p>summarize status - Show current configuration\n<p>summarize reset - Reset the chat history"
+    },
+    "featured": false,
+    "rating": {
+      "score": 4.9,
+      "rates": 5,
+      "userRating": null
+    },
+    "downloads": 0
+  },
+  {
+    "name": "Discord_Invite_Scraper.py",
+    "category": "Scraping",
+    "path": "scripts/Scraping/Discord_Invite_Scraper.py",
+    "sha256": "8f20b227745b4c148e9b4a4c2f96a1cb5917407f1f29bcaee416c0e84138b9a3",
+    "created_at": "06 April 2025, at 08:21:21",
+    "created_at_ts": 1743927681,
+    "metadata": {
+      "name": "Invite Scraper",
+      "author": "Luxed",
+      "description": "Scans and collects Discord invites from all servers and channels.",
+      "usage": "Use the button to enable or disable invite scanning."
+    },
+    "featured": false,
+    "rating": {
+      "score": 4.83,
+      "rates": 3,
+      "userRating": null
+    },
+    "downloads": 0
+  },
+  {
+    "name": "global_user_search.py",
+    "category": "Scraping",
+    "path": "scripts/Scraping/global_user_search.py",
+    "sha256": "e68e2ddd33aad1139add94b41dcd0687cfb96ecd8ba6874496399071a4fb8275",
+    "created_at": "21 March 2025, at 07:08:37",
+    "created_at_ts": 1742540917,
+    "metadata": {
+      "name": "Global user search",
+      "author": "nighty.one",
+      "description": "UI Script | Search any user based on their Discord ID",
+      "usage": "UI Script"
+    },
+    "featured": false,
+    "rating": {
+      "score": 4.83,
+      "rates": 6,
+      "userRating": null
+    },
+    "downloads": 1
+  },
+  {
+    "name": "ID_Scraper.py",
+    "category": "Scraping",
+    "path": "scripts/Scraping/ID_Scraper.py",
+    "sha256": "e6ca359f21d7de205d8ef0cf95f8ec7ca19e4a327ba935cc0d9d69cf8aef1429",
+    "created_at": "04 May 2025, at 01:22:58",
+    "created_at_ts": 1746321778,
+    "metadata": {
+      "name": "ID Scraper",
+      "author": "glowx",
+      "description": "Discord ID Collector: auto-logs unique user IDs on messages, mentions & joins, with hourly breakdowns and daily reports. All collected IDs are stored in the dumps folder under the data directory.",
+      "usage": "[p]idstats [console]"
+    },
+    "featured": false,
+    "rating": {
+      "score": 5.0,
+      "rates": 2,
+      "userRating": null
+    },
+    "downloads": 0
+  },
+  {
+    "name": "ProxyScraperBot.py",
+    "category": "Scraping",
+    "path": "scripts/Scraping/ProxyScraperBot.py",
+    "sha256": "9e4e0029afe09b388f9d8b594c4a3fb0d3c36a071dad5ee3de389d22f9efdf48",
+    "created_at": "04 May 2025, at 01:22:58",
+    "created_at_ts": 1746321778,
+    "metadata": {
+      "name": "ProxyScraperBot",
+      "author": "Brembo.py",
+      "description": "Scrape free proxy list from ProxyScrape API and attach proxies.txt.",
+      "usage": "<p>proxylist"
+    },
+    "featured": false,
+    "rating": {
+      "score": 5.0,
+      "rates": 2,
+      "userRating": null
+    },
+    "downloads": 0
+  },
+  {
+    "name": "reworkedDump.py",
+    "category": "Scraping",
+    "path": "scripts/Scraping/reworkedDump.py",
+    "sha256": "0e76ba438f8e6d8dc6f6ab2ca049435b2f9b153b848bb59abbfc429820f1300d",
+    "created_at": "17 June 2025, at 09:39:16",
+    "created_at_ts": 1750153156,
+    "metadata": {
+      "name": "Reworked Dump UI",
+      "author": "Luxed",
+      "description": "Dumps a whole channel, DM or entire server to txt files with filtering options and optional HTML output",
+      "usage": "UI Script"
+    },
+    "featured": false,
+    "rating": {
+      "score": 4.0,
+      "rates": 10,
+      "userRating": null
+    },
+    "downloads": 0
+  },
+  {
+    "name": "tokenretriever.py",
+    "category": "Scraping",
+    "path": "scripts/Scraping/tokenretriever.py",
+    "sha256": "9d086454b9031752f35bfd9e127db77d28441562b82c3f096f46b72f3768cfd8",
+    "created_at": "2026-12-19 02:49:13",
+    "created_at_ts": 1797648553,
+    "metadata": {
+      "name": "Token Retriever",
+      "author": "Sakyiee",
+      "description": "Retrieve your Discord token without checking network tab",
+      "usage": "<p>token"
+    },
+    "featured": false,
+    "rating": {
+      "average": 0.0,
+      "count": 0
+    },
+    "downloads": 0
+  },
+  {
+    "name": "userscrape.py",
+    "category": "Scraping",
+    "path": "scripts/Scraping/userscrape.py",
+    "sha256": "43c1793857372782455727eeecadd8b55ef913b7dc726454e4ba4ac356551130",
+    "created_at": "2026-12-19 02:49:13",
+    "created_at_ts": 1797648553,
+    "metadata": {
+      "name": "User Scraper",
+      "author": "Syn",
+      "description": "Scrapes all user IDs from a guild and posts them in a txt file.",
+      "usage": "<p>userscrape <guild_id> | <p>userscrape online <guild_id> | <p>userscrape all"
+    },
+    "featured": false,
+    "rating": {
+      "average": 0.0,
+      "count": 0
+    },
+    "downloads": 0
+  },
+  {
+    "name": "vtscan.py",
+    "category": "Scraping",
+    "path": "scripts/Scraping/vtscan.py",
+    "sha256": "fe4587e905eab80a544f57be596fecd24aa7d52d1a884863a8c32d0eedc68838",
+    "created_at": "2026-12-19 02:49:13",
+    "created_at_ts": 1797648553,
+    "metadata": {
+      "name": "VirusTotal Scanner",
+      "author": "Gemini PRO x IamN4m3l3ss",
+      "description": "Scans files (up to 650MB) with VirusTotal. Works on messages you reply to and files uploaded in the same message as the command.",
+      "usage": "<p>vtscan, <p>setvtkey"
+    },
+    "featured": false,
+    "rating": {
+      "average": 0.0,
+      "count": 0
+    },
+    "downloads": 0
+  },
+  {
+    "name": "advice.py",
+    "category": "Tools",
+    "path": "scripts/Tools/advice.py",
+    "sha256": "7176d0fd9754c377d042572267f7979f2099489344afffc79d48d823a0e83057",
+    "created_at": "2026-12-19 02:49:13",
+    "created_at_ts": 1797648553,
+    "metadata": {
+      "name": "advice",
+      "author": "Nighty Community",
+      "description": "Tools command(s): <p>advice",
+      "usage": "<p>advice"
+    },
+    "featured": false,
+    "rating": {
+      "average": 0.0,
+      "count": 0
+    },
+    "downloads": 0
+  },
+  {
+    "name": "apod.py",
+    "category": "Tools",
+    "path": "scripts/Tools/apod.py",
+    "sha256": "bca6d18f4d9e0bb5d3c8c36da0886d8bc1cebf56fd946892b0e91c68504d17e7",
+    "created_at": "2026-12-19 02:49:13",
+    "created_at_ts": 1797648553,
+    "metadata": {
+      "name": "apod",
+      "author": "Nighty Community",
+      "description": "Tools command(s): <p>apod",
+      "usage": "<p>apod"
+    },
+    "featured": false,
+    "rating": {
+      "average": 0.0,
+      "count": 0
+    },
+    "downloads": 0
+  },
+  {
+    "name": "bible.py",
+    "category": "Tools",
+    "path": "scripts/Tools/bible.py",
+    "sha256": "c1b7c1696962186688b2466fc97ff3292adbf00aa873bf64ec5d1d590e1a8fc6",
+    "created_at": "2026-12-19 02:49:13",
+    "created_at_ts": 1797648553,
+    "metadata": {
+      "name": "bible",
+      "author": "Nighty Community",
+      "description": "Tools command(s): <p>bible",
+      "usage": "<p>bible"
+    },
+    "featured": false,
+    "rating": {
+      "average": 0.0,
+      "count": 0
+    },
+    "downloads": 0
+  },
+  {
+    "name": "calculate.py",
+    "category": "Tools",
+    "path": "scripts/Tools/calculate.py",
+    "sha256": "9357bc2e6c791dc33c0258d261b523386f13dd4b047068c137f21ea4c9b042f6",
+    "created_at": "2026-12-19 02:49:13",
+    "created_at_ts": 1797648553,
+    "metadata": {
+      "name": "calculate",
+      "author": "Nighty Community",
+      "description": "Tools command(s): <p>calculate",
+      "usage": "<p>calculate"
+    },
+    "featured": false,
+    "rating": {
+      "average": 0.0,
+      "count": 0
+    },
+    "downloads": 0
+  },
+  {
+    "name": "calculator.py",
+    "category": "Tools",
+    "path": "scripts/Tools/calculator.py",
+    "sha256": "8802db30c795f1a85bc2b132ad40569fddf2c5fb781a0b35fb6c179ae4ef4d83",
+    "created_at": "21 March 2025, at 07:08:37",
+    "created_at_ts": 1742540917,
+    "metadata": {
+      "name": "Basic Calculator",
+      "author": "!SO",
+      "description": "A safe arithmetic calculator supporting +, -, *, /, ^, and parentheses.",
+      "usage": "calc <expression>"
+    },
+    "featured": false,
+    "rating": {
+      "score": 2.75,
+      "rates": 2,
+      "userRating": null
+    },
+    "downloads": 0
+  },
+  {
+    "name": "cchannel.py",
+    "category": "Tools",
+    "path": "scripts/Tools/cchannel.py",
+    "sha256": "deeee65f76986c6b96df423edd8a5aec14b067477929e09ecf400b8c08f1b427",
+    "created_at": "2026-12-19 02:49:13",
+    "created_at_ts": 1797648553,
+    "metadata": {
+      "name": "cchannel",
+      "author": "Nighty Community",
+      "description": "Tools command(s): <p>cchannel",
+      "usage": "<p>cchannel"
+    },
+    "featured": false,
+    "rating": {
+      "average": 0.0,
+      "count": 0
+    },
+    "downloads": 0
+  },
+  {
+    "name": "cname.py",
+    "category": "Tools",
+    "path": "scripts/Tools/cname.py",
+    "sha256": "bbf8f16dd8ec3b2645b2f046e60d55786db6edf5ff55920d6b8a773e2fe55913",
+    "created_at": "2026-12-19 02:49:13",
+    "created_at_ts": 1797648553,
+    "metadata": {
+      "name": "cname",
+      "author": "Nighty Community",
+      "description": "Tools command(s): <p>cname",
+      "usage": "<p>cname"
+    },
+    "featured": false,
+    "rating": {
+      "average": 0.0,
+      "count": 0
+    },
+    "downloads": 0
+  },
+  {
+    "name": "formating.py",
+    "category": "Tools",
+    "path": "scripts/Tools/formating.py",
+    "sha256": "f74088de13f377c94a2594614c812f88bee2095886767d8053c5d4971d6dea4c",
+    "created_at": "2026-12-19 02:49:13",
+    "created_at_ts": 1797648553,
+    "metadata": {
+      "name": "formating",
+      "author": "Nighty Community",
+      "description": "Tools command(s): <p>formating",
+      "usage": "<p>formating"
+    },
+    "featured": false,
+    "rating": {
+      "average": 0.0,
+      "count": 0
+    },
+    "downloads": 0
+  },
+  {
+    "name": "hex.py",
+    "category": "Tools",
+    "path": "scripts/Tools/hex.py",
+    "sha256": "111a6e7742ca9364ec3778f3c4ba0e41021e288c4fd85e27c5e2c3167615b7d9",
+    "created_at": "2026-12-19 02:49:13",
+    "created_at_ts": 1797648553,
+    "metadata": {
+      "name": "hex",
+      "author": "Nighty Community",
+      "description": "Tools command(s): <p>hex",
+      "usage": "<p>hex"
+    },
+    "featured": false,
+    "rating": {
+      "average": 0.0,
+      "count": 0
+    },
+    "downloads": 0
+  },
+  {
+    "name": "hextool.py",
+    "category": "Tools",
+    "path": "scripts/Tools/hextool.py",
+    "sha256": "7ebedaa247c8a291dd11e1c91504d965b47d0c361afdc2c26df336b04dc956b1",
+    "created_at": "2026-12-19 02:49:13",
+    "created_at_ts": 1797648553,
+    "metadata": {
+      "name": "Hex Tool",
+      "author": "0pyr",
+      "description": "Generate random hex color codes or display specific hex colors with RGB values and color previews.",
+      "usage": "<p>hex - Generate a random hex color code with preview.\n<p>hex [hex_code] - Display a specific hex color code with preview."
+    },
+    "featured": false,
+    "rating": {
+      "average": 0.0,
+      "count": 0
+    },
+    "downloads": 0
+  },
+  {
+    "name": "hostping.py",
+    "category": "Tools",
+    "path": "scripts/Tools/hostping.py",
+    "sha256": "a3e72fb6f921ac4811ac66d4781e3611f737410e1562f8968c200247e92d9b6f",
+    "created_at": "2026-12-19 02:49:13",
+    "created_at_ts": 1797648553,
+    "metadata": {
+      "name": "hostping",
+      "author": "Nighty Community",
+      "description": "Tools command(s): <p>hostping",
+      "usage": "<p>hostping"
+    },
+    "featured": false,
+    "rating": {
+      "average": 0.0,
+      "count": 0
+    },
+    "downloads": 0
+  },
+  {
+    "name": "imdb.py",
+    "category": "Tools",
+    "path": "scripts/Tools/imdb.py",
+    "sha256": "692796a99fbb9d75fb578fa5ba69d4dcdef3e339be37f57c3a04c09dc1ff1ee2",
+    "created_at": "2026-12-19 02:49:13",
+    "created_at_ts": 1797648553,
+    "metadata": {
+      "name": "imdb",
+      "author": "Nighty Community",
+      "description": "Tools command(s): <p>imdb",
+      "usage": "<p>imdb"
+    },
+    "featured": false,
+    "rating": {
+      "average": 0.0,
+      "count": 0
+    },
+    "downloads": 0
+  },
+  {
+    "name": "internetstatus.py",
+    "category": "Tools",
+    "path": "scripts/Tools/internetstatus.py",
+    "sha256": "96e02b582630b9ea5aef0c1a4a996969c62e535f239b340e795276b4762d5962",
+    "created_at": "2026-12-19 02:49:13",
+    "created_at_ts": 1797648553,
+    "metadata": {
+      "name": "Internet Status Checker",
+      "author": "poor69potato.funn",
+      "description": "Checks the ping status of a website, domain, or IP address.",
+      "usage": "!internetstatus <link | domain | IP>"
+    },
+    "featured": false,
+    "rating": {
+      "average": 0.0,
+      "count": 0
+    },
+    "downloads": 0
+  },
+  {
+    "name": "meteo.py",
+    "category": "Tools",
+    "path": "scripts/Tools/meteo.py",
+    "sha256": "653c416a87995d83ee7954597aafbe47af36d79dfa27431ef6e877e2131d0b96",
+    "created_at": "2026-12-19 02:49:13",
+    "created_at_ts": 1797648553,
+    "metadata": {
+      "name": "meteo",
+      "author": "Nighty Community",
+      "description": "Tools command(s): <p>meteo",
+      "usage": "<p>meteo"
+    },
+    "featured": false,
+    "rating": {
+      "average": 0.0,
+      "count": 0
+    },
+    "downloads": 0
+  },
+  {
+    "name": "pckill.py",
+    "category": "Tools",
+    "path": "scripts/Tools/pckill.py",
+    "sha256": "a9c0db997ad2c7ba63d7f52eeff18d87ca14372a3ec1ac678971d919d29cb6aa",
+    "created_at": "2026-12-19 02:49:13",
+    "created_at_ts": 1797648553,
+    "metadata": {
+      "name": "pckill",
+      "author": "Nighty Community",
+      "description": "Tools command(s): <p>pckill",
+      "usage": "<p>pckill"
+    },
+    "featured": false,
+    "rating": {
+      "average": 0.0,
+      "count": 0
+    },
+    "downloads": 0
+  },
+  {
+    "name": "pclock.py",
+    "category": "Tools",
+    "path": "scripts/Tools/pclock.py",
+    "sha256": "81241c503e9d04faba09c0cb2808fb2c1a676e16d129e584d52cdf5f8b45da07",
+    "created_at": "2026-12-19 02:49:13",
+    "created_at_ts": 1797648553,
+    "metadata": {
+      "name": "pclock",
+      "author": "Nighty Community",
+      "description": "Tools command(s): <p>pclock",
+      "usage": "<p>pclock"
+    },
+    "featured": false,
+    "rating": {
+      "average": 0.0,
+      "count": 0
+    },
+    "downloads": 0
+  },
+  {
+    "name": "pcrestart.py",
+    "category": "Tools",
+    "path": "scripts/Tools/pcrestart.py",
+    "sha256": "b7005d0be662ca0dce4f3427e0cc7187699cee62c75824d799fa0389ca6ff6f1",
+    "created_at": "2026-12-19 02:49:13",
+    "created_at_ts": 1797648553,
+    "metadata": {
+      "name": "pcrestart",
+      "author": "Nighty Community",
+      "description": "Tools command(s): <p>pcrestart",
+      "usage": "<p>pcrestart"
+    },
+    "featured": false,
+    "rating": {
+      "average": 0.0,
+      "count": 0
+    },
+    "downloads": 0
+  },
+  {
+    "name": "pcshutdown.py",
+    "category": "Tools",
+    "path": "scripts/Tools/pcshutdown.py",
+    "sha256": "85c73c38193b2ab355597821e6c3e3d1bc8f3d0528060f7583386b0020da0918",
+    "created_at": "2026-12-19 02:49:13",
+    "created_at_ts": 1797648553,
+    "metadata": {
+      "name": "pcshutdown",
+      "author": "Nighty Community",
+      "description": "Tools command(s): <p>pcshutdown",
+      "usage": "<p>pcshutdown"
+    },
+    "featured": false,
+    "rating": {
+      "average": 0.0,
+      "count": 0
+    },
+    "downloads": 0
+  },
+  {
+    "name": "pcstats.py",
+    "category": "Tools",
+    "path": "scripts/Tools/pcstats.py",
+    "sha256": "d16d8da13ce3be6ba4f352b5ae5e82c39f53ceb0aef55ddfacc57271e3d8a541",
+    "created_at": "2026-12-19 02:49:13",
+    "created_at_ts": 1797648553,
+    "metadata": {
+      "name": "PC Info & Stats",
+      "author": "LeoApple",
+      "description": "Commands .pcspecs and .pcstats to display hardware specs and live usage without external packages.",
+      "usage": "<p>pcspecs | <p>pcstats [-r <seconds>]"
+    },
+    "featured": false,
+    "rating": {
+      "average": 0.0,
+      "count": 0
+    },
+    "downloads": 0
+  },
+  {
+    "name": "pokemon.py",
+    "category": "Tools",
+    "path": "scripts/Tools/pokemon.py",
+    "sha256": "bda3030588a5409f12da590de189651830c24b6d819371ab7857078b8562e90b",
+    "created_at": "2026-12-19 02:49:13",
+    "created_at_ts": 1797648553,
+    "metadata": {
+      "name": "pokemon",
+      "author": "Nighty Community",
+      "description": "Tools command(s): <p>pokemon",
+      "usage": "<p>pokemon"
+    },
+    "featured": false,
+    "rating": {
+      "average": 0.0,
+      "count": 0
+    },
+    "downloads": 0
+  },
+  {
+    "name": "reminder.py",
+    "category": "Tools",
+    "path": "scripts/Tools/reminder.py",
+    "sha256": "eacac88ddd91ec237094e4d72e29f9e4dada1222c4cdf4b3c33622db088a0256",
+    "created_at": "2026-12-19 02:49:13",
+    "created_at_ts": 1797648553,
+    "metadata": {
+      "name": "reminder",
+      "author": "Nighty Community",
+      "description": "Send a reminder in the current channel",
+      "usage": "<p>reminder <minutes> <\"text\">"
+    },
+    "featured": false,
+    "rating": {
+      "average": 0.0,
+      "count": 0
+    },
+    "downloads": 0
+  },
+  {
+    "name": "Speedtest.py",
+    "category": "Tools",
+    "path": "scripts/Tools/Speedtest.py",
+    "sha256": "1d9c673d56e6ade285e95e595862f1272fe3ee81d285750170a7a8f5b0c35d2e",
+    "created_at": "04 May 2025, at 01:22:58",
+    "created_at_ts": 1746321778,
+    "metadata": {
+      "name": "Speedtest",
+      "author": "Boredom",
+      "description": "Run a network speed test and display results in an embed.",
+      "usage": "<p>speedtest"
+    },
+    "featured": false,
+    "rating": {
+      "score": 3.4,
+      "rates": 5,
+      "userRating": null
+    },
+    "downloads": 0
+  },
+  {
+    "name": "spotifylyrics.py",
+    "category": "Tools",
+    "path": "scripts/Tools/spotifylyrics.py",
+    "sha256": "d949f87266ba7605de3c59fb0c7b5b067a7b993df49e0ba3bedaf5fa173452ea",
+    "created_at": "2026-12-19 02:49:13",
+    "created_at_ts": 1797648553,
+    "metadata": {
+      "name": "Spotify Lyrics",
+      "author": "0pyr",
+      "description": "Automatically respond to trigger messages with fuzzy matching, blacklist filtering, and configurable delays.",
+      "usage": "Fetches lyrics for your currently playing Spotify song using Genius API.\n\nCOMMANDS:\n<p>lyrics - Fetch lyrics for current song\n<p>lyrics config - Show configuration\n<p>lyrics help - Show help information\n<p>lyrics setkey <api_key> - Set Genius API key\n<p>lyrics testkey - Test API key validity\n<p>lyrics toggle - Toggle fallback mode\n<p>lyrics threshold <0-100> - Set match threshold\n<p>lyrics timeout <seconds> - Set request timeout\n<p>lyrics retries <count> - Set max retry attempts\n<p>lyrics clearcache - Clear cached results\n\nNOTES:\n- Get API key from: https://genius.com/api-clients\n- Cache expires after 30 days\n- Fallback mode provides search links when API key isn't set"
+    },
+    "featured": false,
+    "rating": {
+      "average": 0.0,
+      "count": 0
+    },
+    "downloads": 0
+  },
+  {
+    "name": "TikTok Downloader.py",
+    "category": "Tools",
+    "path": "scripts/Tools/TikTok Downloader.py",
+    "sha256": "d3319708f382b3f9f56bea0707c08f95ab087853ff58bdfaacc52a8f775b36fb",
+    "created_at": "21 March 2025, at 07:08:39",
+    "created_at_ts": 1742540919,
+    "metadata": {
+      "name": "TikTok Downloader",
+      "author": "Brembo.py",
+      "description": "A simple downloader for TikTok videos.",
+      "usage": "Prefix: downtiktok <link>"
+    },
+    "featured": false,
+    "rating": {
+      "score": 4.75,
+      "rates": 6,
+      "userRating": null
+    },
+    "downloads": 0
+  },
+  {
+    "name": "typewrite.py",
+    "category": "Tools",
+    "path": "scripts/Tools/typewrite.py",
+    "sha256": "d928c106e8f8e8fc358250ec43c027ade4dbb8e895cee4c1db9d36c305b69632",
+    "created_at": "21 March 2025, at 07:08:40",
+    "created_at_ts": 1742540920,
+    "metadata": {
+      "name": "typewrite",
+      "author": "feketefh",
+      "description": "This script will print your message with typewriter animation",
+      "usage": "[p]typewrite {message}"
+    },
+    "featured": false,
+    "rating": {
+      "score": 4.42,
+      "rates": 6,
+      "userRating": null
+    },
+    "downloads": 1
+  },
+  {
+    "name": "UniversalTimeConverter.py",
+    "category": "Tools",
+    "path": "scripts/Tools/UniversalTimeConverter.py",
+    "sha256": "7d6922220f02b123216a716af1ea97ca5a2496adb0e371cd2d26178389e140b8",
+    "created_at": "21 March 2025, at 07:08:40",
+    "created_at_ts": 1742540920,
+    "metadata": {
+      "name": "Universal Time Converter",
+      "author": "ChatGPT, fixed by .yuhki",
+      "description": "Enter a date/time and transform it so everyone sees it in their local Discord timezone",
+      "usage": "(prefix)unixtime <YYYY-MM-DD HH:MM | DD.MM.YYYY [HH:MM]>"
+    },
+    "featured": false,
+    "rating": {
+      "score": 5.0,
+      "rates": 1,
+      "userRating": null
+    },
+    "downloads": 1
+  },
+  {
+    "name": "Auto Undeafen and Unmute.py",
+    "category": "Voice",
+    "path": "scripts/Voice/Auto Undeafen and Unmute.py",
+    "sha256": "3d4d4f3bf4b70157fab18af3d5e3e47aaaf1fdd6be708be12326e15bdcfdfdd1",
+    "created_at": "21 March 2025, at 07:08:36",
+    "created_at_ts": 1742540916,
+    "metadata": {
+      "name": "Auto Undeafen and Unmute",
+      "author": "Polak",
+      "description": "Automatically undeafens and unmutes if you are muted or deafened.",
+      "usage": "neverdeaf on/off"
+    },
+    "featured": false,
+    "rating": {
+      "score": 4.83,
+      "rates": 3,
+      "userRating": null
+    },
+    "downloads": 1
+  },
+  {
+    "name": "check vc.py",
+    "category": "Voice",
+    "path": "scripts/Voice/check vc.py",
+    "sha256": "57952f1fb85ce037c7d334c6615aca18a7dd2f5f263c0ec81ed34aa896bb632a",
+    "created_at": "17 June 2025, at 09:38:39",
+    "created_at_ts": 1750153119,
+    "metadata": {
+      "name": "Check if User is in a Voice Call",
+      "author": "Polak",
+      "description": "Check if a friend is in a voice channel.",
+      "usage": "checkvc <@user>"
+    },
+    "featured": false,
+    "rating": {
+      "score": 4.21,
+      "rates": 7,
+      "userRating": null
+    },
+    "downloads": 1
+  },
+  {
+    "name": "trollvoice.py",
+    "category": "Voice",
+    "path": "scripts/Voice/trollvoice.py",
+    "sha256": "b84815d7f62a44f56da9fac8660113e957973a75baa59add658a80b1bfbba3e6",
+    "created_at": "04 May 2025, at 01:22:58",
+    "created_at_ts": 1746321778,
+    "metadata": {
+      "name": "Troll Voice Move",
+      "author": "Luxed",
+      "description": "Moves a user between voice channels repeatedly.",
+      "usage": "Use (prefix)trollvoicemove (UserID or @Mention) (Number of times to move) | Use (prefix)trollvoicestop to stop."
+    },
+    "featured": false,
+    "rating": {
+      "score": 4.83,
+      "rates": 3,
+      "userRating": null
+    },
+    "downloads": 1
+  },
+  {
+    "name": "vcdynamicvalues.py",
+    "category": "Voice",
+    "path": "scripts/Voice/vcdynamicvalues.py",
+    "sha256": "a85b7cee6d4017c809a6059321920ac6ec4f028681e1dacb7650b91c1097e163",
+    "created_at": "2026-12-19 02:49:13",
+    "created_at_ts": 1797648553,
+    "metadata": {
+      "name": "VC Dynamic Values",
+      "author": "0pyr",
+      "description": "Adds dynamic values for VC state: vc_status, vc_info, vc_start",
+      "usage": "For rich presence dynamic values"
+    },
+    "featured": false,
+    "rating": {
+      "average": 0.0,
+      "count": 0
+    },
+    "downloads": 0
+  },
+  {
+    "name": "vcmanager.py",
+    "category": "Voice",
+    "path": "scripts/Voice/vcmanager.py",
+    "sha256": "c5a17e4f6425bd5bcd808470430a0dea553a317b1a4f943a56271840b6a7d6b0",
+    "created_at": "2026-12-19 02:49:13",
+    "created_at_ts": 1797648553,
+    "metadata": {
+      "name": "VC Manager & Farm",
+      "author": "@rico",
+      "description": "Advanced voice channel manager with farming capabilities and modern UI",
+      "usage": "<p>fakejoinvc <channel_id> | <p>fakeleavevc | <p>vchelp | <p>vcdeafen | <p>vcmute | <p>vcundeafen | <p>vcunmute"
+    },
+    "featured": false,
+    "rating": {
+      "average": 0.0,
+      "count": 0
+    },
+    "downloads": 0
+  },
+  {
+    "name": "delwebhook.py",
+    "category": "Webhook",
+    "path": "scripts/Webhook/delwebhook.py",
+    "sha256": "963aff6aca6af19d5f0421d32d1086dae61ddda86df69cc1e6c0367a0f2d98ed",
+    "created_at": "21 March 2025, at 07:08:37",
+    "created_at_ts": 1742540917,
+    "metadata": {
+      "name": "Webhook deleter",
+      "author": ".frxd.",
+      "description": "Delete a webhook with the link.",
+      "usage": "delwebhook <webhook_url>"
+    },
+    "featured": false,
+    "rating": {
+      "score": 5.0,
+      "rates": 2,
+      "userRating": null
+    },
+    "downloads": 1
+  },
+  {
+    "name": "swebhook.py",
+    "category": "Webhook",
+    "path": "scripts/Webhook/swebhook.py",
+    "sha256": "c10a9ec7ab2e6dcaa11224cfe19207925baa1033ce315d51ef4af9d4848f93b4",
+    "created_at": "2026-12-19 02:49:13",
+    "created_at_ts": 1797648553,
+    "metadata": {
+      "name": "swebhook",
+      "author": "Nighty Community",
+      "description": "Webhook command(s): <p>swebhook",
+      "usage": "<p>swebhook"
+    },
+    "featured": false,
+    "rating": {
+      "average": 0.0,
+      "count": 0
+    },
+    "downloads": 0
+  },
+  {
+    "name": "webhookSpammer.py",
+    "category": "Webhook",
+    "path": "scripts/Webhook/webhookSpammer.py",
+    "sha256": "1e5ac10ee8b102cca1ece09d5369aa6b6ba7ce8922b057abbd73ef61485e52cb",
+    "created_at": "21 March 2025, at 07:08:40",
+    "created_at_ts": 1742540920,
+    "metadata": {
+      "name": "Webhook spammer",
+      "author": "for donworry",
+      "description": "A simple webhook spammer, can be done through a command (spamwebhook), or through the UI.",
+      "usage": ".spamwebhook <webhook_url> <delayInSeconds> <amount> <\"your message\"> [avatar_url] [\"name\"]"
+    },
+    "featured": false,
+    "rating": {
+      "score": 5.0,
+      "rates": 1,
+      "userRating": null
+    },
+    "downloads": 0
+  }
+]

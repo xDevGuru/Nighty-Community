@@ -1,0 +1,27 @@
+{
+  "name": "Nighty Community",
+  "repository": "xDevGuru/Nighty-Community",
+  "version": "2026.12.19.024919",
+  "updated_at": "2026-12-19T02:49:19Z",
+  "themes_file": "themes/themes.json",
+  "themes_count": 282,
+  "scripts_index": "scripts/index.json",
+  "scripts_count": 280,
+  "categories": {
+    "Anime": 72,
+    "Automation": 28,
+    "Crypto": 6,
+    "Discord": 27,
+    "Encryption": 18,
+    "Fun": 15,
+    "Image": 27,
+    "Logging": 10,
+    "Lookup": 12,
+    "Nighty": 18,
+    "NSFW": 2,
+    "Scraping": 11,
+    "Tools": 26,
+    "Voice": 5,
+    "Webhook": 3
+  }
+}
