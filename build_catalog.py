@@ -144,7 +144,7 @@ def main():
                     "usage": meta["usage"],
                 },
                 "featured": bool(prev.get("featured", False)),
-                "rating": prev.get("rating", {"average": 0.0, "count": 0}),
+                "rating": prev.get("rating") if isinstance(prev.get("rating"), dict) and "score" in prev.get("rating", {}) else {"score": 0, "rates": 0, "userRating": None},
                 "downloads": int(prev.get("downloads", 0)),
             })
             cat_count += 1

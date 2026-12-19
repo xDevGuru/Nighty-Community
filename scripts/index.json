@@ -14,8 +14,9 @@
     },
     "featured": false,
     "rating": {
-      "average": 0.0,
-      "count": 0
+      "score": 0,
+      "rates": 0,
+      "userRating": null
     },
     "downloads": 0
   },
@@ -34,8 +35,9 @@
     },
     "featured": false,
     "rating": {
-      "average": 0.0,
-      "count": 0
+      "score": 0,
+      "rates": 0,
+      "userRating": null
     },
     "downloads": 0
   },
@@ -54,8 +56,9 @@
     },
     "featured": false,
     "rating": {
-      "average": 0.0,
-      "count": 0
+      "score": 0,
+      "rates": 0,
+      "userRating": null
     },
     "downloads": 0
   },
@@ -74,8 +77,9 @@
     },
     "featured": false,
     "rating": {
-      "average": 0.0,
-      "count": 0
+      "score": 0,
+      "rates": 0,
+      "userRating": null
     },
     "downloads": 0
   },
@@ -94,8 +98,9 @@
     },
     "featured": false,
     "rating": {
-      "average": 0.0,
-      "count": 0
+      "score": 0,
+      "rates": 0,
+      "userRating": null
     },
     "downloads": 0
   },
@@ -114,8 +119,9 @@
     },
     "featured": false,
     "rating": {
-      "average": 0.0,
-      "count": 0
+      "score": 0,
+      "rates": 0,
+      "userRating": null
     },
     "downloads": 0
   },
@@ -134,8 +140,9 @@
     },
     "featured": false,
     "rating": {
-      "average": 0.0,
-      "count": 0
+      "score": 0,
+      "rates": 0,
+      "userRating": null
     },
     "downloads": 0
   },
@@ -154,8 +161,9 @@
     },
     "featured": false,
     "rating": {
-      "average": 0.0,
-      "count": 0
+      "score": 0,
+      "rates": 0,
+      "userRating": null
     },
     "downloads": 0
   },
@@ -174,8 +182,9 @@
     },
     "featured": false,
     "rating": {
-      "average": 0.0,
-      "count": 0
+      "score": 0,
+      "rates": 0,
+      "userRating": null
     },
     "downloads": 0
   },
@@ -194,8 +203,9 @@
     },
     "featured": false,
     "rating": {
-      "average": 0.0,
-      "count": 0
+      "score": 0,
+      "rates": 0,
+      "userRating": null
     },
     "downloads": 0
   },
@@ -214,8 +224,9 @@
     },
     "featured": false,
     "rating": {
-      "average": 0.0,
-      "count": 0
+      "score": 0,
+      "rates": 0,
+      "userRating": null
     },
     "downloads": 0
   },
@@ -234,8 +245,9 @@
     },
     "featured": false,
     "rating": {
-      "average": 0.0,
-      "count": 0
+      "score": 0,
+      "rates": 0,
+      "userRating": null
     },
     "downloads": 0
   },
@@ -254,8 +266,9 @@
     },
     "featured": false,
     "rating": {
-      "average": 0.0,
-      "count": 0
+      "score": 0,
+      "rates": 0,
+      "userRating": null
     },
     "downloads": 0
   },
@@ -274,8 +287,9 @@
     },
     "featured": false,
     "rating": {
-      "average": 0.0,
-      "count": 0
+      "score": 0,
+      "rates": 0,
+      "userRating": null
     },
     "downloads": 0
   },
@@ -294,8 +308,9 @@
     },
     "featured": false,
     "rating": {
-      "average": 0.0,
-      "count": 0
+      "score": 0,
+      "rates": 0,
+      "userRating": null
     },
     "downloads": 0
   },
@@ -314,8 +329,9 @@
     },
     "featured": false,
     "rating": {
-      "average": 0.0,
-      "count": 0
+      "score": 0,
+      "rates": 0,
+      "userRating": null
     },
     "downloads": 0
   },
@@ -334,8 +350,9 @@
     },
     "featured": false,
     "rating": {
-      "average": 0.0,
-      "count": 0
+      "score": 0,
+      "rates": 0,
+      "userRating": null
     },
     "downloads": 0
   },
@@ -354,8 +371,9 @@
     },
     "featured": false,
     "rating": {
-      "average": 0.0,
-      "count": 0
+      "score": 0,
+      "rates": 0,
+      "userRating": null
     },
     "downloads": 0
   },
@@ -374,8 +392,9 @@
     },
     "featured": false,
     "rating": {
-      "average": 0.0,
-      "count": 0
+      "score": 0,
+      "rates": 0,
+      "userRating": null
     },
     "downloads": 0
   },
@@ -394,8 +413,9 @@
     },
     "featured": false,
     "rating": {
-      "average": 0.0,
-      "count": 0
+      "score": 0,
+      "rates": 0,
+      "userRating": null
     },
     "downloads": 0
   },
@@ -414,8 +434,9 @@
     },
     "featured": false,
     "rating": {
-      "average": 0.0,
-      "count": 0
+      "score": 0,
+      "rates": 0,
+      "userRating": null
     },
     "downloads": 0
   },
@@ -434,8 +455,9 @@
     },
     "featured": false,
     "rating": {
-      "average": 0.0,
-      "count": 0
+      "score": 0,
+      "rates": 0,
+      "userRating": null
     },
     "downloads": 0
   },
@@ -454,8 +476,9 @@
     },
     "featured": false,
     "rating": {
-      "average": 0.0,
-      "count": 0
+      "score": 0,
+      "rates": 0,
+      "userRating": null
     },
     "downloads": 0
   },
@@ -474,8 +497,9 @@
     },
     "featured": false,
     "rating": {
-      "average": 0.0,
-      "count": 0
+      "score": 0,
+      "rates": 0,
+      "userRating": null
     },
     "downloads": 0
   },
@@ -494,8 +518,9 @@
     },
     "featured": false,
     "rating": {
-      "average": 0.0,
-      "count": 0
+      "score": 0,
+      "rates": 0,
+      "userRating": null
     },
     "downloads": 0
   },
@@ -514,8 +539,9 @@
     },
     "featured": false,
     "rating": {
-      "average": 0.0,
-      "count": 0
+      "score": 0,
+      "rates": 0,
+      "userRating": null
     },
     "downloads": 0
   },
@@ -534,8 +560,9 @@
     },
     "featured": false,
     "rating": {
-      "average": 0.0,
-      "count": 0
+      "score": 0,
+      "rates": 0,
+      "userRating": null
     },
     "downloads": 0
   },
@@ -554,8 +581,9 @@
     },
     "featured": false,
     "rating": {
-      "average": 0.0,
-      "count": 0
+      "score": 0,
+      "rates": 0,
+      "userRating": null
     },
     "downloads": 0
   },
@@ -574,8 +602,9 @@
     },
     "featured": false,
     "rating": {
-      "average": 0.0,
-      "count": 0
+      "score": 0,
+      "rates": 0,
+      "userRating": null
     },
     "downloads": 0
   },
@@ -594,8 +623,9 @@
     },
     "featured": false,
     "rating": {
-      "average": 0.0,
-      "count": 0
+      "score": 0,
+      "rates": 0,
+      "userRating": null
     },
     "downloads": 0
   },
@@ -614,8 +644,9 @@
     },
     "featured": false,
     "rating": {
-      "average": 0.0,
-      "count": 0
+      "score": 0,
+      "rates": 0,
+      "userRating": null
     },
     "downloads": 0
   },
@@ -634,8 +665,9 @@
     },
     "featured": false,
     "rating": {
-      "average": 0.0,
-      "count": 0
+      "score": 0,
+      "rates": 0,
+      "userRating": null
     },
     "downloads": 0
   },
@@ -654,8 +686,9 @@
     },
     "featured": false,
     "rating": {
-      "average": 0.0,
-      "count": 0
+      "score": 0,
+      "rates": 0,
+      "userRating": null
     },
     "downloads": 0
   },
@@ -674,8 +707,9 @@
     },
     "featured": false,
     "rating": {
-      "average": 0.0,
-      "count": 0
+      "score": 0,
+      "rates": 0,
+      "userRating": null
     },
     "downloads": 0
   },
@@ -694,8 +728,9 @@
     },
     "featured": false,
     "rating": {
-      "average": 0.0,
-      "count": 0
+      "score": 0,
+      "rates": 0,
+      "userRating": null
     },
     "downloads": 0
   },
@@ -714,8 +749,9 @@
     },
     "featured": false,
     "rating": {
-      "average": 0.0,
-      "count": 0
+      "score": 0,
+      "rates": 0,
+      "userRating": null
     },
     "downloads": 0
   },
@@ -734,8 +770,9 @@
     },
     "featured": false,
     "rating": {
-      "average": 0.0,
-      "count": 0
+      "score": 0,
+      "rates": 0,
+      "userRating": null
     },
     "downloads": 0
   },
@@ -754,8 +791,9 @@
     },
     "featured": false,
     "rating": {
-      "average": 0.0,
-      "count": 0
+      "score": 0,
+      "rates": 0,
+      "userRating": null
     },
     "downloads": 0
   },
@@ -774,8 +812,9 @@
     },
     "featured": false,
     "rating": {
-      "average": 0.0,
-      "count": 0
+      "score": 0,
+      "rates": 0,
+      "userRating": null
     },
     "downloads": 0
   },
@@ -794,8 +833,9 @@
     },
     "featured": false,
     "rating": {
-      "average": 0.0,
-      "count": 0
+      "score": 0,
+      "rates": 0,
+      "userRating": null
     },
     "downloads": 0
   },
@@ -814,8 +854,9 @@
     },
     "featured": false,
     "rating": {
-      "average": 0.0,
-      "count": 0
+      "score": 0,
+      "rates": 0,
+      "userRating": null
     },
     "downloads": 0
   },
@@ -834,8 +875,9 @@
     },
     "featured": false,
     "rating": {
-      "average": 0.0,
-      "count": 0
+      "score": 0,
+      "rates": 0,
+      "userRating": null
     },
     "downloads": 0
   },
@@ -854,8 +896,9 @@
     },
     "featured": false,
     "rating": {
-      "average": 0.0,
-      "count": 0
+      "score": 0,
+      "rates": 0,
+      "userRating": null
     },
     "downloads": 0
   },
@@ -874,8 +917,9 @@
     },
     "featured": false,
     "rating": {
-      "average": 0.0,
-      "count": 0
+      "score": 0,
+      "rates": 0,
+      "userRating": null
     },
     "downloads": 0
   },
@@ -894,8 +938,9 @@
     },
     "featured": false,
     "rating": {
-      "average": 0.0,
-      "count": 0
+      "score": 0,
+      "rates": 0,
+      "userRating": null
     },
     "downloads": 0
   },
@@ -914,8 +959,9 @@
     },
     "featured": false,
     "rating": {
-      "average": 0.0,
-      "count": 0
+      "score": 0,
+      "rates": 0,
+      "userRating": null
     },
     "downloads": 0
   },
@@ -934,8 +980,9 @@
     },
     "featured": false,
     "rating": {
-      "average": 0.0,
-      "count": 0
+      "score": 0,
+      "rates": 0,
+      "userRating": null
     },
     "downloads": 0
   },
@@ -954,8 +1001,9 @@
     },
     "featured": false,
     "rating": {
-      "average": 0.0,
-      "count": 0
+      "score": 0,
+      "rates": 0,
+      "userRating": null
     },
     "downloads": 0
   },
@@ -974,8 +1022,9 @@
     },
     "featured": false,
     "rating": {
-      "average": 0.0,
-      "count": 0
+      "score": 0,
+      "rates": 0,
+      "userRating": null
     },
     "downloads": 0
   },
@@ -994,8 +1043,9 @@
     },
     "featured": false,
     "rating": {
-      "average": 0.0,
-      "count": 0
+      "score": 0,
+      "rates": 0,
+      "userRating": null
     },
     "downloads": 0
   },
@@ -1014,8 +1064,9 @@
     },
     "featured": false,
     "rating": {
-      "average": 0.0,
-      "count": 0
+      "score": 0,
+      "rates": 0,
+      "userRating": null
     },
     "downloads": 0
   },
@@ -1034,8 +1085,9 @@
     },
     "featured": false,
     "rating": {
-      "average": 0.0,
-      "count": 0
+      "score": 0,
+      "rates": 0,
+      "userRating": null
     },
     "downloads": 0
   },
@@ -1054,8 +1106,9 @@
     },
     "featured": false,
     "rating": {
-      "average": 0.0,
-      "count": 0
+      "score": 0,
+      "rates": 0,
+      "userRating": null
     },
     "downloads": 0
   },
@@ -1074,8 +1127,9 @@
     },
     "featured": false,
     "rating": {
-      "average": 0.0,
-      "count": 0
+      "score": 0,
+      "rates": 0,
+      "userRating": null
     },
     "downloads": 0
   },
@@ -1094,8 +1148,9 @@
     },
     "featured": false,
     "rating": {
-      "average": 0.0,
-      "count": 0
+      "score": 0,
+      "rates": 0,
+      "userRating": null
     },
     "downloads": 0
   },
@@ -1114,8 +1169,9 @@
     },
     "featured": false,
     "rating": {
-      "average": 0.0,
-      "count": 0
+      "score": 0,
+      "rates": 0,
+      "userRating": null
     },
     "downloads": 0
   },
@@ -1134,8 +1190,9 @@
     },
     "featured": false,
     "rating": {
-      "average": 0.0,
-      "count": 0
+      "score": 0,
+      "rates": 0,
+      "userRating": null
     },
     "downloads": 0
   },
@@ -1154,8 +1211,9 @@
     },
     "featured": false,
     "rating": {
-      "average": 0.0,
-      "count": 0
+      "score": 0,
+      "rates": 0,
+      "userRating": null
     },
     "downloads": 0
   },
@@ -1174,8 +1232,9 @@
     },
     "featured": false,
     "rating": {
-      "average": 0.0,
-      "count": 0
+      "score": 0,
+      "rates": 0,
+      "userRating": null
     },
     "downloads": 0
   },
@@ -1194,8 +1253,9 @@
     },
     "featured": false,
     "rating": {
-      "average": 0.0,
-      "count": 0
+      "score": 0,
+      "rates": 0,
+      "userRating": null
     },
     "downloads": 0
   },
@@ -1214,8 +1274,9 @@
     },
     "featured": false,
     "rating": {
-      "average": 0.0,
-      "count": 0
+      "score": 0,
+      "rates": 0,
+      "userRating": null
     },
     "downloads": 0
   },
@@ -1234,8 +1295,9 @@
     },
     "featured": false,
     "rating": {
-      "average": 0.0,
-      "count": 0
+      "score": 0,
+      "rates": 0,
+      "userRating": null
     },
     "downloads": 0
   },
@@ -1254,8 +1316,9 @@
     },
     "featured": false,
     "rating": {
-      "average": 0.0,
-      "count": 0
+      "score": 0,
+      "rates": 0,
+      "userRating": null
     },
     "downloads": 0
   },
@@ -1274,8 +1337,9 @@
     },
     "featured": false,
     "rating": {
-      "average": 0.0,
-      "count": 0
+      "score": 0,
+      "rates": 0,
+      "userRating": null
     },
     "downloads": 0
   },
@@ -1294,8 +1358,9 @@
     },
     "featured": false,
     "rating": {
-      "average": 0.0,
-      "count": 0
+      "score": 0,
+      "rates": 0,
+      "userRating": null
     },
     "downloads": 0
   },
@@ -1314,8 +1379,9 @@
     },
     "featured": false,
     "rating": {
-      "average": 0.0,
-      "count": 0
+      "score": 0,
+      "rates": 0,
+      "userRating": null
     },
     "downloads": 0
   },
@@ -1334,8 +1400,9 @@
     },
     "featured": false,
     "rating": {
-      "average": 0.0,
-      "count": 0
+      "score": 0,
+      "rates": 0,
+      "userRating": null
     },
     "downloads": 0
   },
@@ -1354,8 +1421,9 @@
     },
     "featured": false,
     "rating": {
-      "average": 0.0,
-      "count": 0
+      "score": 0,
+      "rates": 0,
+      "userRating": null
     },
     "downloads": 0
   },
@@ -1374,8 +1442,9 @@
     },
     "featured": false,
     "rating": {
-      "average": 0.0,
-      "count": 0
+      "score": 0,
+      "rates": 0,
+      "userRating": null
     },
     "downloads": 0
   },
@@ -1394,8 +1463,9 @@
     },
     "featured": false,
     "rating": {
-      "average": 0.0,
-      "count": 0
+      "score": 0,
+      "rates": 0,
+      "userRating": null
     },
     "downloads": 0
   },
@@ -1414,8 +1484,9 @@
     },
     "featured": false,
     "rating": {
-      "average": 0.0,
-      "count": 0
+      "score": 0,
+      "rates": 0,
+      "userRating": null
     },
     "downloads": 0
   },
@@ -1434,8 +1505,9 @@
     },
     "featured": false,
     "rating": {
-      "average": 0.0,
-      "count": 0
+      "score": 0,
+      "rates": 0,
+      "userRating": null
     },
     "downloads": 0
   },
@@ -1454,8 +1526,9 @@
     },
     "featured": false,
     "rating": {
-      "average": 0.0,
-      "count": 0
+      "score": 0,
+      "rates": 0,
+      "userRating": null
     },
     "downloads": 0
   },
@@ -1579,8 +1652,9 @@
     },
     "featured": false,
     "rating": {
-      "average": 0.0,
-      "count": 0
+      "score": 0,
+      "rates": 0,
+      "userRating": null
     },
     "downloads": 0
   },
@@ -1641,8 +1715,9 @@
     },
     "featured": false,
     "rating": {
-      "average": 0.0,
-      "count": 0
+      "score": 0,
+      "rates": 0,
+      "userRating": null
     },
     "downloads": 0
   },
@@ -1661,8 +1736,9 @@
     },
     "featured": false,
     "rating": {
-      "average": 0.0,
-      "count": 0
+      "score": 0,
+      "rates": 0,
+      "userRating": null
     },
     "downloads": 0
   },
@@ -1681,8 +1757,9 @@
     },
     "featured": false,
     "rating": {
-      "average": 0.0,
-      "count": 0
+      "score": 0,
+      "rates": 0,
+      "userRating": null
     },
     "downloads": 0
   },
@@ -1701,8 +1778,9 @@
     },
     "featured": false,
     "rating": {
-      "average": 0.0,
-      "count": 0
+      "score": 0,
+      "rates": 0,
+      "userRating": null
     },
     "downloads": 0
   },
@@ -1721,8 +1799,9 @@
     },
     "featured": false,
     "rating": {
-      "average": 0.0,
-      "count": 0
+      "score": 0,
+      "rates": 0,
+      "userRating": null
     },
     "downloads": 0
   },
@@ -1741,8 +1820,9 @@
     },
     "featured": false,
     "rating": {
-      "average": 0.0,
-      "count": 0
+      "score": 0,
+      "rates": 0,
+      "userRating": null
     },
     "downloads": 0
   },
@@ -1782,8 +1862,9 @@
     },
     "featured": false,
     "rating": {
-      "average": 0.0,
-      "count": 0
+      "score": 0,
+      "rates": 0,
+      "userRating": null
     },
     "downloads": 0
   },
@@ -1801,7 +1882,11 @@
       "usage": "<p>pingresponse on/off\n<p>pingthreshold <number>\n<p>pingmessage <message> (or blank to disable message response)\n<p>pingemoji <emoji> (or blank to disable emoji reaction)\n<p>addpingserver <server_id>\n<p>removepingserver <server_id>\n<p>listpingservers\n<p>pingstatus"
     },
     "featured": false,
-    "rating": null,
+    "rating": {
+      "score": 0,
+      "rates": 0,
+      "userRating": null
+    },
     "downloads": 0
   },
   {
@@ -1819,8 +1904,9 @@
     },
     "featured": false,
     "rating": {
-      "average": 0.0,
-      "count": 0
+      "score": 0,
+      "rates": 0,
+      "userRating": null
     },
     "downloads": 0
   },
@@ -1860,8 +1946,9 @@
     },
     "featured": false,
     "rating": {
-      "average": 0.0,
-      "count": 0
+      "score": 0,
+      "rates": 0,
+      "userRating": null
     },
     "downloads": 0
   },
@@ -1901,8 +1988,9 @@
     },
     "featured": false,
     "rating": {
-      "average": 0.0,
-      "count": 0
+      "score": 0,
+      "rates": 0,
+      "userRating": null
     },
     "downloads": 0
   },
@@ -1962,7 +2050,11 @@
       "usage": "[p]tempmsg <time><s/m> <message>"
     },
     "featured": false,
-    "rating": null,
+    "rating": {
+      "score": 0,
+      "rates": 0,
+      "userRating": null
+    },
     "downloads": 1
   },
   {
@@ -2001,8 +2093,9 @@
     },
     "featured": false,
     "rating": {
-      "average": 0.0,
-      "count": 0
+      "score": 0,
+      "rates": 0,
+      "userRating": null
     },
     "downloads": 0
   },
@@ -2021,8 +2114,9 @@
     },
     "featured": false,
     "rating": {
-      "average": 0.0,
-      "count": 0
+      "score": 0,
+      "rates": 0,
+      "userRating": null
     },
     "downloads": 0
   },
@@ -2041,8 +2135,9 @@
     },
     "featured": false,
     "rating": {
-      "average": 0.0,
-      "count": 0
+      "score": 0,
+      "rates": 0,
+      "userRating": null
     },
     "downloads": 0
   },
@@ -2061,8 +2156,9 @@
     },
     "featured": false,
     "rating": {
-      "average": 0.0,
-      "count": 0
+      "score": 0,
+      "rates": 0,
+      "userRating": null
     },
     "downloads": 0
   },
@@ -2081,8 +2177,9 @@
     },
     "featured": false,
     "rating": {
-      "average": 0.0,
-      "count": 0
+      "score": 0,
+      "rates": 0,
+      "userRating": null
     },
     "downloads": 0
   },
@@ -2122,8 +2219,9 @@
     },
     "featured": false,
     "rating": {
-      "average": 0.0,
-      "count": 0
+      "score": 0,
+      "rates": 0,
+      "userRating": null
     },
     "downloads": 0
   },
@@ -2142,8 +2240,9 @@
     },
     "featured": false,
     "rating": {
-      "average": 0.0,
-      "count": 0
+      "score": 0,
+      "rates": 0,
+      "userRating": null
     },
     "downloads": 0
   },
@@ -2162,8 +2261,9 @@
     },
     "featured": false,
     "rating": {
-      "average": 0.0,
-      "count": 0
+      "score": 0,
+      "rates": 0,
+      "userRating": null
     },
     "downloads": 0
   },
@@ -2182,8 +2282,9 @@
     },
     "featured": false,
     "rating": {
-      "average": 0.0,
-      "count": 0
+      "score": 0,
+      "rates": 0,
+      "userRating": null
     },
     "downloads": 0
   },
@@ -2201,7 +2302,11 @@
       "usage": "[p]csearch [on|off] | [p]csearch_add <words> <target>"
     },
     "featured": false,
-    "rating": null,
+    "rating": {
+      "score": 0,
+      "rates": 0,
+      "userRating": null
+    },
     "downloads": 1
   },
   {
@@ -2219,8 +2324,9 @@
     },
     "featured": false,
     "rating": {
-      "average": 0.0,
-      "count": 0
+      "score": 0,
+      "rates": 0,
+      "userRating": null
     },
     "downloads": 0
   },
@@ -2239,8 +2345,9 @@
     },
     "featured": false,
     "rating": {
-      "average": 0.0,
-      "count": 0
+      "score": 0,
+      "rates": 0,
+      "userRating": null
     },
     "downloads": 0
   },
@@ -2259,8 +2366,9 @@
     },
     "featured": false,
     "rating": {
-      "average": 0.0,
-      "count": 0
+      "score": 0,
+      "rates": 0,
+      "userRating": null
     },
     "downloads": 0
   },
@@ -2279,8 +2387,9 @@
     },
     "featured": false,
     "rating": {
-      "average": 0.0,
-      "count": 0
+      "score": 0,
+      "rates": 0,
+      "userRating": null
     },
     "downloads": 0
   },
@@ -2298,7 +2407,11 @@
       "usage": "[p]gprole"
     },
     "featured": false,
-    "rating": null,
+    "rating": {
+      "score": 0,
+      "rates": 0,
+      "userRating": null
+    },
     "downloads": 1
   },
   {
@@ -2316,8 +2429,9 @@
     },
     "featured": false,
     "rating": {
-      "average": 0.0,
-      "count": 0
+      "score": 0,
+      "rates": 0,
+      "userRating": null
     },
     "downloads": 0
   },
@@ -2357,8 +2471,9 @@
     },
     "featured": false,
     "rating": {
-      "average": 0.0,
-      "count": 0
+      "score": 0,
+      "rates": 0,
+      "userRating": null
     },
     "downloads": 0
   },
@@ -2398,8 +2513,9 @@
     },
     "featured": false,
     "rating": {
-      "average": 0.0,
-      "count": 0
+      "score": 0,
+      "rates": 0,
+      "userRating": null
     },
     "downloads": 0
   },
@@ -2460,8 +2576,9 @@
     },
     "featured": false,
     "rating": {
-      "average": 0.0,
-      "count": 0
+      "score": 0,
+      "rates": 0,
+      "userRating": null
     },
     "downloads": 0
   },
@@ -2480,8 +2597,9 @@
     },
     "featured": false,
     "rating": {
-      "average": 0.0,
-      "count": 0
+      "score": 0,
+      "rates": 0,
+      "userRating": null
     },
     "downloads": 0
   },
@@ -2521,8 +2639,9 @@
     },
     "featured": false,
     "rating": {
-      "average": 0.0,
-      "count": 0
+      "score": 0,
+      "rates": 0,
+      "userRating": null
     },
     "downloads": 0
   },
@@ -2541,8 +2660,9 @@
     },
     "featured": false,
     "rating": {
-      "average": 0.0,
-      "count": 0
+      "score": 0,
+      "rates": 0,
+      "userRating": null
     },
     "downloads": 0
   },
@@ -2561,8 +2681,9 @@
     },
     "featured": false,
     "rating": {
-      "average": 0.0,
-      "count": 0
+      "score": 0,
+      "rates": 0,
+      "userRating": null
     },
     "downloads": 0
   },
@@ -2665,8 +2786,9 @@
     },
     "featured": false,
     "rating": {
-      "average": 0.0,
-      "count": 0
+      "score": 0,
+      "rates": 0,
+      "userRating": null
     },
     "downloads": 0
   },
@@ -2685,8 +2807,9 @@
     },
     "featured": false,
     "rating": {
-      "average": 0.0,
-      "count": 0
+      "score": 0,
+      "rates": 0,
+      "userRating": null
     },
     "downloads": 0
   },
@@ -2705,8 +2828,9 @@
     },
     "featured": false,
     "rating": {
-      "average": 0.0,
-      "count": 0
+      "score": 0,
+      "rates": 0,
+      "userRating": null
     },
     "downloads": 0
   },
@@ -2725,8 +2849,9 @@
     },
     "featured": false,
     "rating": {
-      "average": 0.0,
-      "count": 0
+      "score": 0,
+      "rates": 0,
+      "userRating": null
     },
     "downloads": 0
   },
@@ -2745,8 +2870,9 @@
     },
     "featured": false,
     "rating": {
-      "average": 0.0,
-      "count": 0
+      "score": 0,
+      "rates": 0,
+      "userRating": null
     },
     "downloads": 0
   },
@@ -2765,8 +2891,9 @@
     },
     "featured": false,
     "rating": {
-      "average": 0.0,
-      "count": 0
+      "score": 0,
+      "rates": 0,
+      "userRating": null
     },
     "downloads": 0
   },
@@ -2785,8 +2912,9 @@
     },
     "featured": false,
     "rating": {
-      "average": 0.0,
-      "count": 0
+      "score": 0,
+      "rates": 0,
+      "userRating": null
     },
     "downloads": 0
   },
@@ -2805,8 +2933,9 @@
     },
     "featured": false,
     "rating": {
-      "average": 0.0,
-      "count": 0
+      "score": 0,
+      "rates": 0,
+      "userRating": null
     },
     "downloads": 0
   },
@@ -2825,8 +2954,9 @@
     },
     "featured": false,
     "rating": {
-      "average": 0.0,
-      "count": 0
+      "score": 0,
+      "rates": 0,
+      "userRating": null
     },
     "downloads": 0
   },
@@ -2845,8 +2975,9 @@
     },
     "featured": false,
     "rating": {
-      "average": 0.0,
-      "count": 0
+      "score": 0,
+      "rates": 0,
+      "userRating": null
     },
     "downloads": 0
   },
@@ -2886,8 +3017,9 @@
     },
     "featured": false,
     "rating": {
-      "average": 0.0,
-      "count": 0
+      "score": 0,
+      "rates": 0,
+      "userRating": null
     },
     "downloads": 0
   },
@@ -2906,8 +3038,9 @@
     },
     "featured": false,
     "rating": {
-      "average": 0.0,
-      "count": 0
+      "score": 0,
+      "rates": 0,
+      "userRating": null
     },
     "downloads": 0
   },
@@ -2947,8 +3080,9 @@
     },
     "featured": false,
     "rating": {
-      "average": 0.0,
-      "count": 0
+      "score": 0,
+      "rates": 0,
+      "userRating": null
     },
     "downloads": 0
   },
@@ -2967,8 +3101,9 @@
     },
     "featured": false,
     "rating": {
-      "average": 0.0,
-      "count": 0
+      "score": 0,
+      "rates": 0,
+      "userRating": null
     },
     "downloads": 0
   },
@@ -2987,8 +3122,9 @@
     },
     "featured": false,
     "rating": {
-      "average": 0.0,
-      "count": 0
+      "score": 0,
+      "rates": 0,
+      "userRating": null
     },
     "downloads": 0
   },
@@ -3007,8 +3143,9 @@
     },
     "featured": false,
     "rating": {
-      "average": 0.0,
-      "count": 0
+      "score": 0,
+      "rates": 0,
+      "userRating": null
     },
     "downloads": 0
   },
@@ -3027,8 +3164,9 @@
     },
     "featured": false,
     "rating": {
-      "average": 0.0,
-      "count": 0
+      "score": 0,
+      "rates": 0,
+      "userRating": null
     },
     "downloads": 0
   },
@@ -3047,8 +3185,9 @@
     },
     "featured": false,
     "rating": {
-      "average": 0.0,
-      "count": 0
+      "score": 0,
+      "rates": 0,
+      "userRating": null
     },
     "downloads": 0
   },
@@ -3067,8 +3206,9 @@
     },
     "featured": false,
     "rating": {
-      "average": 0.0,
-      "count": 0
+      "score": 0,
+      "rates": 0,
+      "userRating": null
     },
     "downloads": 0
   },
@@ -3360,8 +3500,9 @@
     },
     "featured": false,
     "rating": {
-      "average": 0.0,
-      "count": 0
+      "score": 0,
+      "rates": 0,
+      "userRating": null
     },
     "downloads": 0
   },
@@ -3380,8 +3521,9 @@
     },
     "featured": false,
     "rating": {
-      "average": 0.0,
-      "count": 0
+      "score": 0,
+      "rates": 0,
+      "userRating": null
     },
     "downloads": 0
   },
@@ -3421,8 +3563,9 @@
     },
     "featured": false,
     "rating": {
-      "average": 0.0,
-      "count": 0
+      "score": 0,
+      "rates": 0,
+      "userRating": null
     },
     "downloads": 0
   },
@@ -3441,8 +3584,9 @@
     },
     "featured": false,
     "rating": {
-      "average": 0.0,
-      "count": 0
+      "score": 0,
+      "rates": 0,
+      "userRating": null
     },
     "downloads": 0
   },
@@ -3460,7 +3604,11 @@
       "usage": "[p]httpcat <http status code>"
     },
     "featured": false,
-    "rating": null,
+    "rating": {
+      "score": 0,
+      "rates": 0,
+      "userRating": null
+    },
     "downloads": 0
   },
   {
@@ -3541,8 +3689,9 @@
     },
     "featured": false,
     "rating": {
-      "average": 0.0,
-      "count": 0
+      "score": 0,
+      "rates": 0,
+      "userRating": null
     },
     "downloads": 0
   },
@@ -3561,8 +3710,9 @@
     },
     "featured": false,
     "rating": {
-      "average": 0.0,
-      "count": 0
+      "score": 0,
+      "rates": 0,
+      "userRating": null
     },
     "downloads": 0
   },
@@ -3581,8 +3731,9 @@
     },
     "featured": false,
     "rating": {
-      "average": 0.0,
-      "count": 0
+      "score": 0,
+      "rates": 0,
+      "userRating": null
     },
     "downloads": 0
   },
@@ -3643,8 +3794,9 @@
     },
     "featured": false,
     "rating": {
-      "average": 0.0,
-      "count": 0
+      "score": 0,
+      "rates": 0,
+      "userRating": null
     },
     "downloads": 0
   },
@@ -3663,8 +3815,9 @@
     },
     "featured": false,
     "rating": {
-      "average": 0.0,
-      "count": 0
+      "score": 0,
+      "rates": 0,
+      "userRating": null
     },
     "downloads": 0
   },
@@ -3683,8 +3836,9 @@
     },
     "featured": false,
     "rating": {
-      "average": 0.0,
-      "count": 0
+      "score": 0,
+      "rates": 0,
+      "userRating": null
     },
     "downloads": 0
   },
@@ -3703,8 +3857,9 @@
     },
     "featured": false,
     "rating": {
-      "average": 0.0,
-      "count": 0
+      "score": 0,
+      "rates": 0,
+      "userRating": null
     },
     "downloads": 0
   },
@@ -3744,8 +3899,9 @@
     },
     "featured": false,
     "rating": {
-      "average": 0.0,
-      "count": 0
+      "score": 0,
+      "rates": 0,
+      "userRating": null
     },
     "downloads": 0
   },
@@ -3785,8 +3941,9 @@
     },
     "featured": false,
     "rating": {
-      "average": 0.0,
-      "count": 0
+      "score": 0,
+      "rates": 0,
+      "userRating": null
     },
     "downloads": 0
   },
@@ -3826,8 +3983,9 @@
     },
     "featured": false,
     "rating": {
-      "average": 0.0,
-      "count": 0
+      "score": 0,
+      "rates": 0,
+      "userRating": null
     },
     "downloads": 0
   },
@@ -3846,8 +4004,9 @@
     },
     "featured": false,
     "rating": {
-      "average": 0.0,
-      "count": 0
+      "score": 0,
+      "rates": 0,
+      "userRating": null
     },
     "downloads": 0
   },
@@ -3887,8 +4046,9 @@
     },
     "featured": false,
     "rating": {
-      "average": 0.0,
-      "count": 0
+      "score": 0,
+      "rates": 0,
+      "userRating": null
     },
     "downloads": 0
   },
@@ -3907,8 +4067,9 @@
     },
     "featured": false,
     "rating": {
-      "average": 0.0,
-      "count": 0
+      "score": 0,
+      "rates": 0,
+      "userRating": null
     },
     "downloads": 0
   },
@@ -3927,8 +4088,9 @@
     },
     "featured": false,
     "rating": {
-      "average": 0.0,
-      "count": 0
+      "score": 0,
+      "rates": 0,
+      "userRating": null
     },
     "downloads": 0
   },
@@ -3989,8 +4151,9 @@
     },
     "featured": false,
     "rating": {
-      "average": 0.0,
-      "count": 0
+      "score": 0,
+      "rates": 0,
+      "userRating": null
     },
     "downloads": 0
   },
@@ -4030,8 +4193,9 @@
     },
     "featured": false,
     "rating": {
-      "average": 0.0,
-      "count": 0
+      "score": 0,
+      "rates": 0,
+      "userRating": null
     },
     "downloads": 0
   },
@@ -4071,8 +4235,9 @@
     },
     "featured": false,
     "rating": {
-      "average": 0.0,
-      "count": 0
+      "score": 0,
+      "rates": 0,
+      "userRating": null
     },
     "downloads": 0
   },
@@ -4174,7 +4339,11 @@
       "usage": "<p>fm [username], <p>fmset <api_key> [username]"
     },
     "featured": false,
-    "rating": null,
+    "rating": {
+      "score": 0,
+      "rates": 0,
+      "userRating": null
+    },
     "downloads": 0
   },
   {
@@ -4255,8 +4424,9 @@
     },
     "featured": false,
     "rating": {
-      "average": 0.0,
-      "count": 0
+      "score": 0,
+      "rates": 0,
+      "userRating": null
     },
     "downloads": 0
   },
@@ -4275,8 +4445,9 @@
     },
     "featured": false,
     "rating": {
-      "average": 0.0,
-      "count": 0
+      "score": 0,
+      "rates": 0,
+      "userRating": null
     },
     "downloads": 0
   },
@@ -4337,8 +4508,9 @@
     },
     "featured": false,
     "rating": {
-      "average": 0.0,
-      "count": 0
+      "score": 0,
+      "rates": 0,
+      "userRating": null
     },
     "downloads": 0
   },
@@ -4399,8 +4571,9 @@
     },
     "featured": false,
     "rating": {
-      "average": 0.0,
-      "count": 0
+      "score": 0,
+      "rates": 0,
+      "userRating": null
     },
     "downloads": 0
   },
@@ -4440,8 +4613,9 @@
     },
     "featured": false,
     "rating": {
-      "average": 0.0,
-      "count": 0
+      "score": 0,
+      "rates": 0,
+      "userRating": null
     },
     "downloads": 0
   },
@@ -4544,8 +4718,9 @@
     },
     "featured": false,
     "rating": {
-      "average": 0.0,
-      "count": 0
+      "score": 0,
+      "rates": 0,
+      "userRating": null
     },
     "downloads": 0
   },
@@ -4584,7 +4759,11 @@
       "usage": "Use [p]sendscript {id or mention} {script name}, or use [p]scripts to see your scripts"
     },
     "featured": false,
-    "rating": null,
+    "rating": {
+      "score": 0,
+      "rates": 0,
+      "userRating": null
+    },
     "downloads": 1
   },
   {
@@ -4602,8 +4781,9 @@
     },
     "featured": false,
     "rating": {
-      "average": 0.0,
-      "count": 0
+      "score": 0,
+      "rates": 0,
+      "userRating": null
     },
     "downloads": 0
   },
@@ -4622,8 +4802,9 @@
     },
     "featured": false,
     "rating": {
-      "average": 0.0,
-      "count": 0
+      "score": 0,
+      "rates": 0,
+      "userRating": null
     },
     "downloads": 0
   },
@@ -4663,8 +4844,9 @@
     },
     "featured": false,
     "rating": {
-      "average": 0.0,
-      "count": 0
+      "score": 0,
+      "rates": 0,
+      "userRating": null
     },
     "downloads": 0
   },
@@ -4683,8 +4865,9 @@
     },
     "featured": false,
     "rating": {
-      "average": 0.0,
-      "count": 0
+      "score": 0,
+      "rates": 0,
+      "userRating": null
     },
     "downloads": 0
   },
@@ -4703,8 +4886,9 @@
     },
     "featured": false,
     "rating": {
-      "average": 0.0,
-      "count": 0
+      "score": 0,
+      "rates": 0,
+      "userRating": null
     },
     "downloads": 0
   },
@@ -4723,8 +4907,9 @@
     },
     "featured": false,
     "rating": {
-      "average": 0.0,
-      "count": 0
+      "score": 0,
+      "rates": 0,
+      "userRating": null
     },
     "downloads": 0
   },
@@ -4743,8 +4928,9 @@
     },
     "featured": false,
     "rating": {
-      "average": 0.0,
-      "count": 0
+      "score": 0,
+      "rates": 0,
+      "userRating": null
     },
     "downloads": 0
   },
@@ -4763,8 +4949,9 @@
     },
     "featured": false,
     "rating": {
-      "average": 0.0,
-      "count": 0
+      "score": 0,
+      "rates": 0,
+      "userRating": null
     },
     "downloads": 0
   },
@@ -4930,8 +5117,9 @@
     },
     "featured": false,
     "rating": {
-      "average": 0.0,
-      "count": 0
+      "score": 0,
+      "rates": 0,
+      "userRating": null
     },
     "downloads": 0
   },
@@ -4950,8 +5138,9 @@
     },
     "featured": false,
     "rating": {
-      "average": 0.0,
-      "count": 0
+      "score": 0,
+      "rates": 0,
+      "userRating": null
     },
     "downloads": 0
   },
@@ -4970,8 +5159,9 @@
     },
     "featured": false,
     "rating": {
-      "average": 0.0,
-      "count": 0
+      "score": 0,
+      "rates": 0,
+      "userRating": null
     },
     "downloads": 0
   },
@@ -4990,8 +5180,9 @@
     },
     "featured": false,
     "rating": {
-      "average": 0.0,
-      "count": 0
+      "score": 0,
+      "rates": 0,
+      "userRating": null
     },
     "downloads": 0
   },
@@ -5010,8 +5201,9 @@
     },
     "featured": false,
     "rating": {
-      "average": 0.0,
-      "count": 0
+      "score": 0,
+      "rates": 0,
+      "userRating": null
     },
     "downloads": 0
   },
@@ -5030,8 +5222,9 @@
     },
     "featured": false,
     "rating": {
-      "average": 0.0,
-      "count": 0
+      "score": 0,
+      "rates": 0,
+      "userRating": null
     },
     "downloads": 0
   },
@@ -5050,8 +5243,9 @@
     },
     "featured": false,
     "rating": {
-      "average": 0.0,
-      "count": 0
+      "score": 0,
+      "rates": 0,
+      "userRating": null
     },
     "downloads": 0
   },
@@ -5091,8 +5285,9 @@
     },
     "featured": false,
     "rating": {
-      "average": 0.0,
-      "count": 0
+      "score": 0,
+      "rates": 0,
+      "userRating": null
     },
     "downloads": 0
   },
@@ -5111,8 +5306,9 @@
     },
     "featured": false,
     "rating": {
-      "average": 0.0,
-      "count": 0
+      "score": 0,
+      "rates": 0,
+      "userRating": null
     },
     "downloads": 0
   },
@@ -5131,8 +5327,9 @@
     },
     "featured": false,
     "rating": {
-      "average": 0.0,
-      "count": 0
+      "score": 0,
+      "rates": 0,
+      "userRating": null
     },
     "downloads": 0
   },
@@ -5151,8 +5348,9 @@
     },
     "featured": false,
     "rating": {
-      "average": 0.0,
-      "count": 0
+      "score": 0,
+      "rates": 0,
+      "userRating": null
     },
     "downloads": 0
   },
@@ -5171,8 +5369,9 @@
     },
     "featured": false,
     "rating": {
-      "average": 0.0,
-      "count": 0
+      "score": 0,
+      "rates": 0,
+      "userRating": null
     },
     "downloads": 0
   },
@@ -5191,8 +5390,9 @@
     },
     "featured": false,
     "rating": {
-      "average": 0.0,
-      "count": 0
+      "score": 0,
+      "rates": 0,
+      "userRating": null
     },
     "downloads": 0
   },
@@ -5211,8 +5411,9 @@
     },
     "featured": false,
     "rating": {
-      "average": 0.0,
-      "count": 0
+      "score": 0,
+      "rates": 0,
+      "userRating": null
     },
     "downloads": 0
   },
@@ -5231,8 +5432,9 @@
     },
     "featured": false,
     "rating": {
-      "average": 0.0,
-      "count": 0
+      "score": 0,
+      "rates": 0,
+      "userRating": null
     },
     "downloads": 0
   },
@@ -5251,8 +5453,9 @@
     },
     "featured": false,
     "rating": {
-      "average": 0.0,
-      "count": 0
+      "score": 0,
+      "rates": 0,
+      "userRating": null
     },
     "downloads": 0
   },
@@ -5271,8 +5474,9 @@
     },
     "featured": false,
     "rating": {
-      "average": 0.0,
-      "count": 0
+      "score": 0,
+      "rates": 0,
+      "userRating": null
     },
     "downloads": 0
   },
@@ -5291,8 +5495,9 @@
     },
     "featured": false,
     "rating": {
-      "average": 0.0,
-      "count": 0
+      "score": 0,
+      "rates": 0,
+      "userRating": null
     },
     "downloads": 0
   },
@@ -5311,8 +5516,9 @@
     },
     "featured": false,
     "rating": {
-      "average": 0.0,
-      "count": 0
+      "score": 0,
+      "rates": 0,
+      "userRating": null
     },
     "downloads": 0
   },
@@ -5331,8 +5537,9 @@
     },
     "featured": false,
     "rating": {
-      "average": 0.0,
-      "count": 0
+      "score": 0,
+      "rates": 0,
+      "userRating": null
     },
     "downloads": 0
   },
@@ -5351,8 +5558,9 @@
     },
     "featured": false,
     "rating": {
-      "average": 0.0,
-      "count": 0
+      "score": 0,
+      "rates": 0,
+      "userRating": null
     },
     "downloads": 0
   },
@@ -5371,8 +5579,9 @@
     },
     "featured": false,
     "rating": {
-      "average": 0.0,
-      "count": 0
+      "score": 0,
+      "rates": 0,
+      "userRating": null
     },
     "downloads": 0
   },
@@ -5391,8 +5600,9 @@
     },
     "featured": false,
     "rating": {
-      "average": 0.0,
-      "count": 0
+      "score": 0,
+      "rates": 0,
+      "userRating": null
     },
     "downloads": 0
   },
@@ -5432,8 +5642,9 @@
     },
     "featured": false,
     "rating": {
-      "average": 0.0,
-      "count": 0
+      "score": 0,
+      "rates": 0,
+      "userRating": null
     },
     "downloads": 0
   },
@@ -5578,8 +5789,9 @@
     },
     "featured": false,
     "rating": {
-      "average": 0.0,
-      "count": 0
+      "score": 0,
+      "rates": 0,
+      "userRating": null
     },
     "downloads": 0
   },
@@ -5598,8 +5810,9 @@
     },
     "featured": false,
     "rating": {
-      "average": 0.0,
-      "count": 0
+      "score": 0,
+      "rates": 0,
+      "userRating": null
     },
     "downloads": 0
   },
@@ -5639,8 +5852,9 @@
     },
     "featured": false,
     "rating": {
-      "average": 0.0,
-      "count": 0
+      "score": 0,
+      "rates": 0,
+      "userRating": null
     },
     "downloads": 0
   },
